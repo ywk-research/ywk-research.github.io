@@ -1,12 +1,9 @@
 {
  "us": {
   "source": "SEC EDGAR Form 8-A12B",
-  "updated": "2026-11-27",
-  "prev_day": "2026-11-25",
+  "updated": "2026-11-30",
+  "prev_day": "2026-11-27",
   "days": [
-   "2026-10-13",
-   "2026-10-14",
-   "2026-10-15",
    "2026-10-16",
    "2026-10-19",
    "2026-10-20",
@@ -34,9 +31,87 @@
    "2026-11-20",
    "2026-11-23",
    "2026-11-24",
-   "2026-11-25"
+   "2026-11-25",
+   "2026-11-27"
   ],
   "items": [
+   {
+    "key": "1976322:leverage shares samsung group etf",
+    "d": "2026-11-27",
+    "name": "Leverage Shares Samsung Group ETF",
+    "ticker": "",
+    "cik": "1976322",
+    "issuer": "Themes ETF Trust",
+    "exchange": "Cboe BZX",
+    "url": "https://www.sec.gov/Archives/edgar/data/1976322/000182912626012921/0001829126-26-012921-index.htm",
+    "ld": "2026-11-30"
+   },
+   {
+    "key": "1976322:leverage shares sk group etf",
+    "d": "2026-11-27",
+    "name": "Leverage Shares SK Group ETF",
+    "ticker": "",
+    "cik": "1976322",
+    "issuer": "Themes ETF Trust",
+    "exchange": "Cboe BZX",
+    "url": "https://www.sec.gov/Archives/edgar/data/1976322/000182912626012921/0001829126-26-012921-index.htm",
+    "ld": "2026-11-30"
+   },
+   {
+    "key": "1976322:leverage shares hyundai group etf",
+    "d": "2026-11-27",
+    "name": "Leverage Shares Hyundai Group ETF",
+    "ticker": "",
+    "cik": "1976322",
+    "issuer": "Themes ETF Trust",
+    "exchange": "Cboe BZX",
+    "url": "https://www.sec.gov/Archives/edgar/data/1976322/000182912626012921/0001829126-26-012921-index.htm",
+    "ld": "2026-11-30"
+   },
+   {
+    "key": "2043954:rex nasdaq-100 growth & income etf",
+    "d": "2026-11-27",
+    "name": "REX Nasdaq-100 Growth & Income ETF",
+    "ticker": "",
+    "cik": "2043954",
+    "issuer": "REX ETF Trust",
+    "exchange": "Nasdaq",
+    "url": "https://www.sec.gov/Archives/edgar/data/2043954/000199937126026373/0001999371-26-026373-index.htm",
+    "ld": "2026-11-30"
+   },
+   {
+    "key": "2043954:rex fang & innovation growth & income etf",
+    "d": "2026-11-27",
+    "name": "REX FANG & Innovation Growth & Income ETF",
+    "ticker": "",
+    "cik": "2043954",
+    "issuer": "REX ETF Trust",
+    "exchange": "Nasdaq",
+    "url": "https://www.sec.gov/Archives/edgar/data/2043954/000199937126026373/0001999371-26-026373-index.htm",
+    "ld": "2026-11-30"
+   },
+   {
+    "key": "2043954:rex crypto growth & income etf",
+    "d": "2026-11-27",
+    "name": "REX Crypto Growth & Income ETF",
+    "ticker": "",
+    "cik": "2043954",
+    "issuer": "REX ETF Trust",
+    "exchange": "Nasdaq",
+    "url": "https://www.sec.gov/Archives/edgar/data/2043954/000199937126026373/0001999371-26-026373-index.htm",
+    "ld": "2026-11-30"
+   },
+   {
+    "key": "2043954:rex ai growth & income etf",
+    "d": "2026-11-27",
+    "name": "REX AI Growth & Income ETF",
+    "ticker": "",
+    "cik": "2043954",
+    "issuer": "REX ETF Trust",
+    "exchange": "Nasdaq",
+    "url": "https://www.sec.gov/Archives/edgar/data/2043954/000199937126026373/0001999371-26-026373-index.htm",
+    "ld": "2026-11-30"
+   },
    {
     "key": "799127:vanguard u.s. small-mid cap active etf",
     "d": "2026-11-25",
@@ -1609,391 +1684,6 @@
     "exchange": "Cboe BZX",
     "url": "https://www.sec.gov/Archives/edgar/data/1771146/000177114626002051/0001771146-26-002051-index.htm",
     "ld": "2026-10-19"
-   },
-   {
-    "key": "1896670:thrivent securitized income etf",
-    "d": "2026-10-15",
-    "name": "Thrivent Securitized Income ETF",
-    "ticker": "",
-    "cik": "1896670",
-    "issuer": "Thrivent ETF Trust",
-    "exchange": "Nasdaq",
-    "url": "https://www.sec.gov/Archives/edgar/data/1896670/000119312526421901/0001193125-26-421901-index.htm",
-    "ld": "2026-10-16"
-   },
-   {
-    "key": "1896670:thrivent large cap stock etf",
-    "d": "2026-10-15",
-    "name": "Thrivent Large Cap Stock ETF",
-    "ticker": "",
-    "cik": "1896670",
-    "issuer": "Thrivent ETF Trust",
-    "exchange": "Nasdaq",
-    "url": "https://www.sec.gov/Archives/edgar/data/1896670/000119312526421901/0001193125-26-421901-index.htm",
-    "ld": "2026-10-16"
-   },
-   {
-    "key": "1667919:ft vest u.s. equity quarterly 20 barrier etf",
-    "d": "2026-10-15",
-    "name": "FT Vest U.S. Equity Quarterly 20 Barrier ETF",
-    "ticker": "SQBR",
-    "cik": "1667919",
-    "issuer": "First Trust Exchange-traded Fund VIII",
-    "exchange": "Cboe BZX",
-    "url": "https://www.sec.gov/Archives/edgar/data/1667919/000144554626007649/0001445546-26-007649-index.htm",
-    "ld": "2026-10-16"
-   },
-   {
-    "key": "1579881:calamos least-of autocallable income etf",
-    "d": "2026-10-15",
-    "name": "Calamos Least-Of Autocallable Income ETF",
-    "ticker": "",
-    "cik": "1579881",
-    "issuer": "Calamos ETF Trust",
-    "exchange": "NYSE Arca",
-    "url": "https://www.sec.gov/Archives/edgar/data/1579881/000110465926116180/0001104659-26-116180-index.htm",
-    "ld": "2026-10-16"
-   },
-   {
-    "key": "1761055:ishares future robotics and related technologies active etf",
-    "d": "2026-10-15",
-    "name": "iShares Future Robotics and Related Technologies Active ETF",
-    "ticker": "",
-    "cik": "1761055",
-    "issuer": "BlackRock ETF Trust",
-    "exchange": "NYSE Arca",
-    "url": "https://www.sec.gov/Archives/edgar/data/1761055/000119312526422598/0001193125-26-422598-index.htm",
-    "ld": "2026-10-16"
-   },
-   {
-    "key": "768847:vaneck wealth builder etf",
-    "d": "2026-10-14",
-    "name": "VanEck Wealth Builder ETF",
-    "ticker": "",
-    "cik": "768847",
-    "issuer": "VanEck Funds",
-    "exchange": "NYSE Arca",
-    "url": "https://www.sec.gov/Archives/edgar/data/768847/000076884726000170/0000768847-26-000170-index.htm",
-    "ld": "2026-10-15"
-   },
-   {
-    "key": "2081107:defiance daily target 2x long qtex etf",
-    "d": "2026-10-14",
-    "name": "Defiance Daily Target 2X Long QTEX ETF",
-    "ticker": "",
-    "cik": "2081107",
-    "issuer": "Tidal Trust V",
-    "exchange": "Nasdaq",
-    "url": "https://www.sec.gov/Archives/edgar/data/2081107/000199937126022744/0001999371-26-022744-index.htm",
-    "ld": "2026-10-15"
-   },
-   {
-    "key": "2081107:defiance daily target 2x long orbs etf",
-    "d": "2026-10-14",
-    "name": "Defiance Daily Target 2X Long ORBS ETF",
-    "ticker": "",
-    "cik": "2081107",
-    "issuer": "Tidal Trust V",
-    "exchange": "Nasdaq",
-    "url": "https://www.sec.gov/Archives/edgar/data/2081107/000199937126022744/0001999371-26-022744-index.htm",
-    "ld": "2026-10-15"
-   },
-   {
-    "key": "2081107:defiance daily target 2x long optx etf",
-    "d": "2026-10-14",
-    "name": "Defiance Daily Target 2X Long OPTX ETF",
-    "ticker": "",
-    "cik": "2081107",
-    "issuer": "Tidal Trust V",
-    "exchange": "Nasdaq",
-    "url": "https://www.sec.gov/Archives/edgar/data/2081107/000199937126022744/0001999371-26-022744-index.htm",
-    "ld": "2026-10-15"
-   },
-   {
-    "key": "2081107:defiance daily target 2x long lpth etf",
-    "d": "2026-10-14",
-    "name": "Defiance Daily Target 2X Long LPTH ETF",
-    "ticker": "",
-    "cik": "2081107",
-    "issuer": "Tidal Trust V",
-    "exchange": "Nasdaq",
-    "url": "https://www.sec.gov/Archives/edgar/data/2081107/000199937126022744/0001999371-26-022744-index.htm",
-    "ld": "2026-10-15"
-   },
-   {
-    "key": "2081107:defiance daily target 2x long grrr etf",
-    "d": "2026-10-14",
-    "name": "Defiance Daily Target 2X Long GRRR ETF",
-    "ticker": "",
-    "cik": "2081107",
-    "issuer": "Tidal Trust V",
-    "exchange": "Nasdaq",
-    "url": "https://www.sec.gov/Archives/edgar/data/2081107/000199937126022744/0001999371-26-022744-index.htm",
-    "ld": "2026-10-15"
-   },
-   {
-    "key": "2081107:defiance daily target 2x long fcel etf",
-    "d": "2026-10-14",
-    "name": "Defiance Daily Target 2X Long FCEL ETF",
-    "ticker": "",
-    "cik": "2081107",
-    "issuer": "Tidal Trust V",
-    "exchange": "Nasdaq",
-    "url": "https://www.sec.gov/Archives/edgar/data/2081107/000199937126022744/0001999371-26-022744-index.htm",
-    "ld": "2026-10-15"
-   },
-   {
-    "key": "2081107:defiance daily target 2x long brun etf",
-    "d": "2026-10-14",
-    "name": "Defiance Daily Target 2X Long BRUN ETF",
-    "ticker": "",
-    "cik": "2081107",
-    "issuer": "Tidal Trust V",
-    "exchange": "Nasdaq",
-    "url": "https://www.sec.gov/Archives/edgar/data/2081107/000199937126022744/0001999371-26-022744-index.htm",
-    "ld": "2026-10-15"
-   },
-   {
-    "key": "1518042:sequoia etf",
-    "d": "2026-10-14",
-    "name": "Sequoia ETF",
-    "ticker": "",
-    "cik": "1518042",
-    "issuer": "Northern Lights Fund Trust II",
-    "exchange": "NYSE Arca",
-    "url": "https://www.sec.gov/Archives/edgar/data/1518042/000158064226006875/0001580642-26-006875-index.htm",
-    "ld": "2026-10-15"
-   },
-   {
-    "key": "1432353:global x asia defense tech etf",
-    "d": "2026-10-14",
-    "name": "Global X Asia Defense Tech ETF",
-    "ticker": "",
-    "cik": "1432353",
-    "issuer": "Global X Funds",
-    "exchange": "NYSE Arca",
-    "url": "https://www.sec.gov/Archives/edgar/data/1432353/000143235326000800/0001432353-26-000800-index.htm",
-    "ld": "2026-10-15"
-   },
-   {
-    "key": "2078265:corgi money market etf",
-    "d": "2026-10-14",
-    "name": "Corgi Money Market ETF",
-    "ticker": "",
-    "cik": "2078265",
-    "issuer": "Corgi ETF Trust I",
-    "exchange": "Cboe BZX",
-    "url": "https://www.sec.gov/Archives/edgar/data/2078265/000207826526000444/0002078265-26-000444-index.htm",
-    "ld": "2026-10-15"
-   },
-   {
-    "key": "2078265:corgi ftse u.s. treasury bond etf",
-    "d": "2026-10-14",
-    "name": "Corgi FTSE U.S. Treasury Bond ETF",
-    "ticker": "",
-    "cik": "2078265",
-    "issuer": "Corgi ETF Trust I",
-    "exchange": "Cboe BZX",
-    "url": "https://www.sec.gov/Archives/edgar/data/2078265/000207826526000444/0002078265-26-000444-index.htm",
-    "ld": "2026-10-15"
-   },
-   {
-    "key": "2078265:corgi ftse u.s. tips bond etf",
-    "d": "2026-10-14",
-    "name": "Corgi FTSE U.S. TIPS Bond ETF",
-    "ticker": "",
-    "cik": "2078265",
-    "issuer": "Corgi ETF Trust I",
-    "exchange": "Cboe BZX",
-    "url": "https://www.sec.gov/Archives/edgar/data/2078265/000207826526000444/0002078265-26-000444-index.htm",
-    "ld": "2026-10-15"
-   },
-   {
-    "key": "2078265:corgi ftse u.s. ig corporate bond etf",
-    "d": "2026-10-14",
-    "name": "Corgi FTSE U.S. IG Corporate Bond ETF",
-    "ticker": "",
-    "cik": "2078265",
-    "issuer": "Corgi ETF Trust I",
-    "exchange": "Cboe BZX",
-    "url": "https://www.sec.gov/Archives/edgar/data/2078265/000207826526000444/0002078265-26-000444-index.htm",
-    "ld": "2026-10-15"
-   },
-   {
-    "key": "2078265:corgi ftse u.s. aggregate bond etf",
-    "d": "2026-10-14",
-    "name": "Corgi FTSE U.S. Aggregate Bond ETF",
-    "ticker": "",
-    "cik": "2078265",
-    "issuer": "Corgi ETF Trust I",
-    "exchange": "Cboe BZX",
-    "url": "https://www.sec.gov/Archives/edgar/data/2078265/000207826526000444/0002078265-26-000444-index.htm",
-    "ld": "2026-10-15"
-   },
-   {
-    "key": "2078265:corgi ftse intermediate government/credit bond etf",
-    "d": "2026-10-14",
-    "name": "Corgi FTSE Intermediate Government/Credit Bond ETF",
-    "ticker": "",
-    "cik": "2078265",
-    "issuer": "Corgi ETF Trust I",
-    "exchange": "Cboe BZX",
-    "url": "https://www.sec.gov/Archives/edgar/data/2078265/000207826526000444/0002078265-26-000444-index.htm",
-    "ld": "2026-10-15"
-   },
-   {
-    "key": "2078265:corgi ftse high yield corporate bond etf",
-    "d": "2026-10-14",
-    "name": "Corgi FTSE High Yield Corporate Bond ETF",
-    "ticker": "",
-    "cik": "2078265",
-    "issuer": "Corgi ETF Trust I",
-    "exchange": "Cboe BZX",
-    "url": "https://www.sec.gov/Archives/edgar/data/2078265/000207826526000444/0002078265-26-000444-index.htm",
-    "ld": "2026-10-15"
-   },
-   {
-    "key": "2078265:corgi ftse fallen angels bond etf",
-    "d": "2026-10-14",
-    "name": "Corgi FTSE Fallen Angels Bond ETF",
-    "ticker": "",
-    "cik": "2078265",
-    "issuer": "Corgi ETF Trust I",
-    "exchange": "Cboe BZX",
-    "url": "https://www.sec.gov/Archives/edgar/data/2078265/000207826526000444/0002078265-26-000444-index.htm",
-    "ld": "2026-10-15"
-   },
-   {
-    "key": "2078265:corgi ftse bbb rated corporate bond etf",
-    "d": "2026-10-14",
-    "name": "Corgi FTSE BBB Rated Corporate Bond ETF",
-    "ticker": "",
-    "cik": "2078265",
-    "issuer": "Corgi ETF Trust I",
-    "exchange": "Cboe BZX",
-    "url": "https://www.sec.gov/Archives/edgar/data/2078265/000207826526000444/0002078265-26-000444-index.htm",
-    "ld": "2026-10-15"
-   },
-   {
-    "key": "2078265:corgi ftse aaa–a intermediate corporate bond etf",
-    "d": "2026-10-14",
-    "name": "Corgi FTSE Aaa–A Intermediate Corporate Bond ETF",
-    "ticker": "",
-    "cik": "2078265",
-    "issuer": "Corgi ETF Trust I",
-    "exchange": "Cboe BZX",
-    "url": "https://www.sec.gov/Archives/edgar/data/2078265/000207826526000444/0002078265-26-000444-index.htm",
-    "ld": "2026-10-15"
-   },
-   {
-    "key": "2078265:corgi ftse 7-10 year u.s. treasury bond etf",
-    "d": "2026-10-14",
-    "name": "Corgi FTSE 7-10 Year U.S. Treasury Bond ETF",
-    "ticker": "",
-    "cik": "2078265",
-    "issuer": "Corgi ETF Trust I",
-    "exchange": "Cboe BZX",
-    "url": "https://www.sec.gov/Archives/edgar/data/2078265/000207826526000444/0002078265-26-000444-index.htm",
-    "ld": "2026-10-15"
-   },
-   {
-    "key": "2078265:corgi ftse 5–10 year ig corporate bond etf",
-    "d": "2026-10-14",
-    "name": "Corgi FTSE 5–10 Year IG Corporate Bond ETF",
-    "ticker": "",
-    "cik": "2078265",
-    "issuer": "Corgi ETF Trust I",
-    "exchange": "Cboe BZX",
-    "url": "https://www.sec.gov/Archives/edgar/data/2078265/000207826526000444/0002078265-26-000444-index.htm",
-    "ld": "2026-10-15"
-   },
-   {
-    "key": "2078265:corgi ftse 20+ year u.s. treasury bond etf",
-    "d": "2026-10-14",
-    "name": "Corgi FTSE 20+ Year U.S. Treasury Bond ETF",
-    "ticker": "",
-    "cik": "2078265",
-    "issuer": "Corgi ETF Trust I",
-    "exchange": "Cboe BZX",
-    "url": "https://www.sec.gov/Archives/edgar/data/2078265/000207826526000444/0002078265-26-000444-index.htm",
-    "ld": "2026-10-15"
-   },
-   {
-    "key": "2078265:corgi ftse 10-20 year u.s. treasury bond etf",
-    "d": "2026-10-14",
-    "name": "Corgi FTSE 10-20 Year U.S. Treasury Bond ETF",
-    "ticker": "",
-    "cik": "2078265",
-    "issuer": "Corgi ETF Trust I",
-    "exchange": "Cboe BZX",
-    "url": "https://www.sec.gov/Archives/edgar/data/2078265/000207826526000444/0002078265-26-000444-index.htm",
-    "ld": "2026-10-15"
-   },
-   {
-    "key": "2078265:corgi ftse 10+ year ig corporate bond etf",
-    "d": "2026-10-14",
-    "name": "Corgi FTSE 10+ Year IG Corporate Bond ETF",
-    "ticker": "",
-    "cik": "2078265",
-    "issuer": "Corgi ETF Trust I",
-    "exchange": "Cboe BZX",
-    "url": "https://www.sec.gov/Archives/edgar/data/2078265/000207826526000444/0002078265-26-000444-index.htm",
-    "ld": "2026-10-15"
-   },
-   {
-    "key": "2081107:defiance daily target 2x long pasqal etf",
-    "d": "2026-10-13",
-    "name": "Defiance Daily Target 2X Long Pasqal ETF",
-    "ticker": "",
-    "cik": "2081107",
-    "issuer": "Tidal Trust V",
-    "exchange": "NYSE Arca",
-    "url": "https://www.sec.gov/Archives/edgar/data/2081107/000199937126022598/0001999371-26-022598-index.htm",
-    "ld": "2026-10-14"
-   },
-   {
-    "key": "2081107:defiance 2x daily long photonics etf",
-    "d": "2026-10-13",
-    "name": "Defiance 2X Daily Long Photonics ETF",
-    "ticker": "",
-    "cik": "2081107",
-    "issuer": "Tidal Trust V",
-    "exchange": "Cboe BZX",
-    "url": "https://www.sec.gov/Archives/edgar/data/2081107/000199937126022611/0001999371-26-022611-index.htm",
-    "ld": "2026-10-14"
-   },
-   {
-    "key": "1501825:hartford high yield etf",
-    "d": "2026-10-13",
-    "name": "Hartford High Yield ETF",
-    "ticker": "HINC",
-    "cik": "1501825",
-    "issuer": "Hartford Funds Exchange-Traded Trust",
-    "exchange": "Cboe BZX",
-    "url": "https://www.sec.gov/Archives/edgar/data/1501825/000119312526419703/0001193125-26-419703-index.htm",
-    "ld": "2026-10-14"
-   },
-   {
-    "key": "1501825:hartford alpha capture international value etf",
-    "d": "2026-10-13",
-    "name": "Hartford Alpha Capture International Value ETF",
-    "ticker": "ACIV",
-    "cik": "1501825",
-    "issuer": "Hartford Funds Exchange-Traded Trust",
-    "exchange": "Cboe BZX",
-    "url": "https://www.sec.gov/Archives/edgar/data/1501825/000119312526419703/0001193125-26-419703-index.htm",
-    "ld": "2026-10-14"
-   },
-   {
-    "key": "1432353:global x small modular reactor etf",
-    "d": "2026-10-13",
-    "name": "Global X Small Modular Reactor ETF",
-    "ticker": "",
-    "cik": "1432353",
-    "issuer": "Global X Funds",
-    "exchange": "Cboe BZX",
-    "url": "https://www.sec.gov/Archives/edgar/data/1432353/000143235326000793/0001432353-26-000793-index.htm",
-    "ld": "2026-10-14"
    }
   ]
  },
@@ -2243,50 +1933,6 @@
     "aum": 80,
     "aum_txt": "80억",
     "value": 0.2
-   },
-   {
-    "d": "2026-10-13",
-    "name": "KODEX 미국AI에이전트액티브",
-    "code": "0241D0",
-    "index": "Indxx US AI Agents Index (Price Return)",
-    "close": 9780.0,
-    "close_txt": "9,780",
-    "aum": 494,
-    "aum_txt": "494억",
-    "value": 48.6
-   },
-   {
-    "d": "2026-10-13",
-    "name": "ACE 29-11 회사채(AA-이상)액티브",
-    "code": "0254W0",
-    "index": "KIS 크레딧 2911 만기형(AA-이상) 지수 (총수익지수)",
-    "close": 10015.0,
-    "close_txt": "10,015",
-    "aum": 200,
-    "aum_txt": "200억",
-    "value": 8.5
-   },
-   {
-    "d": "2026-10-13",
-    "name": "KIWOOM 글로벌MLCC&AI기판TOP4+",
-    "code": "0247S0",
-    "index": "iSelect 글로벌MLCC&AI기판 TOP4+ 지수",
-    "close": 8755.0,
-    "close_txt": "8,755",
-    "aum": 90,
-    "aum_txt": "90억",
-    "value": 55.2
-   },
-   {
-    "d": "2026-10-13",
-    "name": "DS AI반도체액티브",
-    "code": "0243M0",
-    "index": "FnGuide 반도체수퍼사이클지수",
-    "close": 8710.0,
-    "close_txt": "8,710",
-    "aum": 87,
-    "aum_txt": "87억",
-    "value": 16.3
    }
   ]
  }
