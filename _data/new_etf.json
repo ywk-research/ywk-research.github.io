@@ -1,10 +1,9 @@
 {
  "us": {
   "source": "SEC EDGAR Form 8-A12B",
-  "updated": "2026-11-30",
-  "prev_day": "2026-11-27",
+  "updated": "2026-12-01",
+  "prev_day": "2026-11-30",
   "days": [
-   "2026-10-16",
    "2026-10-19",
    "2026-10-20",
    "2026-10-21",
@@ -72,7 +71,7 @@
     "key": "2043954:rex nasdaq-100 growth & income etf",
     "d": "2026-11-27",
     "name": "REX Nasdaq-100 Growth & Income ETF",
-    "ticker": "",
+    "ticker": "NDII",
     "cik": "2043954",
     "issuer": "REX ETF Trust",
     "exchange": "Nasdaq",
@@ -83,7 +82,7 @@
     "key": "2043954:rex fang & innovation growth & income etf",
     "d": "2026-11-27",
     "name": "REX FANG & Innovation Growth & Income ETF",
-    "ticker": "",
+    "ticker": "FII",
     "cik": "2043954",
     "issuer": "REX ETF Trust",
     "exchange": "Nasdaq",
@@ -94,7 +93,7 @@
     "key": "2043954:rex crypto growth & income etf",
     "d": "2026-11-27",
     "name": "REX Crypto Growth & Income ETF",
-    "ticker": "",
+    "ticker": "CGII",
     "cik": "2043954",
     "issuer": "REX ETF Trust",
     "exchange": "Nasdaq",
@@ -105,7 +104,7 @@
     "key": "2043954:rex ai growth & income etf",
     "d": "2026-11-27",
     "name": "REX AI Growth & Income ETF",
-    "ticker": "",
+    "ticker": "AGII",
     "cik": "2043954",
     "issuer": "REX ETF Trust",
     "exchange": "Nasdaq",
@@ -1629,61 +1628,6 @@
     "exchange": "Nasdaq",
     "url": "https://www.sec.gov/Archives/edgar/data/1081400/000108140026000509/0001081400-26-000509-index.htm",
     "ld": "2026-10-20"
-   },
-   {
-    "key": "1040674:yorkville america space index etf",
-    "d": "2026-10-16",
-    "name": "Yorkville America Space Index ETF",
-    "ticker": "",
-    "cik": "1040674",
-    "issuer": "Yorkville America Investment Trust",
-    "exchange": "NYSE Arca",
-    "url": "https://www.sec.gov/Archives/edgar/data/1040674/000104067426000173/0001040674-26-000173-index.htm",
-    "ld": "2026-10-19"
-   },
-   {
-    "key": "916620:northern trust equity income etf",
-    "d": "2026-10-16",
-    "name": "Northern Trust Equity Income ETF",
-    "ticker": "",
-    "cik": "916620",
-    "issuer": "Northern Funds",
-    "exchange": "Cboe BZX",
-    "url": "https://www.sec.gov/Archives/edgar/data/916620/000119312526423977/0001193125-26-423977-index.htm",
-    "ld": "2026-10-19"
-   },
-   {
-    "key": "1936157:clough global macro etf",
-    "d": "2026-10-16",
-    "name": "Clough Global Macro ETF",
-    "ticker": "",
-    "cik": "1936157",
-    "issuer": "Elevation Series Trust",
-    "exchange": "NYSE Arca",
-    "url": "https://www.sec.gov/Archives/edgar/data/1936157/000199937126022977/0001999371-26-022977-index.htm",
-    "ld": "2026-10-19"
-   },
-   {
-    "key": "1771146:tuttle capital spy income and hedge etf",
-    "d": "2026-10-16",
-    "name": "TUTTLE CAPITAL SPY INCOME AND HEDGE ETF",
-    "ticker": "",
-    "cik": "1771146",
-    "issuer": "ETF Opportunities Trust",
-    "exchange": "Cboe BZX",
-    "url": "https://www.sec.gov/Archives/edgar/data/1771146/000177114626002051/0001771146-26-002051-index.htm",
-    "ld": "2026-10-19"
-   },
-   {
-    "key": "1771146:tuttle capital innovation 100 income and hedge etf",
-    "d": "2026-10-16",
-    "name": "TUTTLE CAPITAL INNOVATION 100 INCOME AND HEDGE ETF",
-    "ticker": "",
-    "cik": "1771146",
-    "issuer": "ETF Opportunities Trust",
-    "exchange": "Cboe BZX",
-    "url": "https://www.sec.gov/Archives/edgar/data/1771146/000177114626002051/0001771146-26-002051-index.htm",
-    "ld": "2026-10-19"
    }
   ]
  },
