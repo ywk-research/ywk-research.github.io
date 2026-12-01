@@ -1,20 +1,13 @@
 {
  "source": "한국거래소(KRX) Open API",
- "d": "2026-11-27",
+ "d": "2026-11-30",
  "window": 250,
  "stored": 310,
  "eligible": {
   "kospi": 798,
-  "kosdaq": 1628
+  "kosdaq": 1629
  },
  "series": [
-  {
-   "d": "2026-09-01",
-   "kospi_hi": 6,
-   "kospi_lo": 1,
-   "kosdaq_hi": 6,
-   "kosdaq_lo": 5
-  },
   {
    "d": "2026-09-02",
    "kospi_hi": 1,
@@ -97,7 +90,7 @@
    "kospi_hi": 1,
    "kospi_lo": 19,
    "kosdaq_hi": 4,
-   "kosdaq_lo": 25
+   "kosdaq_lo": 24
   },
   {
    "d": "2026-09-18",
@@ -111,21 +104,21 @@
    "kospi_hi": 2,
    "kospi_lo": 18,
    "kosdaq_hi": 7,
-   "kosdaq_lo": 32
+   "kosdaq_lo": 29
   },
   {
    "d": "2026-09-22",
    "kospi_hi": 3,
-   "kospi_lo": 21,
+   "kospi_lo": 20,
    "kosdaq_hi": 4,
-   "kosdaq_lo": 41
+   "kosdaq_lo": 38
   },
   {
    "d": "2026-09-23",
    "kospi_hi": 4,
    "kospi_lo": 25,
    "kosdaq_hi": 10,
-   "kosdaq_lo": 38
+   "kosdaq_lo": 35
   },
   {
    "d": "2026-09-28",
@@ -137,9 +130,9 @@
   {
    "d": "2026-09-29",
    "kospi_hi": 3,
-   "kospi_lo": 22,
+   "kospi_lo": 21,
    "kosdaq_hi": 12,
-   "kosdaq_lo": 47
+   "kosdaq_lo": 45
   },
   {
    "d": "2026-09-30",
@@ -188,7 +181,7 @@
    "kospi_hi": 3,
    "kospi_lo": 54,
    "kosdaq_hi": 4,
-   "kosdaq_lo": 75
+   "kosdaq_lo": 74
   },
   {
    "d": "2026-10-13",
@@ -251,12 +244,12 @@
    "kospi_hi": 1,
    "kospi_lo": 103,
    "kosdaq_hi": 1,
-   "kosdaq_lo": 134
+   "kosdaq_lo": 132
   },
   {
    "d": "2026-10-26",
    "kospi_hi": 0,
-   "kospi_lo": 169,
+   "kospi_lo": 168,
    "kosdaq_hi": 2,
    "kosdaq_lo": 193
   },
@@ -293,7 +286,7 @@
    "kospi_hi": 3,
    "kospi_lo": 29,
    "kosdaq_hi": 5,
-   "kosdaq_lo": 105
+   "kosdaq_lo": 104
   },
   {
    "d": "2026-11-03",
@@ -328,7 +321,7 @@
    "kospi_hi": 4,
    "kospi_lo": 122,
    "kosdaq_hi": 3,
-   "kosdaq_lo": 259
+   "kosdaq_lo": 258
   },
   {
    "d": "2026-11-10",
@@ -377,7 +370,7 @@
    "kospi_hi": 3,
    "kospi_lo": 92,
    "kosdaq_hi": 5,
-   "kosdaq_lo": 188
+   "kosdaq_lo": 187
   },
   {
    "d": "2026-11-19",
@@ -427,6 +420,13 @@
    "kospi_lo": 6,
    "kosdaq_hi": 8,
    "kosdaq_lo": 14
+  },
+  {
+   "d": "2026-11-30",
+   "kospi_hi": 3,
+   "kospi_lo": 5,
+   "kosdaq_hi": 16,
+   "kosdaq_lo": 7
   }
  ],
  "high": [
@@ -441,14 +441,14 @@
    "code": "008930"
   },
   {
-   "name": "롯데렌탈",
-   "mkt": "kospi",
-   "code": "089860"
-  },
-  {
    "name": "안랩",
    "mkt": "kosdaq",
    "code": "053800"
+  },
+  {
+   "name": "펌텍코리아",
+   "mkt": "kosdaq",
+   "code": "251970"
   },
   {
    "name": "디케이티",
@@ -461,9 +461,9 @@
    "code": "029460"
   },
   {
-   "name": "골프존홀딩스",
+   "name": "지니언스",
    "mkt": "kosdaq",
-   "code": "121440"
+   "code": "263860"
   },
   {
    "name": "심텍홀딩스",
@@ -471,9 +471,9 @@
    "code": "036710"
   },
   {
-   "name": "아이마켓코리아",
-   "mkt": "kospi",
-   "code": "122900"
+   "name": "제이브이엠",
+   "mkt": "kosdaq",
+   "code": "054950"
   },
   {
    "name": "디지털대성",
@@ -481,7 +481,7 @@
    "code": "068930"
   }
  ],
- "high_total": 13,
+ "high_total": 19,
  "low": [
   {
    "name": "ESR켄달스퀘어리츠",
@@ -489,29 +489,19 @@
    "code": "365550"
   },
   {
-   "name": "대신밸류리츠",
+   "name": "대동",
    "mkt": "kospi",
-   "code": "0030R0"
+   "code": "000490"
   },
   {
-   "name": "이연제약",
+   "name": "영진약품",
    "mkt": "kospi",
-   "code": "102460"
+   "code": "003520"
   },
   {
-   "name": "나인앤컴퍼니",
+   "name": "더네이쳐홀딩스",
    "mkt": "kosdaq",
-   "code": "366030"
-  },
-  {
-   "name": "휴비츠",
-   "mkt": "kosdaq",
-   "code": "065510"
-  },
-  {
-   "name": "옵티팜",
-   "mkt": "kosdaq",
-   "code": "153710"
+   "code": "298540"
   },
   {
    "name": "삼정펄프",
@@ -519,9 +509,19 @@
    "code": "009770"
   },
   {
-   "name": "지엘팜텍",
+   "name": "대교",
+   "mkt": "kospi",
+   "code": "019680"
+  },
+  {
+   "name": "SM C&C",
    "mkt": "kosdaq",
-   "code": "204840"
+   "code": "048550"
+  },
+  {
+   "name": "딥커머스",
+   "mkt": "kosdaq",
+   "code": "900110"
   },
   {
    "name": "에스씨디",
@@ -529,11 +529,11 @@
    "code": "042110"
   },
   {
-   "name": "신화인터텍",
+   "name": "케이디켐",
    "mkt": "kosdaq",
-   "code": "056700"
+   "code": "221980"
   }
  ],
- "low_total": 20,
- "updated_at": "2026-11-30 09:11 KST"
+ "low_total": 12,
+ "updated_at": "2026-12-01 09:15 KST"
 }
