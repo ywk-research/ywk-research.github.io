@@ -31,9 +31,43 @@
    "2026-11-23",
    "2026-11-24",
    "2026-11-25",
-   "2026-11-27"
+   "2026-11-27",
+   "2026-11-30"
   ],
   "items": [
+   {
+    "key": "1618627:pathfinder disciplined midcap equity etf",
+    "d": "2026-11-30",
+    "name": "Pathfinder Disciplined Midcap Equity ETF",
+    "ticker": "PFDM",
+    "cik": "1618627",
+    "issuer": "RBB Fund Trust",
+    "exchange": "Nasdaq",
+    "url": "https://www.sec.gov/Archives/edgar/data/1618627/000089418926032213/0000894189-26-032213-index.htm",
+    "ld": "2026-12-01"
+   },
+   {
+    "key": "872323:oakmark bond fund: etf class shares",
+    "d": "2026-11-30",
+    "name": "Oakmark Bond Fund: ETF Class Shares",
+    "ticker": "OAKCX",
+    "cik": "872323",
+    "issuer": "Harris Associates Investment Trust",
+    "exchange": "NYSE Arca",
+    "url": "https://www.sec.gov/Archives/edgar/data/872323/000110465926132650/0001104659-26-132650-index.htm",
+    "ld": "2026-12-01"
+   },
+   {
+    "key": "1517936:ft vest ant & target income etf",
+    "d": "2026-11-30",
+    "name": "FT Vest ANT & Target Income ETF",
+    "ticker": "XVAI",
+    "cik": "1517936",
+    "issuer": "First Trust Exchange-traded Fund IV",
+    "exchange": "Cboe BZX",
+    "url": "https://www.sec.gov/Archives/edgar/data/1517936/000144554626008996/0001445546-26-008996-index.htm",
+    "ld": "2026-12-01"
+   },
    {
     "key": "1976322:leverage shares samsung group etf",
     "d": "2026-11-27",
