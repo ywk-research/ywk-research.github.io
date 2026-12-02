@@ -32,9 +32,54 @@
    "2026-11-24",
    "2026-11-25",
    "2026-11-27",
-   "2026-11-30"
+   "2026-11-30",
+   "2026-12-01"
   ],
   "items": [
+   {
+    "key": "1350487:wisdomtree efficient copper plus copper miners fund",
+    "d": "2026-12-01",
+    "name": "WisdomTree Efficient Copper Plus Copper Miners Fund",
+    "ticker": "CPMN",
+    "cik": "1350487",
+    "issuer": "WisdomTree Trust",
+    "exchange": "Cboe BZX",
+    "url": "https://www.sec.gov/Archives/edgar/data/1350487/000121465926014914/0001214659-26-014914-index.htm",
+    "ld": "2026-12-02"
+   },
+   {
+    "key": "778206:shelton tactical growth & income etf",
+    "d": "2026-12-01",
+    "name": "Shelton Tactical Growth & Income ETF",
+    "ticker": "",
+    "cik": "778206",
+    "issuer": "Shelton Funds",
+    "exchange": "NYSE Arca",
+    "url": "https://www.sec.gov/Archives/edgar/data/778206/000199937126026609/0001999371-26-026609-index.htm",
+    "ld": "2026-12-02"
+   },
+   {
+    "key": "915802:alps premium income etf",
+    "d": "2026-12-01",
+    "name": "ALPS Premium Income ETF",
+    "ticker": "",
+    "cik": "915802",
+    "issuer": "Financial Investors Trust",
+    "exchange": "NYSE Arca",
+    "url": "https://www.sec.gov/Archives/edgar/data/915802/000139834426020989/0001398344-26-020989-index.htm",
+    "ld": "2026-12-02"
+   },
+   {
+    "key": "915802:alps n10 growth momentum & profitability etf",
+    "d": "2026-12-01",
+    "name": "ALPS N10 Growth Momentum & Profitability ETF",
+    "ticker": "",
+    "cik": "915802",
+    "issuer": "Financial Investors Trust",
+    "exchange": "NYSE Arca",
+    "url": "https://www.sec.gov/Archives/edgar/data/915802/000139834426020986/0001398344-26-020986-index.htm",
+    "ld": "2026-12-02"
+   },
    {
     "key": "1618627:pathfinder disciplined midcap equity etf",
     "d": "2026-11-30",
