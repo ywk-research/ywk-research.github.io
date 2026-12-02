@@ -1667,9 +1667,42 @@
  },
  "kr": {
   "source": "한국거래소(KRX) Open API",
-  "updated": "2026-11-30",
-  "listed": 1191,
+  "updated": "2026-12-01",
+  "listed": 1194,
   "items": [
+   {
+    "d": "2026-12-01",
+    "name": "TIGER 미국3개지수액티브",
+    "code": "0273T0",
+    "index": "S&P 500",
+    "close": 10025.0,
+    "close_txt": "10,025",
+    "aum": 2056,
+    "aum_txt": "2,056억",
+    "value": 531.5
+   },
+   {
+    "d": "2026-12-01",
+    "name": "IBK K-AI반도체코어테크TOP3채권혼합50",
+    "code": "0273G0",
+    "index": "FnGuide K-AI 반도체코어테크 TOP3 채권혼합 지수",
+    "close": 10960.0,
+    "close_txt": "10,960",
+    "aum": 252,
+    "aum_txt": "252억",
+    "value": 0.2
+   },
+   {
+    "d": "2026-12-01",
+    "name": "ACE 미국AI TOP6 Plus",
+    "code": "0279G0",
+    "index": "Akros U.S. AI TOP6 Plus 지수",
+    "close": 10395.0,
+    "close_txt": "10,395",
+    "aum": 104,
+    "aum_txt": "104억",
+    "value": 15.6
+   },
    {
     "d": "2026-11-24",
     "name": "TIGER 글로벌LLM액티브",
