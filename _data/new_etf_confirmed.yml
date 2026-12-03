@@ -198,3 +198,36 @@
 "2026-12-01":
   checked: true
   etfs: []
+"2026-12-02":
+  checked: true
+  etfs:
+    - ticker: MEMT
+      name: Tradr Triple Threat 2X Long Memory Daily ETF
+      issuer: Tradr
+      exchange: Cboe
+      src: https://www.prnewswire.com/news-releases/tradr-launches-new-triple-threat-and-single-stock-leveraged-etfs-302954139.html
+    - ticker: QUAT
+      name: Tradr Triple Threat 2X Long Quantum Daily ETF
+      issuer: Tradr
+      exchange: Cboe
+      src: https://www.prnewswire.com/news-releases/tradr-launches-new-triple-threat-and-single-stock-leveraged-etfs-302954139.html
+    - ticker: SPAT
+      name: Tradr Triple Threat 2X Long Space Daily ETF
+      issuer: Tradr
+      exchange: Cboe
+      src: https://www.prnewswire.com/news-releases/tradr-launches-new-triple-threat-and-single-stock-leveraged-etfs-302954139.html
+    - ticker: VLOX
+      name: Tradr 2X Long VLO Daily ETF
+      issuer: Tradr
+      exchange: Cboe
+      src: https://www.prnewswire.com/news-releases/tradr-launches-new-triple-threat-and-single-stock-leveraged-etfs-302954139.html
+    - ticker: FCEX
+      name: Tradr 2X Long FCEL Daily ETF
+      issuer: Tradr
+      exchange: Cboe
+      src: https://www.prnewswire.com/news-releases/tradr-launches-new-triple-threat-and-single-stock-leveraged-etfs-302954139.html
+    - ticker: MRVQ
+      name: Tradr 2X Short MRVL Daily ETF
+      issuer: Tradr
+      exchange: Cboe
+      src: https://www.prnewswire.com/news-releases/tradr-launches-new-triple-threat-and-single-stock-leveraged-etfs-302954139.html
