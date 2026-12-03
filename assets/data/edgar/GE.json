@@ -129,6 +129,50 @@
  ],
  "insider": [
   {
+   "d": "2026-12-01",
+   "filed": "2026-12-03",
+   "name": "Phillips John R, III",
+   "title": "Senior Vice President",
+   "code": "M",
+   "ad": "A",
+   "sh": 2722.0,
+   "px": 0.0,
+   "after": 5254.0
+  },
+  {
+   "d": "2026-12-01",
+   "filed": "2026-12-03",
+   "name": "Phillips John R, III",
+   "title": "Senior Vice President",
+   "code": "F",
+   "ad": "D",
+   "sh": 1338.0,
+   "px": 337.01,
+   "after": 3916.0
+  },
+  {
+   "d": "2026-12-01",
+   "filed": "2026-12-03",
+   "name": "Meisner Christian",
+   "title": "Senior Vice President",
+   "code": "M",
+   "ad": "A",
+   "sh": 6806.0,
+   "px": 0.0,
+   "after": 11667.0
+  },
+  {
+   "d": "2026-12-01",
+   "filed": "2026-12-03",
+   "name": "Meisner Christian",
+   "title": "Senior Vice President",
+   "code": "F",
+   "ad": "D",
+   "sh": 3154.0,
+   "px": 337.01,
+   "after": 8513.0
+  },
+  {
    "d": "2026-11-17",
    "filed": "2026-11-18",
    "name": "Procacci Riccardo",
@@ -413,50 +457,6 @@
    "sh": 678.0,
    "px": 0.0,
    "after": 941.0
-  },
-  {
-   "d": "2026-05-05",
-   "filed": "2026-05-07",
-   "name": "Billson Margaret S",
-   "title": "Director",
-   "code": "A",
-   "ad": "A",
-   "sh": 678.0,
-   "px": 0.0,
-   "after": 2830.0
-  },
-  {
-   "d": "2026-05-05",
-   "filed": "2026-05-07",
-   "name": "Bazin Sebastien",
-   "title": "Director",
-   "code": "A",
-   "ad": "A",
-   "sh": 678.0,
-   "px": 0.0,
-   "after": 2830.0
-  },
-  {
-   "d": "2026-05-01",
-   "filed": "2026-05-05",
-   "name": "Procacci Riccardo",
-   "title": "Senior Vice President",
-   "code": "M",
-   "ad": "A",
-   "sh": 966.0,
-   "px": 0.0,
-   "after": 32447.0
-  },
-  {
-   "d": "2026-05-01",
-   "filed": "2026-05-05",
-   "name": "Procacci Riccardo",
-   "title": "Senior Vice President",
-   "code": "F",
-   "ad": "D",
-   "sh": 416.0,
-   "px": 286.51,
-   "after": 32031.0
   }
  ],
  "inst": {
@@ -519,5 +519,5 @@
    }
   ]
  },
- "updated_at": "2026-11-24 19:52 KST"
+ "updated_at": "2026-12-04 07:00 KST"
 }

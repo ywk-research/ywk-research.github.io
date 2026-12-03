@@ -1,10 +1,9 @@
 {
  "us": {
   "source": "SEC EDGAR Form 8-A12B",
-  "updated": "2026-12-03",
-  "prev_day": "2026-12-02",
+  "updated": "2026-12-04",
+  "prev_day": "2026-12-03",
   "days": [
-   "2026-10-19",
    "2026-10-20",
    "2026-10-21",
    "2026-10-22",
@@ -250,7 +249,7 @@
     "key": "799127:vanguard u.s. small-mid cap active etf",
     "d": "2026-11-25",
     "name": "Vanguard U.S. Small-Mid Cap Active ETF",
-    "ticker": "",
+    "ticker": "VUSM",
     "cik": "799127",
     "issuer": "Vanguard Quantitative Funds",
     "exchange": "NYSE Arca",
@@ -1697,72 +1696,6 @@
     "exchange": "Cboe BZX",
     "url": "https://www.sec.gov/Archives/edgar/data/1501825/000119312526425935/0001193125-26-425935-index.htm",
     "ld": "2026-10-21"
-   },
-   {
-    "key": "1040674:ya columbus macro anti-debasement index etf",
-    "d": "2026-10-19",
-    "name": "YA Columbus Macro Anti-Debasement Index ETF",
-    "ticker": "",
-    "cik": "1040674",
-    "issuer": "Yorkville America Investment Trust",
-    "exchange": "NYSE Arca",
-    "url": "https://www.sec.gov/Archives/edgar/data/1040674/000104067426000181/0001040674-26-000181-index.htm",
-    "ld": "2026-10-20"
-   },
-   {
-    "key": "2081107:defiance ai infrastructure bond etf",
-    "d": "2026-10-19",
-    "name": "Defiance AI Infrastructure Bond ETF",
-    "ticker": "",
-    "cik": "2081107",
-    "issuer": "Tidal Trust V",
-    "exchange": "NYSE Arca",
-    "url": "https://www.sec.gov/Archives/edgar/data/2081107/000199937126023038/0001999371-26-023038-index.htm",
-    "ld": "2026-10-20"
-   },
-   {
-    "key": "1924868:yieldmax quantum portfolio option income etf",
-    "d": "2026-10-19",
-    "name": "YieldMax Quantum Portfolio Option Income ETF",
-    "ticker": "",
-    "cik": "1924868",
-    "issuer": "Tidal Trust II",
-    "exchange": "Nasdaq",
-    "url": "https://www.sec.gov/Archives/edgar/data/1924868/000199937126023013/0001999371-26-023013-index.htm",
-    "ld": "2026-10-20"
-   },
-   {
-    "key": "1081400:allspring strategic municipal bond fund - etf class",
-    "d": "2026-10-19",
-    "name": "Allspring Strategic Municipal Bond Fund - ETF Class",
-    "ticker": "",
-    "cik": "1081400",
-    "issuer": "Allspring Funds Trust",
-    "exchange": "Nasdaq",
-    "url": "https://www.sec.gov/Archives/edgar/data/1081400/000108140026000509/0001081400-26-000509-index.htm",
-    "ld": "2026-10-20"
-   },
-   {
-    "key": "1081400:allspring short-term high income fund - etf class",
-    "d": "2026-10-19",
-    "name": "Allspring Short-Term High Income Fund - ETF Class",
-    "ticker": "",
-    "cik": "1081400",
-    "issuer": "Allspring Funds Trust",
-    "exchange": "Nasdaq",
-    "url": "https://www.sec.gov/Archives/edgar/data/1081400/000108140026000509/0001081400-26-000509-index.htm",
-    "ld": "2026-10-20"
-   },
-   {
-    "key": "1081400:allspring high yield municipal bond fund - etf class",
-    "d": "2026-10-19",
-    "name": "Allspring High Yield Municipal Bond Fund - ETF Class",
-    "ticker": "",
-    "cik": "1081400",
-    "issuer": "Allspring Funds Trust",
-    "exchange": "Nasdaq",
-    "url": "https://www.sec.gov/Archives/edgar/data/1081400/000108140026000509/0001081400-26-000509-index.htm",
-    "ld": "2026-10-20"
    }
   ]
  },
