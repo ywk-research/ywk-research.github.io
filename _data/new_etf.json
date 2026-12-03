@@ -33,9 +33,65 @@
    "2026-11-25",
    "2026-11-27",
    "2026-11-30",
-   "2026-12-01"
+   "2026-12-01",
+   "2026-12-02"
   ],
   "items": [
+   {
+    "key": "1137360:vaneck new york 0-5 year muni ladder etf",
+    "d": "2026-12-02",
+    "name": "VanEck New York 0-5 Year Muni Ladder ETF",
+    "ticker": "NYV",
+    "cik": "1137360",
+    "issuer": "VanEck ETF Trust",
+    "exchange": "Cboe BZX",
+    "url": "https://www.sec.gov/Archives/edgar/data/1137360/000113736026001099/0001137360-26-001099-index.htm",
+    "ld": "2026-12-03"
+   },
+   {
+    "key": "1137360:vaneck california 0-5 year muni ladder etf",
+    "d": "2026-12-02",
+    "name": "VanEck California 0-5 Year Muni Ladder ETF",
+    "ticker": "CAV",
+    "cik": "1137360",
+    "issuer": "VanEck ETF Trust",
+    "exchange": "Cboe BZX",
+    "url": "https://www.sec.gov/Archives/edgar/data/1137360/000113736026001098/0001137360-26-001098-index.htm",
+    "ld": "2026-12-03"
+   },
+   {
+    "key": "1579881:calamos nasdaq autocallable growth etf",
+    "d": "2026-12-02",
+    "name": "Calamos Nasdaq Autocallable Growth ETF",
+    "ticker": "",
+    "cik": "1579881",
+    "issuer": "Calamos ETF Trust",
+    "exchange": "Nasdaq",
+    "url": "https://www.sec.gov/Archives/edgar/data/1579881/000110465926133678/0001104659-26-133678-index.htm",
+    "ld": "2026-12-03"
+   },
+   {
+    "key": "890540:johcm international opportunities etf",
+    "d": "2026-12-02",
+    "name": "JOHCM International Opportunities ETF",
+    "ticker": "JOHI",
+    "cik": "890540",
+    "issuer": "Advisors' Inner Circle Fund II",
+    "exchange": "",
+    "url": "https://www.sec.gov/Archives/edgar/data/890540/000139834426021109/0001398344-26-021109-index.htm",
+    "ld": "2026-12-03"
+   },
+   {
+    "key": "890540:johcm emerging markets etf",
+    "d": "2026-12-02",
+    "name": "JOHCM Emerging Markets ETF",
+    "ticker": "JEMP",
+    "cik": "890540",
+    "issuer": "Advisors' Inner Circle Fund II",
+    "exchange": "",
+    "url": "https://www.sec.gov/Archives/edgar/data/890540/000139834426021109/0001398344-26-021109-index.htm",
+    "ld": "2026-12-03"
+   },
    {
     "key": "1350487:wisdomtree efficient copper plus copper miners fund",
     "d": "2026-12-01",
