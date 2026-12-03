@@ -1,6 +1,6 @@
 {
  "source": "한국거래소(KRX) Open API",
- "d": "2026-12-01",
+ "d": "2026-12-02",
  "rules": {
   "kospi": "시가총액 1조 원 이상, 우선주·스팩 제외",
   "kosdaq": "시가총액 3,000억 원 이상, 우선주·스팩 제외"
@@ -8,228 +8,228 @@
  "kospi": {
   "gainers": [
    {
-    "name": "미래에셋생명",
-    "code": "085620",
-    "pct": 30.0,
-    "value": 469,
-    "value_txt": "469억"
+    "name": "LS",
+    "code": "006260",
+    "pct": 12.37,
+    "value": 705,
+    "value_txt": "705억"
+   },
+   {
+    "name": "케이씨텍",
+    "code": "281820",
+    "pct": 10.22,
+    "value": 398,
+    "value_txt": "398억"
    },
    {
     "name": "산일전기",
     "code": "062040",
-    "pct": 12.3,
-    "value": 854,
-    "value_txt": "854억"
+    "pct": 9.48,
+    "value": 1191,
+    "value_txt": "1,191억"
    },
    {
-    "name": "두산퓨얼셀",
-    "code": "336260",
-    "pct": 11.9,
-    "value": 545,
-    "value_txt": "545억"
+    "name": "가온전선",
+    "code": "000500",
+    "pct": 8.48,
+    "value": 1120,
+    "value_txt": "1,120억"
    },
    {
-    "name": "한온시스템",
-    "code": "018880",
-    "pct": 8.18,
-    "value": 497,
-    "value_txt": "497억"
-   },
-   {
-    "name": "한화시스템",
-    "code": "272210",
-    "pct": 8.1,
-    "value": 636,
-    "value_txt": "636억"
+    "name": "LS ELECTRIC",
+    "code": "010120",
+    "pct": 7.36,
+    "value": 1900,
+    "value_txt": "1,900억"
    }
   ],
   "losers": [
    {
-    "name": "넷마블",
-    "code": "251270",
-    "pct": -4.67,
-    "value": 63,
-    "value_txt": "63억"
+    "name": "엘앤에프",
+    "code": "066970",
+    "pct": -10.29,
+    "value": 1090,
+    "value_txt": "1,090억"
    },
    {
     "name": "이수스페셜티케미컬",
     "code": "457190",
-    "pct": -4.57,
-    "value": 258,
-    "value_txt": "258억"
+    "pct": -5.26,
+    "value": 283,
+    "value_txt": "283억"
    },
    {
-    "name": "SK바이오팜",
-    "code": "326030",
-    "pct": -4.24,
-    "value": 261,
-    "value_txt": "261억"
+    "name": "키움증권",
+    "code": "039490",
+    "pct": -4.66,
+    "value": 333,
+    "value_txt": "333억"
    },
    {
-    "name": "호텔신라",
-    "code": "008770",
-    "pct": -3.97,
-    "value": 80,
-    "value_txt": "80억"
+    "name": "두산퓨얼셀",
+    "code": "336260",
+    "pct": -3.76,
+    "value": 281,
+    "value_txt": "281억"
    },
    {
-    "name": "DN오토모티브",
-    "code": "007340",
-    "pct": -3.93,
-    "value": 41,
-    "value_txt": "41억"
+    "name": "코스모신소재",
+    "code": "005070",
+    "pct": -3.7,
+    "value": 40,
+    "value_txt": "40억"
    }
   ],
   "value": [
    {
     "name": "SK하이닉스",
     "code": "000660",
-    "pct": 1.86,
-    "value": 65395,
-    "value_txt": "6조 5,395억"
+    "pct": 2.46,
+    "value": 48976,
+    "value_txt": "4조 8,976억"
    },
    {
     "name": "삼성전자",
     "code": "005930",
-    "pct": 0.78,
-    "value": 34802,
-    "value_txt": "3조 4,802억"
+    "pct": 1.19,
+    "value": 33151,
+    "value_txt": "3조 3,151억"
    },
    {
     "name": "삼성전기",
     "code": "009150",
-    "pct": 2.84,
-    "value": 10250,
-    "value_txt": "1조 250억"
+    "pct": 5.74,
+    "value": 10389,
+    "value_txt": "1조 389억"
    },
    {
     "name": "SK스퀘어",
     "code": "402340",
-    "pct": 4.55,
-    "value": 5277,
-    "value_txt": "5,277억"
+    "pct": 3.85,
+    "value": 6317,
+    "value_txt": "6,317억"
    },
    {
-    "name": "삼성SDI",
-    "code": "006400",
-    "pct": 0.85,
-    "value": 2619,
-    "value_txt": "2,619억"
+    "name": "대원전선",
+    "code": "006340",
+    "pct": 29.95,
+    "value": 3259,
+    "value_txt": "3,259억"
    }
   ]
  },
  "kosdaq": {
   "gainers": [
    {
-    "name": "젬백스",
-    "code": "082270",
-    "pct": 29.93,
-    "value": 160,
-    "value_txt": "160억"
+    "name": "카페24",
+    "code": "042000",
+    "pct": 21.75,
+    "value": 211,
+    "value_txt": "211억"
    },
    {
-    "name": "비나텍",
-    "code": "126340",
-    "pct": 24.05,
-    "value": 1083,
-    "value_txt": "1,083억"
+    "name": "가온칩스",
+    "code": "399720",
+    "pct": 10.73,
+    "value": 172,
+    "value_txt": "172억"
    },
    {
-    "name": "아이씨티케이",
-    "code": "456010",
-    "pct": 21.55,
-    "value": 1826,
-    "value_txt": "1,826억"
+    "name": "세미파이브",
+    "code": "490470",
+    "pct": 9.53,
+    "value": 617,
+    "value_txt": "617억"
    },
    {
-    "name": "한컴",
-    "code": "030520",
-    "pct": 19.29,
-    "value": 415,
-    "value_txt": "415억"
+    "name": "CJ ENM",
+    "code": "035760",
+    "pct": 8.7,
+    "value": 85,
+    "value_txt": "85억"
    },
    {
-    "name": "엘리스",
-    "code": "0158S0",
-    "pct": 18.45,
-    "value": 706,
-    "value_txt": "706억"
+    "name": "에프에스티",
+    "code": "036810",
+    "pct": 7.32,
+    "value": 104,
+    "value_txt": "104억"
    }
   ],
   "losers": [
    {
-    "name": "오스코텍",
-    "code": "039200",
-    "pct": -13.83,
-    "value": 206,
-    "value_txt": "206억"
+    "name": "성호전자",
+    "code": "043260",
+    "pct": -15.31,
+    "value": 2630,
+    "value_txt": "2,630억"
    },
    {
-    "name": "인제니아테라퓨틱스(Reg.S)",
-    "code": "950260",
-    "pct": -10.94,
-    "value": 282,
-    "value_txt": "282억"
-   },
-   {
-    "name": "큐리옥스바이오시스템즈",
-    "code": "445680",
-    "pct": -8.33,
-    "value": 68,
-    "value_txt": "68억"
-   },
-   {
-    "name": "에임드바이오",
-    "code": "0009K0",
-    "pct": -7.57,
-    "value": 80,
-    "value_txt": "80억"
-   },
-   {
-    "name": "케이엠더블유",
-    "code": "032500",
-    "pct": -7.37,
-    "value": 143,
-    "value_txt": "143억"
-   }
-  ],
-  "value": [
-   {
-    "name": "엑스게이트",
-    "code": "356680",
-    "pct": 5.28,
-    "value": 2721,
-    "value_txt": "2,721억"
-   },
-   {
-    "name": "주성엔지니어링",
-    "code": "036930",
-    "pct": -1.8,
-    "value": 2658,
-    "value_txt": "2,658억"
-   },
-   {
-    "name": "에이엘로봇",
-    "code": "471800",
-    "pct": 12.79,
-    "value": 2135,
-    "value_txt": "2,135억"
-   },
-   {
-    "name": "아이씨티케이",
-    "code": "456010",
-    "pct": 21.55,
-    "value": 1826,
-    "value_txt": "1,826억"
+    "name": "아이쓰리시스템",
+    "code": "214430",
+    "pct": -7.86,
+    "value": 34,
+    "value_txt": "34억"
    },
    {
     "name": "원익홀딩스",
     "code": "030530",
-    "pct": 0.91,
-    "value": 1746,
-    "value_txt": "1,746억"
+    "pct": -7.8,
+    "value": 1585,
+    "value_txt": "1,585억"
+   },
+   {
+    "name": "안랩",
+    "code": "053800",
+    "pct": -7.75,
+    "value": 1595,
+    "value_txt": "1,595억"
+   },
+   {
+    "name": "시노펙스",
+    "code": "025320",
+    "pct": -7.73,
+    "value": 28,
+    "value_txt": "28억"
+   }
+  ],
+  "value": [
+   {
+    "name": "성호전자",
+    "code": "043260",
+    "pct": -15.31,
+    "value": 2630,
+    "value_txt": "2,630억"
+   },
+   {
+    "name": "주성엔지니어링",
+    "code": "036930",
+    "pct": 1.1,
+    "value": 2263,
+    "value_txt": "2,263억"
+   },
+   {
+    "name": "안랩",
+    "code": "053800",
+    "pct": -7.75,
+    "value": 1595,
+    "value_txt": "1,595억"
+   },
+   {
+    "name": "원익홀딩스",
+    "code": "030530",
+    "pct": -7.8,
+    "value": 1585,
+    "value_txt": "1,585억"
+   },
+   {
+    "name": "HPSP",
+    "code": "403870",
+    "pct": 4.92,
+    "value": 1451,
+    "value_txt": "1,451억"
    }
   ]
  },
- "updated_at": "2026-12-02 10:04 KST"
+ "updated_at": "2026-12-03 10:21 KST"
 }
