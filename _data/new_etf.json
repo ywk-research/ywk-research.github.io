@@ -33,9 +33,32 @@
    "2026-11-27",
    "2026-11-30",
    "2026-12-01",
-   "2026-12-02"
+   "2026-12-02",
+   "2026-12-03"
   ],
   "items": [
+   {
+    "key": "1804196:ishares systematic treasury active etf",
+    "d": "2026-12-03",
+    "name": "iShares Systematic Treasury Active ETF",
+    "ticker": "",
+    "cik": "1804196",
+    "issuer": "BlackRock ETF Trust II",
+    "exchange": "Cboe BZX",
+    "url": "https://www.sec.gov/Archives/edgar/data/1804196/000119312526486395/0001193125-26-486395-index.htm",
+    "ld": "2026-12-04"
+   },
+   {
+    "key": "1928561:bitwise janus henderson ai infrastructure credit etf",
+    "d": "2026-12-03",
+    "name": "Bitwise Janus Henderson AI Infrastructure Credit ETF",
+    "ticker": "",
+    "cik": "1928561",
+    "issuer": "Bitwise Funds Trust",
+    "exchange": "NYSE Arca",
+    "url": "https://www.sec.gov/Archives/edgar/data/1928561/000121390026126113/0001213900-26-126113-index.htm",
+    "ld": "2026-12-04"
+   },
    {
     "key": "1137360:vaneck new york 0-5 year muni ladder etf",
     "d": "2026-12-02",
