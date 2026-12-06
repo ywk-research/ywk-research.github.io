@@ -1,12 +1,9 @@
 {
  "us": {
   "source": "SEC EDGAR Form 8-A12B",
-  "updated": "2026-12-04",
-  "prev_day": "2026-12-03",
+  "updated": "2026-12-07",
+  "prev_day": "2026-12-04",
   "days": [
-   "2026-10-20",
-   "2026-10-21",
-   "2026-10-22",
    "2026-10-23",
    "2026-10-26",
    "2026-10-27",
@@ -34,9 +31,142 @@
    "2026-11-30",
    "2026-12-01",
    "2026-12-02",
-   "2026-12-03"
+   "2026-12-03",
+   "2026-12-04"
   ],
   "items": [
+   {
+    "key": "1924868:carbon collective long horizon core equity etf",
+    "d": "2026-12-04",
+    "name": "Carbon Collective Long Horizon Core Equity ETF",
+    "ticker": "CCLO",
+    "cik": "1924868",
+    "issuer": "Tidal Trust II",
+    "exchange": "Nasdaq",
+    "url": "https://www.sec.gov/Archives/edgar/data/1924868/000199937126026965/0001999371-26-026965-index.htm",
+    "ld": "2026-12-07"
+   },
+   {
+    "key": "1976517:roundhill quantum computing etf",
+    "d": "2026-12-04",
+    "name": "Roundhill Quantum Computing ETF",
+    "ticker": "",
+    "cik": "1976517",
+    "issuer": "Roundhill ETF Trust",
+    "exchange": "Cboe BZX",
+    "url": "https://www.sec.gov/Archives/edgar/data/1976517/000139834426021352/0001398344-26-021352-index.htm",
+    "ld": "2026-12-07"
+   },
+   {
+    "key": "1676326:eaton vance short duration municipal opportunities etf",
+    "d": "2026-12-04",
+    "name": "Eaton Vance Short Duration Municipal Opportunities ETF",
+    "ticker": "",
+    "cik": "1676326",
+    "issuer": "Morgan Stanley ETF Trust",
+    "exchange": "Nasdaq",
+    "url": "https://www.sec.gov/Archives/edgar/data/1676326/000110465926134721/0001104659-26-134721-index.htm",
+    "ld": "2026-12-07"
+   },
+   {
+    "key": "1676326:eaton vance new york municipal income etf",
+    "d": "2026-12-04",
+    "name": "Eaton Vance New York Municipal Income ETF",
+    "ticker": "",
+    "cik": "1676326",
+    "issuer": "Morgan Stanley ETF Trust",
+    "exchange": "Nasdaq",
+    "url": "https://www.sec.gov/Archives/edgar/data/1676326/000110465926134721/0001104659-26-134721-index.htm",
+    "ld": "2026-12-07"
+   },
+   {
+    "key": "1676326:eaton vance national ultra-short municipal income etf",
+    "d": "2026-12-04",
+    "name": "Eaton Vance National Ultra-Short Municipal Income ETF",
+    "ticker": "",
+    "cik": "1676326",
+    "issuer": "Morgan Stanley ETF Trust",
+    "exchange": "Nasdaq",
+    "url": "https://www.sec.gov/Archives/edgar/data/1676326/000110465926134721/0001104659-26-134721-index.htm",
+    "ld": "2026-12-07"
+   },
+   {
+    "key": "1676326:eaton vance national municipal income etf",
+    "d": "2026-12-04",
+    "name": "Eaton Vance National Municipal Income ETF",
+    "ticker": "",
+    "cik": "1676326",
+    "issuer": "Morgan Stanley ETF Trust",
+    "exchange": "Nasdaq",
+    "url": "https://www.sec.gov/Archives/edgar/data/1676326/000110465926134721/0001104659-26-134721-index.htm",
+    "ld": "2026-12-07"
+   },
+   {
+    "key": "1676326:eaton vance municipal opportunities etf",
+    "d": "2026-12-04",
+    "name": "Eaton Vance Municipal Opportunities ETF",
+    "ticker": "",
+    "cik": "1676326",
+    "issuer": "Morgan Stanley ETF Trust",
+    "exchange": "Nasdaq",
+    "url": "https://www.sec.gov/Archives/edgar/data/1676326/000110465926134721/0001104659-26-134721-index.htm",
+    "ld": "2026-12-07"
+   },
+   {
+    "key": "1676326:eaton vance high yield municipal income etf",
+    "d": "2026-12-04",
+    "name": "Eaton Vance High Yield Municipal Income ETF",
+    "ticker": "",
+    "cik": "1676326",
+    "issuer": "Morgan Stanley ETF Trust",
+    "exchange": "Nasdaq",
+    "url": "https://www.sec.gov/Archives/edgar/data/1676326/000110465926134721/0001104659-26-134721-index.htm",
+    "ld": "2026-12-07"
+   },
+   {
+    "key": "1676326:eaton vance california municipal opportunities etf",
+    "d": "2026-12-04",
+    "name": "Eaton Vance California Municipal Opportunities ETF",
+    "ticker": "",
+    "cik": "1676326",
+    "issuer": "Morgan Stanley ETF Trust",
+    "exchange": "Nasdaq",
+    "url": "https://www.sec.gov/Archives/edgar/data/1676326/000110465926134721/0001104659-26-134721-index.htm",
+    "ld": "2026-12-07"
+   },
+   {
+    "key": "88525:guggenheim core plus bond etf",
+    "d": "2026-12-04",
+    "name": "Guggenheim Core Plus Bond ETF",
+    "ticker": "GICP",
+    "cik": "88525",
+    "issuer": "Guggenheim Funds Trust",
+    "exchange": "NYSE Arca",
+    "url": "https://www.sec.gov/Archives/edgar/data/88525/000207184426001981/0002071844-26-001981-index.htm",
+    "ld": "2026-12-07"
+   },
+   {
+    "key": "1969674:causeway international equity etf",
+    "d": "2026-12-04",
+    "name": "Causeway International Equity ETF",
+    "ticker": "CWIE",
+    "cik": "1969674",
+    "issuer": "2023 ETF Series Trust",
+    "exchange": "NYSE Arca",
+    "url": "https://www.sec.gov/Archives/edgar/data/1969674/000199937126026992/0001999371-26-026992-index.htm",
+    "ld": "2026-12-07"
+   },
+   {
+    "key": "1969674:causeway emerging markets equity etf",
+    "d": "2026-12-04",
+    "name": "Causeway Emerging Markets Equity ETF",
+    "ticker": "CWEM",
+    "cik": "1969674",
+    "issuer": "2023 ETF Series Trust",
+    "exchange": "NYSE Arca",
+    "url": "https://www.sec.gov/Archives/edgar/data/1969674/000199937126026992/0001999371-26-026992-index.htm",
+    "ld": "2026-12-07"
+   },
    {
     "key": "1804196:ishares systematic treasury active etf",
     "d": "2026-12-03",
@@ -1609,116 +1739,6 @@
     "exchange": "NYSE Arca",
     "url": "https://www.sec.gov/Archives/edgar/data/1478482/000119312526429620/0001193125-26-429620-index.htm",
     "ld": "2026-10-26"
-   },
-   {
-    "key": "1655589:franklin us innovation bitcoin drip index etf",
-    "d": "2026-10-22",
-    "name": "Franklin US Innovation Bitcoin DRIP Index ETF",
-    "ticker": "",
-    "cik": "1655589",
-    "issuer": "Franklin Templeton ETF Trust",
-    "exchange": "Nasdaq",
-    "url": "https://www.sec.gov/Archives/edgar/data/1655589/000207184426001456/0002071844-26-001456-index.htm",
-    "ld": "2026-10-23"
-   },
-   {
-    "key": "1655589:franklin us equity bitcoin drip index etf",
-    "d": "2026-10-22",
-    "name": "Franklin US Equity Bitcoin DRIP Index ETF",
-    "ticker": "",
-    "cik": "1655589",
-    "issuer": "Franklin Templeton ETF Trust",
-    "exchange": "Nasdaq",
-    "url": "https://www.sec.gov/Archives/edgar/data/1655589/000207184426001456/0002071844-26-001456-index.htm",
-    "ld": "2026-10-23"
-   },
-   {
-    "key": "1496608:ab us research advanced etf",
-    "d": "2026-10-22",
-    "name": "AB US Research Advanced ETF",
-    "ticker": "RADD",
-    "cik": "1496608",
-    "issuer": "AB Active ETFs, Inc.",
-    "exchange": "Nasdaq",
-    "url": "https://www.sec.gov/Archives/edgar/data/1496608/000091957426007130/0000919574-26-007130-index.htm",
-    "ld": "2026-10-23"
-   },
-   {
-    "key": "2081107:defiance china quantum etf",
-    "d": "2026-10-21",
-    "name": "Defiance China Quantum ETF",
-    "ticker": "",
-    "cik": "2081107",
-    "issuer": "Tidal Trust V",
-    "exchange": "Cboe BZX",
-    "url": "https://www.sec.gov/Archives/edgar/data/2081107/000199937126023178/0001999371-26-023178-index.htm",
-    "ld": "2026-10-22"
-   },
-   {
-    "key": "1924447:thor conservative risk dynamic etf",
-    "d": "2026-10-21",
-    "name": "THOR Conservative Risk Dynamic ETF",
-    "ticker": "",
-    "cik": "1924447",
-    "issuer": "THOR Financial Technologies Trust",
-    "exchange": "",
-    "url": "https://www.sec.gov/Archives/edgar/data/1924447/000158064226007005/0001580642-26-007005-index.htm",
-    "ld": "2026-10-22"
-   },
-   {
-    "key": "1683471:xetfs samsung group etf",
-    "d": "2026-10-21",
-    "name": "xETFs Samsung Group ETF",
-    "ticker": "",
-    "cik": "1683471",
-    "issuer": "Listed Funds Trust",
-    "exchange": "Nasdaq",
-    "url": "https://www.sec.gov/Archives/edgar/data/1683471/000089418926029544/0000894189-26-029544-index.htm",
-    "ld": "2026-10-22"
-   },
-   {
-    "key": "1683471:xetfs hyundai group etf",
-    "d": "2026-10-21",
-    "name": "xETFs Hyundai Group ETF",
-    "ticker": "",
-    "cik": "1683471",
-    "issuer": "Listed Funds Trust",
-    "exchange": "Nasdaq",
-    "url": "https://www.sec.gov/Archives/edgar/data/1683471/000089418926029544/0000894189-26-029544-index.htm",
-    "ld": "2026-10-22"
-   },
-   {
-    "key": "1683471:overlay shares nasdaq 100 income etf",
-    "d": "2026-10-21",
-    "name": "Overlay Shares Nasdaq 100 Income ETF",
-    "ticker": "",
-    "cik": "1683471",
-    "issuer": "Listed Funds Trust",
-    "exchange": "Cboe BZX",
-    "url": "https://www.sec.gov/Archives/edgar/data/1683471/000089418926029521/0000894189-26-029521-index.htm",
-    "ld": "2026-10-22"
-   },
-   {
-    "key": "1137360:vaneck em focus inflation bond etf",
-    "d": "2026-10-20",
-    "name": "VanEck EM Focus Inflation Bond ETF",
-    "ticker": "",
-    "cik": "1137360",
-    "issuer": "VanEck ETF Trust",
-    "exchange": "NYSE Arca",
-    "url": "https://www.sec.gov/Archives/edgar/data/1137360/000113736026000970/0001137360-26-000970-index.htm",
-    "ld": "2026-10-21"
-   },
-   {
-    "key": "1501825:hartford alpha capture international equity etf",
-    "d": "2026-10-20",
-    "name": "Hartford Alpha Capture International Equity ETF",
-    "ticker": "ACIN",
-    "cik": "1501825",
-    "issuer": "Hartford Funds Exchange-Traded Trust",
-    "exchange": "Cboe BZX",
-    "url": "https://www.sec.gov/Archives/edgar/data/1501825/000119312526425935/0001193125-26-425935-index.htm",
-    "ld": "2026-10-21"
    }
   ]
  },
@@ -1924,83 +1944,6 @@
     "aum": 81,
     "aum_txt": "81억",
     "value": 1.1
-   },
-   {
-    "d": "2026-10-20",
-    "name": "KODEX 27-12 금융채(AA-이상)액티브",
-    "code": "0254C0",
-    "index": "KAP 27-12 금융채 총수익 지수(AA-이상)",
-    "close": 100035.0,
-    "close_txt": "100,035",
-    "aum": 2001,
-    "aum_txt": "2,001억",
-    "value": 0.0
-   },
-   {
-    "d": "2026-10-20",
-    "name": "TIGER 글로벌MLCC&기판",
-    "code": "0255E0",
-    "index": "Solactive-KEDI Global MLCC and Semiconductor Substrate 지수(Price Return)",
-    "close": 9535.0,
-    "close_txt": "9,535",
-    "aum": 1083,
-    "aum_txt": "1,083억",
-    "value": 27.3
-   },
-   {
-    "d": "2026-10-20",
-    "name": "KODEX 미국배당다우존스액티브",
-    "code": "0254S0",
-    "index": "Dow Jones U.S. Dividend 100 Price Return Index",
-    "close": 9955.0,
-    "close_txt": "9,955",
-    "aum": 994,
-    "aum_txt": "994억",
-    "value": 60.2
-   },
-   {
-    "d": "2026-10-20",
-    "name": "1Q 엔비디아고정미국AI반도체",
-    "code": "0256C0",
-    "index": "iSelect 엔비디아고정미국AI반도체",
-    "close": 10030.0,
-    "close_txt": "10,030",
-    "aum": 172,
-    "aum_txt": "172억",
-    "value": 4.1
-   },
-   {
-    "d": "2026-10-20",
-    "name": "RISE 반도체소부장액티브",
-    "code": "0254H0",
-    "index": "KEDI 반도체소부장 지수",
-    "close": 8565.0,
-    "close_txt": "8,565",
-    "aum": 171,
-    "aum_txt": "171억",
-    "value": 45.3
-   },
-   {
-    "d": "2026-10-20",
-    "name": "ACE 미국CPU반도체TOP3+",
-    "code": "0252V0",
-    "index": "FnGuide 미국 CPU 반도체 TOP3+ 지수",
-    "close": 10030.0,
-    "close_txt": "10,030",
-    "aum": 81,
-    "aum_txt": "81억",
-    "value": 38.0
-   },
-   {
-    "d": "2026-10-20",
-    "name": "마이티 미국피지컬AI액티브",
-    "code": "0236J0",
-    "index": "iSelect 미국 피지컬 AI 지수",
-    "close": 9860.0,
-    "close_txt": "9,860",
-    "aum": 80,
-    "aum_txt": "80억",
-    "value": 0.2
    }
   ]
  }
