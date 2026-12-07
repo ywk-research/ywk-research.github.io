@@ -22,6 +22,13 @@
  },
  "filings": [
   [
+   "2026-12-07",
+   "424B5",
+   "424B5",
+   "",
+   "https://www.sec.gov/Archives/edgar/data/1101239/000110465926135038/tm2630906-1_424b5.htm"
+  ],
+  [
    "2026-11-16",
    "CERT",
    "EQIX NOVEMBER 2026 CERT",
@@ -118,13 +125,6 @@
    "424B5",
    "",
    "https://www.sec.gov/Archives/edgar/data/1101239/000110465926088496/tm2621537-1_424b5.htm"
-  ],
-  [
-   "2026-07-29",
-   "8-K",
-   "8-K",
-   "1.01,1.02,2.03,9.01",
-   "https://www.sec.gov/Archives/edgar/data/1101239/000110123926000148/eqix-20260727.htm"
   ]
  ],
  "insider": [
@@ -519,5 +519,5 @@
    }
   ]
  },
- "updated_at": "2026-12-04 07:00 KST"
+ "updated_at": "2026-12-08 06:07 KST"
 }

@@ -1,10 +1,9 @@
 {
  "us": {
   "source": "SEC EDGAR Form 8-A12B",
-  "updated": "2026-12-07",
-  "prev_day": "2026-12-04",
+  "updated": "2026-12-08",
+  "prev_day": "2026-12-07",
   "days": [
-   "2026-10-23",
    "2026-10-26",
    "2026-10-27",
    "2026-10-28",
@@ -1695,50 +1694,6 @@
     "exchange": "NYSE Arca",
     "url": "https://www.sec.gov/Archives/edgar/data/1355064/000158064226007095/0001580642-26-007095-index.htm",
     "ld": "2026-10-27"
-   },
-   {
-    "key": "1760588:zacks small-cap core etf",
-    "d": "2026-10-23",
-    "name": "Zacks Small-Cap Core ETF",
-    "ticker": "",
-    "cik": "1760588",
-    "issuer": "Zacks Trust",
-    "exchange": "Cboe BZX",
-    "url": "https://www.sec.gov/Archives/edgar/data/1760588/000158064226007076/0001580642-26-007076-index.htm",
-    "ld": "2026-10-26"
-   },
-   {
-    "key": "1760588:zacks all-cap core etf",
-    "d": "2026-10-23",
-    "name": "Zacks All-Cap Core ETF",
-    "ticker": "",
-    "cik": "1760588",
-    "issuer": "Zacks Trust",
-    "exchange": "Cboe BZX",
-    "url": "https://www.sec.gov/Archives/edgar/data/1760588/000158064226007076/0001580642-26-007076-index.htm",
-    "ld": "2026-10-26"
-   },
-   {
-    "key": "1727074:pgim active high yield bond etf",
-    "d": "2026-10-23",
-    "name": "PGIM Active High Yield Bond ETF",
-    "ticker": "PHYL",
-    "cik": "1727074",
-    "issuer": "Pgim ETF Trust",
-    "exchange": "Cboe BZX",
-    "url": "https://www.sec.gov/Archives/edgar/data/1727074/000172707426000151/0001727074-26-000151-index.htm",
-    "ld": "2026-10-26"
-   },
-   {
-    "key": "1478482:john hancock international dynamic growth select etf",
-    "d": "2026-10-23",
-    "name": "John Hancock International Dynamic Growth Select ETF",
-    "ticker": "",
-    "cik": "1478482",
-    "issuer": "John Hancock Exchange-Traded Fund Trust",
-    "exchange": "NYSE Arca",
-    "url": "https://www.sec.gov/Archives/edgar/data/1478482/000119312526429620/0001193125-26-429620-index.htm",
-    "ld": "2026-10-26"
    }
   ]
  },
