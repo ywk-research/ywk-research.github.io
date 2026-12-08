@@ -52,9 +52,9 @@
   [
    "2026-11-04",
    "424B2",
-   "424B2",
+   "EX-FILING FEES",
    "",
-   "https://www.sec.gov/Archives/edgar/data/1101239/000110465926122752/tm2628000-4_424b2.htm"
+   "https://www.sec.gov/Archives/edgar/data/1101239/000110465926122752/tm2628000d4_ex-filingfees.htm"
   ],
   [
    "2026-11-03",
@@ -73,16 +73,16 @@
   [
    "2026-10-28",
    "S-3ASR",
-   "S-3ASR",
+   "EX-FILING FEES",
    "",
-   "https://www.sec.gov/Archives/edgar/data/1101239/000110465926119687/tm2628001-1_s3asr.htm"
+   "https://www.sec.gov/Archives/edgar/data/1101239/000110465926119687/tm2628001d1_ex-filingfees.htm"
   ],
   [
    "2026-10-28",
    "S-3ASR",
-   "S-3ASR",
+   "EX-FILING FEES",
    "",
-   "https://www.sec.gov/Archives/edgar/data/1101239/000110465926119683/tm2628000-1_s3asr.htm"
+   "https://www.sec.gov/Archives/edgar/data/1101239/000110465926119683/tm2628000d1_ex-filingfees.htm"
   ],
   [
    "2026-10-28",
@@ -108,9 +108,9 @@
   [
    "2026-07-31",
    "424B2",
-   "424B2",
+   "EX-FILING FEES",
    "",
-   "https://www.sec.gov/Archives/edgar/data/1101239/000110465926089246/tm2621537-2_424b2.htm"
+   "https://www.sec.gov/Archives/edgar/data/1101239/000110465926089246/tm2621537d2_ex-filingfees.htm"
   ],
   [
    "2026-07-31",
@@ -519,5 +519,5 @@
    }
   ]
  },
- "updated_at": "2026-12-08 06:07 KST"
+ "updated_at": "2026-12-08 19:28 KST"
 }
