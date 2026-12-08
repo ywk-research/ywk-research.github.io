@@ -23,6 +23,13 @@
  "filings": [
   [
    "2026-12-08",
+   "424B2",
+   "424B2",
+   "",
+   "https://www.sec.gov/Archives/edgar/data/1101239/000110465926135586/tm2630906-2_424b2.htm"
+  ],
+  [
+   "2026-12-08",
    "FWP",
    "FWP",
    "",
@@ -118,13 +125,6 @@
    "EX-FILING FEES",
    "",
    "https://www.sec.gov/Archives/edgar/data/1101239/000110465926089246/tm2621537d2_ex-filingfees.htm"
-  ],
-  [
-   "2026-07-31",
-   "FWP",
-   "FWP",
-   "",
-   "https://www.sec.gov/Archives/edgar/data/1101239/000110465926088885/tm2621537d3_fwp.htm"
   ]
  ],
  "insider": [
@@ -519,5 +519,5 @@
    }
   ]
  },
- "updated_at": "2026-12-09 06:00 KST"
+ "updated_at": "2026-12-09 06:58 KST"
 }
