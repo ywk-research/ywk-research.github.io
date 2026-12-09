@@ -240,3 +240,11 @@
 "2026-12-07":
   checked: true
   etfs: []
+"2026-12-08":
+  checked: true
+  etfs:
+    - ticker: GICP
+      name: Guggenheim Core Plus Bond ETF
+      issuer: Guggenheim Investments
+      exchange: NYSE Arca
+      src: https://www.globenewswire.com/news-release/2026/12/08/3417426/16530/en/guggenheim-expands-income-focused-active-etf-lineup-with-launch-of-guggenheim-core-plus-bond-etf.html
