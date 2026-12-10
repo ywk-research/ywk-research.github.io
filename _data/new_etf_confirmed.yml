@@ -248,3 +248,21 @@
       issuer: Guggenheim Investments
       exchange: NYSE Arca
       src: https://www.globenewswire.com/news-release/2026/12/08/3417426/16530/en/guggenheim-expands-income-focused-active-etf-lineup-with-launch-of-guggenheim-core-plus-bond-etf.html
+"2026-12-09":
+  checked: true
+  etfs:
+    - ticker: QC
+      name: Roundhill Quantum Computing ETF
+      issuer: Roundhill Investments
+      exchange: Cboe BZX
+      src: https://roundhillinvestments.com/etf/qc/
+    - ticker: CCLO
+      name: Carbon Collective Long Horizon Core Equity ETF
+      issuer: Carbon Collective
+      exchange: Nasdaq
+      src: https://www.nasdaqtrader.com/TraderNews.aspx?id=ETP2026-202
+    - ticker: CAGQ
+      name: Calamos Nasdaq Autocallable Growth ETF
+      issuer: Calamos Investments
+      exchange: Nasdaq
+      src: https://www.prnewswire.com/news-releases/calamos-reinvents-growth-investing-with-cagq-enhancing-compounding-potential-of-the-nasdaq-100-worlds-leading-capital-appreciation-engine-302961205.html
