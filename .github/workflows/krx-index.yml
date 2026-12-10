@@ -22,6 +22,8 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
+    # 평소 10~12분, KRX 캐시가 비면 15분쯤 더 걸린다
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
 
@@ -38,7 +40,10 @@ jobs:
           key: krx-state-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: krx-state-
 
+      # KRX가 끝내 응답하지 않아도 해외·매크로 등 나머지 데이터는 커밋하고, 실행 결과는 맨 끝에서 실패로 남긴다
       - name: KRX 지수·종목 받아오기 (이평선 크로스 포함)
+        id: krx
+        continue-on-error: true
         env:
           KRX_API_KEY: ${{ secrets.KRX_API_KEY }}
         run: python tools/fetch_krx.py
@@ -140,3 +145,9 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || echo "Pages 재빌드 요청 실패(다음 푸시 때 반영됩니다)"
+
+      - name: KRX 수집 실패 표시
+        if: steps.krx.outcome == 'failure'
+        run: |
+          echo "::error::KRX 지수·종목 수집이 실패했습니다(위 'KRX 지수·종목 받아오기' 로그 확인). 다른 데이터는 반영했습니다."
+          exit 1

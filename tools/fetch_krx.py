@@ -10,6 +10,7 @@
 - 이용 신청이 안 된 부가 서비스(VKOSPI, 종목 시세)는 건너뛰고 나머지는 계속 받는다.
 """
 import datetime as dt
+import http.client
 import json
 import os
 import sys
@@ -32,6 +33,8 @@ ETF_TOP_N = 10
 BASE = "https://data-dbg.krx.co.kr/svc/apis/"
 KST = dt.timezone(dt.timedelta(hours=9))
 BACKFILL_DAYS = int(os.environ.get("BACKFILL_DAYS", "400"))
+FETCH_TIMEOUT = 60  # 초. KRX가 아침에 30초 넘게 응답하지 않는 경우가 있다
+FETCH_TRIES = 4
 
 
 def is_vkospi(nm):
@@ -66,21 +69,28 @@ def num(v):
 
 
 def fetch(endpoint, bas_dd, key):
+    """KRX 응답의 OutBlock_1 행 목록. 일시적인 오류(읽기 타임아웃·연결 끊김·5xx)는 간격을 늘려 가며 다시 시도한다.
+
+    읽기 타임아웃(TimeoutError)은 URLError가 아니라서 예전에는 재시도 없이 바로 실패했다(2026-12-10).
+    """
     url = BASE + endpoint + "?" + urllib.parse.urlencode({"basDd": bas_dd})
     req = urllib.request.Request(url, headers={"AUTH_KEY": key, "Accept": "application/json"})
-    for attempt in range(3):
+    for attempt in range(FETCH_TRIES):
         try:
-            with urllib.request.urlopen(req, timeout=30) as r:
+            with urllib.request.urlopen(req, timeout=FETCH_TIMEOUT) as r:
                 return (json.loads(r.read().decode("utf-8")) or {}).get("OutBlock_1") or []
         except urllib.error.HTTPError as e:
             if e.code in (401, 403):
                 raise NotApproved(endpoint)
-            if attempt == 2:
-                raise
-        except urllib.error.URLError:
-            if attempt == 2:
-                raise
-        time.sleep(2 * (attempt + 1))
+            err = e
+        except (urllib.error.URLError, TimeoutError, ConnectionError, http.client.HTTPException,
+                json.JSONDecodeError) as e:
+            err = e
+        if attempt == FETCH_TRIES - 1:
+            raise err
+        wait = 5 * 2 ** attempt  # 5, 10, 20초
+        print(f"KRX {endpoint} {bas_dd} 재시도 {attempt + 1}/{FETCH_TRIES - 1} ({type(err).__name__}), {wait}초 뒤")
+        time.sleep(wait)
 
 
 def save(path, obj):
