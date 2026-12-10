@@ -96,7 +96,7 @@ def sec_get(url):
                 return None
             if attempt == 2:
                 raise
-        except urllib.error.URLError:
+        except (urllib.error.URLError, TimeoutError, ConnectionError):
             if attempt == 2:
                 raise
         time.sleep(3 * (attempt + 1))
@@ -428,14 +428,14 @@ def krx_fetch(bas_dd, key):
     req = urllib.request.Request(url, headers={"AUTH_KEY": key, "Accept": "application/json"})
     for attempt in range(3):
         try:
-            with urllib.request.urlopen(req, timeout=30) as r:
+            with urllib.request.urlopen(req, timeout=60) as r:
                 return (json.loads(r.read().decode("utf-8")) or {}).get("OutBlock_1") or []
         except urllib.error.HTTPError as e:
             if e.code in (401, 403):
                 raise NotApproved(KRX_ETF)
             if attempt == 2:
                 raise
-        except urllib.error.URLError:
+        except (urllib.error.URLError, TimeoutError, ConnectionError):
             if attempt == 2:
                 raise
         time.sleep(2 * (attempt + 1))
