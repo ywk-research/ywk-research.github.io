@@ -1,10 +1,9 @@
 {
  "us": {
   "source": "SEC EDGAR Form 8-A12B",
-  "updated": "2026-12-10",
-  "prev_day": "2026-12-09",
+  "updated": "2026-12-11",
+  "prev_day": "2026-12-10",
   "days": [
-   "2026-10-26",
    "2026-10-27",
    "2026-10-28",
    "2026-10-29",
@@ -1650,50 +1649,6 @@
     "exchange": "NYSE Arca",
     "url": "https://www.sec.gov/Archives/edgar/data/1479026/000119312526434464/0001193125-26-434464-index.htm",
     "ld": "2026-10-28"
-   },
-   {
-    "key": "809064:nomura strategic income etf",
-    "d": "2026-10-26",
-    "name": "Nomura Strategic Income ETF",
-    "ticker": "MFIX",
-    "cik": "809064",
-    "issuer": "Nomura ETF Trust II",
-    "exchange": "NYSE Arca",
-    "url": "https://www.sec.gov/Archives/edgar/data/809064/000207184426001464/0002071844-26-001464-index.htm",
-    "ld": "2026-10-27"
-   },
-   {
-    "key": "809064:nomura small and mid cap etf",
-    "d": "2026-10-26",
-    "name": "Nomura Small and Mid Cap ETF",
-    "ticker": "SMDC",
-    "cik": "809064",
-    "issuer": "Nomura ETF Trust II",
-    "exchange": "NYSE Arca",
-    "url": "https://www.sec.gov/Archives/edgar/data/809064/000207184426001464/0002071844-26-001464-index.htm",
-    "ld": "2026-10-27"
-   },
-   {
-    "key": "1355064:eventide large cap focus etf",
-    "d": "2026-10-26",
-    "name": "Eventide Large Cap Focus ETF",
-    "ticker": "",
-    "cik": "1355064",
-    "issuer": "Mutual Fund Series Trust",
-    "exchange": "NYSE Arca",
-    "url": "https://www.sec.gov/Archives/edgar/data/1355064/000158064226007096/0001580642-26-007096-index.htm",
-    "ld": "2026-10-27"
-   },
-   {
-    "key": "1355064:eventide dividend growth etf",
-    "d": "2026-10-26",
-    "name": "Eventide Dividend Growth ETF",
-    "ticker": "",
-    "cik": "1355064",
-    "issuer": "Mutual Fund Series Trust",
-    "exchange": "NYSE Arca",
-    "url": "https://www.sec.gov/Archives/edgar/data/1355064/000158064226007095/0001580642-26-007095-index.htm",
-    "ld": "2026-10-27"
    }
   ]
  },
