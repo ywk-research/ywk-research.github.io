@@ -18,7 +18,9 @@
   "city": "Evendale OH",
   "phone": "513-243-2000",
   "website": "",
-  "former": []
+  "former": [
+   "GENERAL ELECTRIC Co"
+  ]
  },
  "filings": [
   [
@@ -519,5 +521,5 @@
    }
   ]
  },
- "updated_at": "2026-12-04 07:00 KST"
+ "updated_at": "2026-12-10 09:52 KST"
 }
