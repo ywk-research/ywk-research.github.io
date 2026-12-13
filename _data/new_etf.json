@@ -1,12 +1,9 @@
 {
  "us": {
   "source": "SEC EDGAR Form 8-A12B",
-  "updated": "2026-12-11",
-  "prev_day": "2026-12-10",
+  "updated": "2026-12-14",
+  "prev_day": "2026-12-11",
   "days": [
-   "2026-10-27",
-   "2026-10-28",
-   "2026-10-29",
    "2026-10-30",
    "2026-11-02",
    "2026-11-03",
@@ -1484,171 +1481,6 @@
     "exchange": "Nasdaq",
     "url": "https://www.sec.gov/Archives/edgar/data/2091680/000118518526005084/0001185185-26-005084-index.htm",
     "ld": "2026-11-02"
-   },
-   {
-    "key": "1742912:finq core u.s. large cap ai-managed equity etf",
-    "d": "2026-10-29",
-    "name": "FINQ CORE U.S. Large Cap AI-Managed Equity ETF",
-    "ticker": "",
-    "cik": "1742912",
-    "issuer": "Tidal Trust I",
-    "exchange": "NYSE Arca",
-    "url": "https://www.sec.gov/Archives/edgar/data/1742912/000199937126023834/0001999371-26-023834-index.htm",
-    "ld": "2026-10-30"
-   },
-   {
-    "key": "1432353:global x magnificent six etf",
-    "d": "2026-10-29",
-    "name": "Global X Magnificent Six ETF",
-    "ticker": "",
-    "cik": "1432353",
-    "issuer": "Global X Funds",
-    "exchange": "Cboe BZX",
-    "url": "https://www.sec.gov/Archives/edgar/data/1432353/000143235326000833/0001432353-26-000833-index.htm",
-    "ld": "2026-10-30"
-   },
-   {
-    "key": "1027596:davidson intermediate taxable etf",
-    "d": "2026-10-29",
-    "name": "Davidson Intermediate Taxable ETF",
-    "ticker": "",
-    "cik": "1027596",
-    "issuer": "Advisors Series Trust",
-    "exchange": "Cboe BZX",
-    "url": "https://www.sec.gov/Archives/edgar/data/1027596/000089418926029891/0000894189-26-029891-index.htm",
-    "ld": "2026-10-30"
-   },
-   {
-    "key": "2043390:buffered bulldog etf by c.j. lawrence, a division of apollon",
-    "d": "2026-10-28",
-    "name": "Buffered Bulldog ETF by C.J. Lawrence, a division of Apollon",
-    "ticker": "",
-    "cik": "2043390",
-    "issuer": "Tidal Trust IV",
-    "exchange": "NYSE Arca",
-    "url": "https://www.sec.gov/Archives/edgar/data/2043390/000199937126023780/0001999371-26-023780-index.htm",
-    "ld": "2026-10-29"
-   },
-   {
-    "key": "1888997:sei ang research enhanced u.s. large cap value etf",
-    "d": "2026-10-28",
-    "name": "SEI Ang Research Enhanced U.S. Large Cap Value ETF",
-    "ticker": "",
-    "cik": "1888997",
-    "issuer": "SEI Exchange Traded Funds",
-    "exchange": "Nasdaq",
-    "url": "https://www.sec.gov/Archives/edgar/data/1888997/000110465926119622/0001104659-26-119622-index.htm",
-    "ld": "2026-10-29"
-   },
-   {
-    "key": "1888997:sei ang research enhanced u.s. large cap growth etf",
-    "d": "2026-10-28",
-    "name": "SEI Ang Research Enhanced U.S. Large Cap Growth ETF",
-    "ticker": "",
-    "cik": "1888997",
-    "issuer": "SEI Exchange Traded Funds",
-    "exchange": "Nasdaq",
-    "url": "https://www.sec.gov/Archives/edgar/data/1888997/000110465926119622/0001104659-26-119622-index.htm",
-    "ld": "2026-10-29"
-   },
-   {
-    "key": "1976517:roundhill magnificent seven plus etf",
-    "d": "2026-10-28",
-    "name": "Roundhill Magnificent Seven Plus ETF",
-    "ticker": "",
-    "cik": "1976517",
-    "issuer": "Roundhill ETF Trust",
-    "exchange": "Cboe BZX",
-    "url": "https://www.sec.gov/Archives/edgar/data/1976517/000139834426018998/0001398344-26-018998-index.htm",
-    "ld": "2026-10-29"
-   },
-   {
-    "key": "1551950:columbia recs laddered moderate buffer etf",
-    "d": "2026-10-28",
-    "name": "Columbia RECS Laddered Moderate Buffer ETF",
-    "ticker": "",
-    "cik": "1551950",
-    "issuer": "Columbia ETF Trust I",
-    "exchange": "NYSE Arca",
-    "url": "https://www.sec.gov/Archives/edgar/data/1551950/000119312526435641/0001193125-26-435641-index.htm",
-    "ld": "2026-10-29"
-   },
-   {
-    "key": "1551950:columbia recs laddered deep buffer etf",
-    "d": "2026-10-28",
-    "name": "Columbia RECS Laddered Deep Buffer ETF",
-    "ticker": "",
-    "cik": "1551950",
-    "issuer": "Columbia ETF Trust I",
-    "exchange": "NYSE Arca",
-    "url": "https://www.sec.gov/Archives/edgar/data/1551950/000119312526435641/0001193125-26-435641-index.htm",
-    "ld": "2026-10-29"
-   },
-   {
-    "key": "1879238:bondbloxx core plus etf",
-    "d": "2026-10-28",
-    "name": "BondBloxx Core Plus ETF",
-    "ticker": "",
-    "cik": "1879238",
-    "issuer": "BondBloxx ETF Trust",
-    "exchange": "NYSE Arca",
-    "url": "https://www.sec.gov/Archives/edgar/data/1879238/000182912626011656/0001829126-26-011656-index.htm",
-    "ld": "2026-10-29"
-   },
-   {
-    "key": "1976322:leverage shares 2x short anthropic daily etf",
-    "d": "2026-10-27",
-    "name": "Leverage Shares 2X Short Anthropic Daily ETF",
-    "ticker": "",
-    "cik": "1976322",
-    "issuer": "Themes ETF Trust",
-    "exchange": "Cboe BZX",
-    "url": "https://www.sec.gov/Archives/edgar/data/1976322/000182912626011553/0001829126-26-011553-index.htm",
-    "ld": "2026-10-28"
-   },
-   {
-    "key": "1976322:leverage shares 2x long anthropic daily etf",
-    "d": "2026-10-27",
-    "name": "Leverage Shares 2X Long Anthropic Daily ETF",
-    "ticker": "",
-    "cik": "1976322",
-    "issuer": "Themes ETF Trust",
-    "exchange": "Cboe BZX",
-    "url": "https://www.sec.gov/Archives/edgar/data/1976322/000182912626011553/0001829126-26-011553-index.htm",
-    "ld": "2026-10-28"
-   },
-   {
-    "key": "1976322:leverage shares 1x short anthropic daily etf",
-    "d": "2026-10-27",
-    "name": "Leverage Shares 1X Short Anthropic Daily ETF",
-    "ticker": "",
-    "cik": "1976322",
-    "issuer": "Themes ETF Trust",
-    "exchange": "Cboe BZX",
-    "url": "https://www.sec.gov/Archives/edgar/data/1976322/000182912626011566/0001829126-26-011566-index.htm",
-    "ld": "2026-10-28"
-   },
-   {
-    "key": "1572661:principal growth etf",
-    "d": "2026-10-27",
-    "name": "Principal Growth ETF",
-    "ticker": "",
-    "cik": "1572661",
-    "issuer": "Principal Exchange-Traded Funds",
-    "exchange": "Cboe BZX",
-    "url": "https://www.sec.gov/Archives/edgar/data/1572661/000157266126000200/0001572661-26-000200-index.htm",
-    "ld": "2026-10-28"
-   },
-   {
-    "key": "1479026:goldman sachs securitized income etf",
-    "d": "2026-10-27",
-    "name": "Goldman Sachs Securitized Income ETF",
-    "ticker": "",
-    "cik": "1479026",
-    "issuer": "Goldman Sachs ETF Trust",
-    "exchange": "NYSE Arca",
-    "url": "https://www.sec.gov/Archives/edgar/data/1479026/000119312526434464/0001193125-26-434464-index.htm",
-    "ld": "2026-10-28"
    }
   ]
  },
@@ -1876,39 +1708,6 @@
     "aum": 71,
     "aum_txt": "71억",
     "value": 22.1
-   },
-   {
-    "d": "2026-10-27",
-    "name": "1Q 미국AI테크플랫폼TOP10",
-    "code": "0258B0",
-    "index": "iSelect 미국AI테크플랫폼TOP10",
-    "close": 9980.0,
-    "close_txt": "9,980",
-    "aum": 150,
-    "aum_txt": "150억",
-    "value": 15.6
-   },
-   {
-    "d": "2026-10-27",
-    "name": "KoAct 코리아TOP5플러스채권혼합50액티브",
-    "code": "0252P0",
-    "index": "FnGuide 코리아 TOP5 플러스 금융채권 혼합지수",
-    "close": 10155.0,
-    "close_txt": "10,155",
-    "aum": 82,
-    "aum_txt": "82억",
-    "value": 3.6
-   },
-   {
-    "d": "2026-10-27",
-    "name": "FOCUS 스페이스X밸류체인",
-    "code": "0255D0",
-    "index": "iSelect 스페이스X 밸류체인",
-    "close": 10045.0,
-    "close_txt": "10,045",
-    "aum": 81,
-    "aum_txt": "81억",
-    "value": 1.1
    }
   ]
  }

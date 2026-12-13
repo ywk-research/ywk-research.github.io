@@ -131,6 +131,17 @@
  ],
  "insider": [
   {
+   "d": "2026-12-09",
+   "filed": "2026-12-11",
+   "name": "CULP H LAWRENCE JR",
+   "title": "Chairman and CEO",
+   "code": "S",
+   "ad": "D",
+   "sh": 10200.0,
+   "px": 345.03,
+   "after": 990062.0
+  },
+  {
    "d": "2026-12-01",
    "filed": "2026-12-03",
    "name": "Phillips John R, III",
@@ -448,17 +459,6 @@
    "sh": 678.0,
    "px": 0.0,
    "after": 2830.0
-  },
-  {
-   "d": "2026-05-05",
-   "filed": "2026-05-07",
-   "name": "BUSH WESLEY G",
-   "title": "Director",
-   "code": "A",
-   "ad": "A",
-   "sh": 678.0,
-   "px": 0.0,
-   "after": 941.0
   }
  ],
  "inst": {
@@ -521,5 +521,5 @@
    }
   ]
  },
- "updated_at": "2026-12-10 20:03 KST"
+ "updated_at": "2026-12-14 06:08 KST"
 }
