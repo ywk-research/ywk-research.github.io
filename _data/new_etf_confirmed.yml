@@ -266,3 +266,27 @@
       issuer: Calamos Investments
       exchange: Nasdaq
       src: https://www.prnewswire.com/news-releases/calamos-reinvents-growth-investing-with-cagq-enhancing-compounding-potential-of-the-nasdaq-100-worlds-leading-capital-appreciation-engine-302961205.html
+"2026-12-10":
+  checked: true
+  etfs:
+    - ticker: DRTW
+      name: WisdomTree U.S. Core Defined Outcome Fund
+      issuer: WisdomTree
+      exchange: Nasdaq
+      src: https://www.wisdomtree.com/us/products/alternative/drtw
+    - ticker: DRTU
+      name: WisdomTree Unconstrained Defined Outcome Fund
+      issuer: WisdomTree
+      exchange: Nasdaq
+      src: https://www.miningstockeducation.com/2026/12/wisdomtree-launches-three-actively-managed-autocallable-etfs-expanding-defined-outcome-investment-offering/
+    - ticker: DRTG
+      name: WisdomTree Structured Gold Fund
+      issuer: WisdomTree
+      exchange: Nasdaq
+      src: https://www.miningstockeducation.com/2026/12/wisdomtree-launches-three-actively-managed-autocallable-etfs-expanding-defined-outcome-investment-offering/
+    - ticker: BITH
+      name: Volatility Shares 3x Bitcoin ETF
+      issuer: Volatility Shares
+      exchange: Cboe BZX
+      src: https://www.gncrypto.news/news/first-3x-bitcoin-etf-opens-with-warning-of-60-daily-loss/
+      note: 일반 기사 근거
