@@ -290,3 +290,12 @@
       exchange: Cboe BZX
       src: https://www.gncrypto.news/news/first-3x-bitcoin-etf-opens-with-warning-of-60-daily-loss/
       note: 일반 기사 근거
+"2026-12-11":
+  checked: true
+  etfs:
+    - ticker: JBAI
+      name: Bitwise Janus Henderson AI Infrastructure Credit ETF
+      issuer: Bitwise / Janus Henderson
+      exchange: NYSE Arca
+      src: https://etfexpress.com/2026/12/14/bitwise-and-janus-henderson-launch-ai-infrastructure-credit-etf/
+      note: 일반 기사 근거
