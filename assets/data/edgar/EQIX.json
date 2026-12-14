@@ -22,6 +22,13 @@
  },
  "filings": [
   [
+   "2026-12-14",
+   "8-K",
+   "FORM 8-K",
+   "8.01,9.01",
+   "https://www.sec.gov/Archives/edgar/data/1101239/000110465926136948/tm2631772d1_8k.htm"
+  ],
+  [
    "2026-12-08",
    "424B2",
    "EX-FILING FEES",
@@ -118,13 +125,6 @@
    "FORM 8-K",
    "8.01,9.01",
    "https://www.sec.gov/Archives/edgar/data/1101239/000110465926092009/tm2622384d1_8k.htm"
-  ],
-  [
-   "2026-07-31",
-   "424B2",
-   "EX-FILING FEES",
-   "",
-   "https://www.sec.gov/Archives/edgar/data/1101239/000110465926089246/tm2621537d2_ex-filingfees.htm"
   ]
  ],
  "insider": [
@@ -460,64 +460,64 @@
   }
  ],
  "inst": {
-  "period": "2026-06-30",
-  "prev_period": "2026-03-31",
-  "holders": 1353,
-  "prev_holders": 1271,
-  "shares": 97190659.0,
-  "prev_shares": 91677186.0,
+  "period": "2026-09-30",
+  "prev_period": "2026-06-30",
+  "holders": 1360,
+  "prev_holders": 1353,
+  "shares": 94912479.0,
+  "prev_shares": 97190659.0,
   "top": [
    {
     "name": "BlackRock, Inc.",
-    "sh": 11444924.0,
-    "chg": 313356.0
+    "sh": 10818315.0,
+    "chg": -626609.0
    },
    {
     "name": "VANGUARD CAPITAL MANAGEMENT LLC",
-    "sh": 6444422.0,
-    "chg": 57102.0
+    "sh": 6461533.0,
+    "chg": 17111.0
    },
    {
     "name": "VANGUARD PORTFOLIO MANAGEMENT LLC",
-    "sh": 6102138.0,
-    "chg": 98047.0
+    "sh": 6143391.0,
+    "chg": 41253.0
    },
    {
     "name": "STATE STREET CORP",
-    "sh": 6026104.0,
-    "chg": -52292.0
+    "sh": 6125089.0,
+    "chg": 98985.0
    },
    {
     "name": "FMR LLC",
-    "sh": 2874355.0,
-    "chg": 55781.0
-   },
-   {
-    "name": "GEODE CAPITAL MANAGEMENT, LLC",
-    "sh": 2547307.0,
-    "chg": 68353.0
+    "sh": 3048210.0,
+    "chg": 173855.0
    },
    {
     "name": "COHEN & STEERS, INC.",
-    "sh": 2191196.0,
-    "chg": -640214.0
+    "sh": 3009171.0,
+    "chg": 817975.0
    },
    {
-    "name": "PRINCIPAL FINANCIAL GROUP INC",
-    "sh": 1902047.0,
-    "chg": -78450.0
+    "name": "GEODE CAPITAL MANAGEMENT, LLC",
+    "sh": 2603206.0,
+    "chg": 55899.0
    },
    {
     "name": "JPMORGAN CHASE & CO",
-    "sh": 1758552.0,
-    "chg": null
+    "sh": 1895960.0,
+    "chg": 137408.0
+   },
+   {
+    "name": "PRINCIPAL FINANCIAL GROUP INC",
+    "sh": 1795840.0,
+    "chg": -106207.0
    },
    {
     "name": "NORTHERN TRUST CORP",
-    "sh": 1546438.0,
-    "chg": 45879.0
+    "sh": 1544651.0,
+    "chg": -1787.0
    }
   ]
  },
- "updated_at": "2026-12-09 20:09 KST"
+ "updated_at": "2026-12-15 06:21 KST"
 }

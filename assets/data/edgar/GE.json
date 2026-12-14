@@ -462,64 +462,64 @@
   }
  ],
  "inst": {
-  "period": "2026-06-30",
-  "prev_period": "2026-03-31",
-  "holders": 3406,
-  "prev_holders": 3158,
-  "shares": 832823640.0,
-  "prev_shares": 799600792.0,
+  "period": "2026-09-30",
+  "prev_period": "2026-06-30",
+  "holders": 3287,
+  "prev_holders": 3406,
+  "shares": 796819503.0,
+  "prev_shares": 832823640.0,
   "top": [
    {
     "name": "BlackRock, Inc.",
-    "sh": 89158626.0,
-    "chg": -1586292.0
+    "sh": 86174745.0,
+    "chg": -2983881.0
    },
    {
     "name": "VANGUARD CAPITAL MANAGEMENT LLC",
-    "sh": 68137128.0,
-    "chg": 1705060.0
+    "sh": 67916553.0,
+    "chg": -220575.0
    },
    {
     "name": "FMR LLC",
-    "sh": 49021400.0,
-    "chg": -2604767.0
+    "sh": 48748337.0,
+    "chg": -273063.0
    },
    {
     "name": "TCI FUND MANAGEMENT LTD",
-    "sh": 47428233.0,
-    "chg": -82198.0
+    "sh": 47368233.0,
+    "chg": -60000.0
    },
    {
     "name": "STATE STREET CORP",
-    "sh": 46497628.0,
-    "chg": 1160584.0
+    "sh": 46360917.0,
+    "chg": -136711.0
    },
    {
     "name": "Capital Research Global Investors",
-    "sh": 30942708.0,
-    "chg": -3781920.0
+    "sh": 29238190.0,
+    "chg": -1704518.0
    },
    {
     "name": "GEODE CAPITAL MANAGEMENT, LLC",
-    "sh": 24828857.0,
-    "chg": -542758.0
+    "sh": 24941983.0,
+    "chg": 113126.0
    },
    {
     "name": "PRICE T ROWE ASSOCIATES INC /MD/",
-    "sh": 20622890.0,
-    "chg": -3287457.0
+    "sh": 18683410.0,
+    "chg": -1939480.0
    },
    {
     "name": "Capital International Investors",
-    "sh": 18310646.0,
-    "chg": -908763.0
+    "sh": 18322062.0,
+    "chg": 11416.0
    },
    {
     "name": "VANGUARD PORTFOLIO MANAGEMENT LLC",
-    "sh": 16789108.0,
-    "chg": 638378.0
+    "sh": 16986190.0,
+    "chg": 197082.0
    }
   ]
  },
- "updated_at": "2026-12-14 06:08 KST"
+ "updated_at": "2026-12-15 06:21 KST"
 }

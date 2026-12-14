@@ -462,64 +462,64 @@
   }
  ],
  "inst": {
-  "period": "2026-06-30",
-  "prev_period": "2026-03-31",
-  "holders": 1503,
-  "prev_holders": 1322,
-  "shares": 584118767.0,
-  "prev_shares": 568892919.0,
+  "period": "2026-09-30",
+  "prev_period": "2026-06-30",
+  "holders": 1515,
+  "prev_holders": 1503,
+  "shares": 569119549.0,
+  "prev_shares": 584118767.0,
   "top": [
    {
     "name": "Berkshire Hathaway Inc",
-    "sh": 57320000.0,
-    "chg": 17510544.0
+    "sh": 64450000.0,
+    "chg": 7130000.0
    },
    {
     "name": "BlackRock, Inc.",
-    "sh": 45106139.0,
-    "chg": 981365.0
+    "sh": 41608636.0,
+    "chg": -3497503.0
    },
    {
     "name": "VANGUARD CAPITAL MANAGEMENT LLC",
-    "sh": 41307000.0,
-    "chg": -637003.0
+    "sh": 38475224.0,
+    "chg": -2831776.0
    },
    {
     "name": "FMR LLC",
-    "sh": 33187319.0,
-    "chg": 5683286.0
+    "sh": 30621052.0,
+    "chg": -2566267.0
    },
    {
     "name": "Sanders Capital, LLC",
-    "sh": 29129629.0,
-    "chg": -337526.0
+    "sh": 29013651.0,
+    "chg": -115978.0
    },
    {
     "name": "VANGUARD PORTFOLIO MANAGEMENT LLC",
-    "sh": 26329259.0,
-    "chg": -1053825.0
+    "sh": 24859211.0,
+    "chg": -1470048.0
    },
    {
     "name": "STATE STREET CORP",
-    "sh": 24129558.0,
-    "chg": 669444.0
+    "sh": 22052323.0,
+    "chg": -2077235.0
    },
    {
     "name": "Capital International Investors",
-    "sh": 20689945.0,
-    "chg": 119654.0
-   },
-   {
-    "name": "GEODE CAPITAL MANAGEMENT, LLC",
-    "sh": 18511900.0,
-    "chg": 541325.0
+    "sh": 18868593.0,
+    "chg": -1821352.0
    },
    {
     "name": "PRIMECAP MANAGEMENT CO/CA/",
-    "sh": 17521167.0,
-    "chg": -27400.0
+    "sh": 17488932.0,
+    "chg": -32235.0
+   },
+   {
+    "name": "GEODE CAPITAL MANAGEMENT, LLC",
+    "sh": 17102749.0,
+    "chg": -1409151.0
    }
   ]
  },
- "updated_at": "2026-11-24 20:14 KST"
+ "updated_at": "2026-12-15 06:21 KST"
 }

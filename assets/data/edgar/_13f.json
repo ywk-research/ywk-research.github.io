@@ -1,7 +1,7 @@
 {
  "sets": [
-  "https://www.sec.gov/files/datastandardsinnovation/data/form-13f-data-sets/01jun2026-31aug2026_form13f.zip",
-  "https://www.sec.gov/files/structureddata/data/form-13f-data-sets/01mar2026-31may2026_form13f.zip"
+  "https://www.sec.gov/files/datastandardsinnovation/data/form-13f-data-sets/01sep2026-30nov2026_form13f.zip",
+  "https://www.sec.gov/files/datastandardsinnovation/data/form-13f-data-sets/01jun2026-31aug2026_form13f.zip"
  ],
  "cusips": [
   "247361702",
@@ -11,242 +11,242 @@
  ],
  "by_cusip": {
   "247361702": {
-   "period": "2026-06-30",
-   "prev_period": "2026-03-31",
-   "holders": 1503,
-   "prev_holders": 1322,
-   "shares": 584118767.0,
-   "prev_shares": 568892919.0,
+   "period": "2026-09-30",
+   "prev_period": "2026-06-30",
+   "holders": 1515,
+   "prev_holders": 1503,
+   "shares": 569119549.0,
+   "prev_shares": 584118767.0,
    "top": [
     {
      "name": "Berkshire Hathaway Inc",
-     "sh": 57320000.0,
-     "chg": 17510544.0
+     "sh": 64450000.0,
+     "chg": 7130000.0
     },
     {
      "name": "BlackRock, Inc.",
-     "sh": 45106139.0,
-     "chg": 981365.0
+     "sh": 41608636.0,
+     "chg": -3497503.0
     },
     {
      "name": "VANGUARD CAPITAL MANAGEMENT LLC",
-     "sh": 41307000.0,
-     "chg": -637003.0
+     "sh": 38475224.0,
+     "chg": -2831776.0
     },
     {
      "name": "FMR LLC",
-     "sh": 33187319.0,
-     "chg": 5683286.0
+     "sh": 30621052.0,
+     "chg": -2566267.0
     },
     {
      "name": "Sanders Capital, LLC",
-     "sh": 29129629.0,
-     "chg": -337526.0
+     "sh": 29013651.0,
+     "chg": -115978.0
     },
     {
      "name": "VANGUARD PORTFOLIO MANAGEMENT LLC",
-     "sh": 26329259.0,
-     "chg": -1053825.0
+     "sh": 24859211.0,
+     "chg": -1470048.0
     },
     {
      "name": "STATE STREET CORP",
-     "sh": 24129558.0,
-     "chg": 669444.0
+     "sh": 22052323.0,
+     "chg": -2077235.0
     },
     {
      "name": "Capital International Investors",
-     "sh": 20689945.0,
-     "chg": 119654.0
-    },
-    {
-     "name": "GEODE CAPITAL MANAGEMENT, LLC",
-     "sh": 18511900.0,
-     "chg": 541325.0
+     "sh": 18868593.0,
+     "chg": -1821352.0
     },
     {
      "name": "PRIMECAP MANAGEMENT CO/CA/",
-     "sh": 17521167.0,
-     "chg": -27400.0
+     "sh": 17488932.0,
+     "chg": -32235.0
+    },
+    {
+     "name": "GEODE CAPITAL MANAGEMENT, LLC",
+     "sh": 17102749.0,
+     "chg": -1409151.0
     }
    ]
   },
   "29444U700": {
-   "period": "2026-06-30",
-   "prev_period": "2026-03-31",
-   "holders": 1353,
-   "prev_holders": 1271,
-   "shares": 97190659.0,
-   "prev_shares": 91677186.0,
+   "period": "2026-09-30",
+   "prev_period": "2026-06-30",
+   "holders": 1360,
+   "prev_holders": 1353,
+   "shares": 94912479.0,
+   "prev_shares": 97190659.0,
    "top": [
     {
      "name": "BlackRock, Inc.",
-     "sh": 11444924.0,
-     "chg": 313356.0
+     "sh": 10818315.0,
+     "chg": -626609.0
     },
     {
      "name": "VANGUARD CAPITAL MANAGEMENT LLC",
-     "sh": 6444422.0,
-     "chg": 57102.0
+     "sh": 6461533.0,
+     "chg": 17111.0
     },
     {
      "name": "VANGUARD PORTFOLIO MANAGEMENT LLC",
-     "sh": 6102138.0,
-     "chg": 98047.0
+     "sh": 6143391.0,
+     "chg": 41253.0
     },
     {
      "name": "STATE STREET CORP",
-     "sh": 6026104.0,
-     "chg": -52292.0
+     "sh": 6125089.0,
+     "chg": 98985.0
     },
     {
      "name": "FMR LLC",
-     "sh": 2874355.0,
-     "chg": 55781.0
-    },
-    {
-     "name": "GEODE CAPITAL MANAGEMENT, LLC",
-     "sh": 2547307.0,
-     "chg": 68353.0
+     "sh": 3048210.0,
+     "chg": 173855.0
     },
     {
      "name": "COHEN & STEERS, INC.",
-     "sh": 2191196.0,
-     "chg": -640214.0
+     "sh": 3009171.0,
+     "chg": 817975.0
     },
     {
-     "name": "PRINCIPAL FINANCIAL GROUP INC",
-     "sh": 1902047.0,
-     "chg": -78450.0
+     "name": "GEODE CAPITAL MANAGEMENT, LLC",
+     "sh": 2603206.0,
+     "chg": 55899.0
     },
     {
      "name": "JPMORGAN CHASE & CO",
-     "sh": 1758552.0,
-     "chg": null
+     "sh": 1895960.0,
+     "chg": 137408.0
+    },
+    {
+     "name": "PRINCIPAL FINANCIAL GROUP INC",
+     "sh": 1795840.0,
+     "chg": -106207.0
     },
     {
      "name": "NORTHERN TRUST CORP",
-     "sh": 1546438.0,
-     "chg": 45879.0
+     "sh": 1544651.0,
+     "chg": -1787.0
     }
    ]
   },
   "369604301": {
-   "period": "2026-06-30",
-   "prev_period": "2026-03-31",
-   "holders": 3406,
-   "prev_holders": 3158,
-   "shares": 832823640.0,
-   "prev_shares": 799600792.0,
+   "period": "2026-09-30",
+   "prev_period": "2026-06-30",
+   "holders": 3287,
+   "prev_holders": 3406,
+   "shares": 796819503.0,
+   "prev_shares": 832823640.0,
    "top": [
     {
      "name": "BlackRock, Inc.",
-     "sh": 89158626.0,
-     "chg": -1586292.0
+     "sh": 86174745.0,
+     "chg": -2983881.0
     },
     {
      "name": "VANGUARD CAPITAL MANAGEMENT LLC",
-     "sh": 68137128.0,
-     "chg": 1705060.0
+     "sh": 67916553.0,
+     "chg": -220575.0
     },
     {
      "name": "FMR LLC",
-     "sh": 49021400.0,
-     "chg": -2604767.0
+     "sh": 48748337.0,
+     "chg": -273063.0
     },
     {
      "name": "TCI FUND MANAGEMENT LTD",
-     "sh": 47428233.0,
-     "chg": -82198.0
+     "sh": 47368233.0,
+     "chg": -60000.0
     },
     {
      "name": "STATE STREET CORP",
-     "sh": 46497628.0,
-     "chg": 1160584.0
+     "sh": 46360917.0,
+     "chg": -136711.0
     },
     {
      "name": "Capital Research Global Investors",
-     "sh": 30942708.0,
-     "chg": -3781920.0
+     "sh": 29238190.0,
+     "chg": -1704518.0
     },
     {
      "name": "GEODE CAPITAL MANAGEMENT, LLC",
-     "sh": 24828857.0,
-     "chg": -542758.0
+     "sh": 24941983.0,
+     "chg": 113126.0
     },
     {
      "name": "PRICE T ROWE ASSOCIATES INC /MD/",
-     "sh": 20622890.0,
-     "chg": -3287457.0
+     "sh": 18683410.0,
+     "chg": -1939480.0
     },
     {
      "name": "Capital International Investors",
-     "sh": 18310646.0,
-     "chg": -908763.0
+     "sh": 18322062.0,
+     "chg": 11416.0
     },
     {
      "name": "VANGUARD PORTFOLIO MANAGEMENT LLC",
-     "sh": 16789108.0,
-     "chg": 638378.0
+     "sh": 16986190.0,
+     "chg": 197082.0
     }
    ]
   },
   "893641100": {
-   "period": "2026-06-30",
-   "prev_period": "2026-03-31",
-   "holders": 1143,
-   "prev_holders": 1094,
-   "shares": 53870012.0,
-   "prev_shares": 51961607.0,
+   "period": "2026-09-30",
+   "prev_period": "2026-06-30",
+   "holders": 1119,
+   "prev_holders": 1143,
+   "shares": 51529311.0,
+   "prev_shares": 53870012.0,
    "top": [
     {
      "name": "Capital International Investors",
-     "sh": 5062682.0,
-     "chg": -432013.0
+     "sh": 5036359.0,
+     "chg": -26323.0
     },
     {
      "name": "BlackRock, Inc.",
-     "sh": 4871505.0,
-     "chg": 270253.0
+     "sh": 4991616.0,
+     "chg": 120111.0
     },
     {
      "name": "Capital World Investors",
-     "sh": 4274109.0,
-     "chg": -392382.0
+     "sh": 4681721.0,
+     "chg": 407612.0
     },
     {
      "name": "VANGUARD CAPITAL MANAGEMENT LLC",
-     "sh": 3653511.0,
-     "chg": -16218.0
-    },
-    {
-     "name": "Capital Research Global Investors",
-     "sh": 3119490.0,
-     "chg": -24019.0
+     "sh": 3618826.0,
+     "chg": -34685.0
     },
     {
      "name": "VANGUARD PORTFOLIO MANAGEMENT LLC",
-     "sh": 2580994.0,
-     "chg": 7907.0
+     "sh": 2589674.0,
+     "chg": 8680.0
     },
     {
      "name": "STATE STREET CORP",
-     "sh": 2559096.0,
-     "chg": 42490.0
+     "sh": 2561673.0,
+     "chg": 2577.0
     },
     {
      "name": "PRINCIPAL FINANCIAL GROUP INC",
-     "sh": 1709129.0,
-     "chg": -304655.0
+     "sh": 1752309.0,
+     "chg": 43180.0
+    },
+    {
+     "name": "Capital Research Global Investors",
+     "sh": 1613835.0,
+     "chg": -1505655.0
+    },
+    {
+     "name": "Soroban Capital Partners LP",
+     "sh": 1361060.0,
+     "chg": 462863.0
     },
     {
      "name": "GEODE CAPITAL MANAGEMENT, LLC",
-     "sh": 1286385.0,
-     "chg": 9941.0
-    },
-    {
-     "name": "FMR LLC",
-     "sh": 1091534.0,
-     "chg": -267005.0
+     "sh": 1283668.0,
+     "chg": -2717.0
     }
    ]
   }

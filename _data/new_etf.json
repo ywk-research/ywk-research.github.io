@@ -1,10 +1,9 @@
 {
  "us": {
   "source": "SEC EDGAR Form 8-A12B",
-  "updated": "2026-12-14",
-  "prev_day": "2026-12-11",
+  "updated": "2026-12-15",
+  "prev_day": "2026-12-14",
   "days": [
-   "2026-10-30",
    "2026-11-02",
    "2026-11-03",
    "2026-11-04",
@@ -1437,50 +1436,6 @@
     "exchange": "Nasdaq",
     "url": "https://www.sec.gov/Archives/edgar/data/1496608/000091957426007339/0000919574-26-007339-index.htm",
     "ld": "2026-11-03"
-   },
-   {
-    "key": "1976517:roundhill s&p 500 defensive income etf",
-    "d": "2026-10-30",
-    "name": "Roundhill S&P 500 Defensive Income ETF",
-    "ticker": "",
-    "cik": "1976517",
-    "issuer": "Roundhill ETF Trust",
-    "exchange": "Cboe BZX",
-    "url": "https://www.sec.gov/Archives/edgar/data/1976517/000139834426019137/0001398344-26-019137-index.htm",
-    "ld": "2026-11-02"
-   },
-   {
-    "key": "1683471:teucrium venezuela future opportunities etf",
-    "d": "2026-10-30",
-    "name": "Teucrium Venezuela Future Opportunities ETF",
-    "ticker": "",
-    "cik": "1683471",
-    "issuer": "Listed Funds Trust",
-    "exchange": "NYSE Arca",
-    "url": "https://www.sec.gov/Archives/edgar/data/1683471/000089418926030081/0000894189-26-030081-index.htm",
-    "ld": "2026-11-02"
-   },
-   {
-    "key": "1517936:ft vest equity target income plus 0-3 month treasury etf",
-    "d": "2026-10-30",
-    "name": "FT Vest Equity Target Income Plus 0-3 Month Treasury ETF",
-    "ticker": "",
-    "cik": "1517936",
-    "issuer": "First Trust Exchange-traded Fund IV",
-    "exchange": "Cboe BZX",
-    "url": "https://www.sec.gov/Archives/edgar/data/1517936/000144554626008332/0001445546-26-008332-index.htm",
-    "ld": "2026-11-02"
-   },
-   {
-    "key": "2091680:texas",
-    "d": "2026-10-30",
-    "name": "Texas",
-    "ticker": "",
-    "cik": "2091680",
-    "issuer": "Bitari Inc",
-    "exchange": "Nasdaq",
-    "url": "https://www.sec.gov/Archives/edgar/data/2091680/000118518526005084/0001185185-26-005084-index.htm",
-    "ld": "2026-11-02"
    }
   ]
  },

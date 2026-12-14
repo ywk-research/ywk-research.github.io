@@ -462,64 +462,64 @@
   }
  ],
  "inst": {
-  "period": "2026-06-30",
-  "prev_period": "2026-03-31",
-  "holders": 1143,
-  "prev_holders": 1094,
-  "shares": 53870012.0,
-  "prev_shares": 51961607.0,
+  "period": "2026-09-30",
+  "prev_period": "2026-06-30",
+  "holders": 1119,
+  "prev_holders": 1143,
+  "shares": 51529311.0,
+  "prev_shares": 53870012.0,
   "top": [
    {
     "name": "Capital International Investors",
-    "sh": 5062682.0,
-    "chg": -432013.0
+    "sh": 5036359.0,
+    "chg": -26323.0
    },
    {
     "name": "BlackRock, Inc.",
-    "sh": 4871505.0,
-    "chg": 270253.0
+    "sh": 4991616.0,
+    "chg": 120111.0
    },
    {
     "name": "Capital World Investors",
-    "sh": 4274109.0,
-    "chg": -392382.0
+    "sh": 4681721.0,
+    "chg": 407612.0
    },
    {
     "name": "VANGUARD CAPITAL MANAGEMENT LLC",
-    "sh": 3653511.0,
-    "chg": -16218.0
-   },
-   {
-    "name": "Capital Research Global Investors",
-    "sh": 3119490.0,
-    "chg": -24019.0
+    "sh": 3618826.0,
+    "chg": -34685.0
    },
    {
     "name": "VANGUARD PORTFOLIO MANAGEMENT LLC",
-    "sh": 2580994.0,
-    "chg": 7907.0
+    "sh": 2589674.0,
+    "chg": 8680.0
    },
    {
     "name": "STATE STREET CORP",
-    "sh": 2559096.0,
-    "chg": 42490.0
+    "sh": 2561673.0,
+    "chg": 2577.0
    },
    {
     "name": "PRINCIPAL FINANCIAL GROUP INC",
-    "sh": 1709129.0,
-    "chg": -304655.0
+    "sh": 1752309.0,
+    "chg": 43180.0
+   },
+   {
+    "name": "Capital Research Global Investors",
+    "sh": 1613835.0,
+    "chg": -1505655.0
+   },
+   {
+    "name": "Soroban Capital Partners LP",
+    "sh": 1361060.0,
+    "chg": 462863.0
    },
    {
     "name": "GEODE CAPITAL MANAGEMENT, LLC",
-    "sh": 1286385.0,
-    "chg": 9941.0
-   },
-   {
-    "name": "FMR LLC",
-    "sh": 1091534.0,
-    "chg": -267005.0
+    "sh": 1283668.0,
+    "chg": -2717.0
    }
   ]
  },
- "updated_at": "2026-12-09 06:00 KST"
+ "updated_at": "2026-12-15 06:21 KST"
 }
