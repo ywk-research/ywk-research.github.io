@@ -299,3 +299,18 @@
       exchange: NYSE Arca
       src: https://etfexpress.com/2026/12/14/bitwise-and-janus-henderson-launch-ai-infrastructure-credit-etf/
       note: 일반 기사 근거
+"2026-12-14":
+  checked: true
+  etfs:
+    - ticker: BSML
+      name: BNY Mellon Small Cap ETF
+      issuer: BNY Investments
+      exchange: Nasdaq
+      src: https://wisevoter.com/world/us/2026/12/14/bny-investments-launches-bsml-bieq-etfs
+      note: 뮤추얼펀드 전환
+    - ticker: BIEQ
+      name: BNY Mellon Active International Equity ETF
+      issuer: BNY Investments
+      exchange: Cboe BZX
+      src: https://wisevoter.com/world/us/2026/12/14/bny-investments-launches-bsml-bieq-etfs
+      note: 뮤추얼펀드 전환
