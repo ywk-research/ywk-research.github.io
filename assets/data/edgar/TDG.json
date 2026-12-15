@@ -131,6 +131,17 @@
  ],
  "insider": [
   {
+   "d": "2026-12-11",
+   "filed": "2026-12-15",
+   "name": "Howley W Nicholas",
+   "title": "Director",
+   "code": "M",
+   "ad": "A",
+   "sh": 17000.0,
+   "px": 66.47,
+   "after": 38547.513
+  },
+  {
    "d": "2026-10-15",
    "filed": "2026-10-16",
    "name": "Reiss Joel",
@@ -448,17 +459,6 @@
    "sh": 46.0,
    "px": 1085.0,
    "after": 33836.09
-  },
-  {
-   "d": "2026-09-18",
-   "filed": "2026-09-21",
-   "name": "Graff Michael",
-   "title": "Director",
-   "code": "A",
-   "ad": "A",
-   "sh": 34.0,
-   "px": 1085.0,
-   "after": 1717.0
   }
  ],
  "inst": {
@@ -521,5 +521,5 @@
    }
   ]
  },
- "updated_at": "2026-12-15 06:21 KST"
+ "updated_at": "2026-12-16 06:21 KST"
 }

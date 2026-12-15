@@ -1,8 +1,8 @@
 {
  "us": {
   "source": "SEC EDGAR Form 8-A12B",
-  "updated": "2026-12-15",
-  "prev_day": "2026-12-14",
+  "updated": "2026-12-16",
+  "prev_day": "2026-12-15",
   "days": [
    "2026-11-02",
    "2026-11-03",
@@ -688,7 +688,7 @@
     "key": "1314414:winton managed futures etf",
     "d": "2026-12-07",
     "name": "Winton Managed Futures ETF",
-    "ticker": "",
+    "ticker": "WNTN",
     "cik": "1314414",
     "issuer": "Northern Lights Fund Trust",
     "exchange": "Nasdaq",
