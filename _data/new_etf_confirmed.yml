@@ -314,3 +314,90 @@
       exchange: Cboe BZX
       src: https://wisevoter.com/world/us/2026/12/14/bny-investments-launches-bsml-bieq-etfs
       note: 뮤추얼펀드 전환
+"2026-12-15":
+  checked: true
+  etfs:
+    - ticker: WNTN
+      name: Winton Managed Futures ETF
+      issuer: Winton
+      exchange: Nasdaq
+      src: https://etfexpress.com/2026/12/15/winton-launches-winton-managed-futures-etf-wntn-in-the-us/
+      note: 일반 기사 근거
+    - ticker: FIV
+      name: Corgi Bloomberg 500 ETF
+      issuer: Corgi
+      exchange: Cboe BZX
+      src: https://www.advisorhub.com/corgi-undercuts-vanguard-blackrock-with-0-01-stock-etf/
+      note: 일반 기사 근거(13종 동시 출시)
+    - ticker: FIVV
+      name: Corgi Bloomberg 500 Value ETF
+      issuer: Corgi
+      exchange: Cboe BZX
+      src: https://www.advisorhub.com/corgi-undercuts-vanguard-blackrock-with-0-01-stock-etf/
+      note: 일반 기사 근거(13종 동시 출시)
+    - ticker: FIVG
+      name: Corgi Bloomberg 500 Growth ETF
+      issuer: Corgi
+      exchange: Cboe BZX
+      src: https://www.advisorhub.com/corgi-undercuts-vanguard-blackrock-with-0-01-stock-etf/
+      note: 일반 기사 근거(13종 동시 출시)
+    - ticker: EQW
+      name: Corgi Bloomberg 500 Equal Weight ETF
+      issuer: Corgi
+      exchange: Cboe BZX
+      src: https://www.advisorhub.com/corgi-undercuts-vanguard-blackrock-with-0-01-stock-etf/
+      note: 일반 기사 근거(13종 동시 출시)
+    - ticker: DI
+      name: Corgi Bloomberg 500 Dividend ETF
+      issuer: Corgi
+      exchange: Cboe BZX
+      src: https://www.advisorhub.com/corgi-undercuts-vanguard-blackrock-with-0-01-stock-etf/
+      note: 일반 기사 근거(13종 동시 출시)
+    - ticker: WUN
+      name: Corgi Bloomberg U.S. 100 ETF
+      issuer: Corgi
+      exchange: Cboe BZX
+      src: https://www.advisorhub.com/corgi-undercuts-vanguard-blackrock-with-0-01-stock-etf/
+      note: 일반 기사 근거(13종 동시 출시)
+    - ticker: MCA
+      name: Corgi Bloomberg U.S. Mid Cap ETF
+      issuer: Corgi
+      exchange: Cboe BZX
+      src: https://www.advisorhub.com/corgi-undercuts-vanguard-blackrock-with-0-01-stock-etf/
+      note: 일반 기사 근거(13종 동시 출시)
+    - ticker: TOOO
+      name: Corgi Bloomberg 2000 ETF
+      issuer: Corgi
+      exchange: Cboe BZX
+      src: https://www.advisorhub.com/corgi-undercuts-vanguard-blackrock-with-0-01-stock-etf/
+      note: 일반 기사 근거(13종 동시 출시)
+    - ticker: OOOO
+      name: Corgi Bloomberg 3000 ETF
+      issuer: Corgi
+      exchange: Cboe BZX
+      src: https://www.advisorhub.com/corgi-undercuts-vanguard-blackrock-with-0-01-stock-etf/
+      note: 일반 기사 근거(13종 동시 출시)
+    - ticker: QU
+      name: Corgi Bloomberg U.S. Quality ETF
+      issuer: Corgi
+      exchange: Cboe BZX
+      src: https://www.advisorhub.com/corgi-undercuts-vanguard-blackrock-with-0-01-stock-etf/
+      note: 일반 기사 근거(13종 동시 출시)
+    - ticker: MOME
+      name: Corgi Bloomberg U.S. Momentum ETF
+      issuer: Corgi
+      exchange: Cboe BZX
+      src: https://www.advisorhub.com/corgi-undercuts-vanguard-blackrock-with-0-01-stock-etf/
+      note: 일반 기사 근거(13종 동시 출시)
+    - ticker: LO
+      name: Corgi Bloomberg U.S. Low Volatility ETF
+      issuer: Corgi
+      exchange: Cboe BZX
+      src: https://www.advisorhub.com/corgi-undercuts-vanguard-blackrock-with-0-01-stock-etf/
+      note: 일반 기사 근거(13종 동시 출시)
+    - ticker: MUL
+      name: Corgi Bloomberg U.S. Multifactor ETF
+      issuer: Corgi
+      exchange: Cboe BZX
+      src: https://www.advisorhub.com/corgi-undercuts-vanguard-blackrock-with-0-01-stock-etf/
+      note: 일반 기사 근거(13종 동시 출시)
