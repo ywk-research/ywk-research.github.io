@@ -32,9 +32,32 @@
    "2026-12-09",
    "2026-12-10",
    "2026-12-11",
-   "2026-12-14"
+   "2026-12-14",
+   "2026-12-15"
   ],
   "items": [
+   {
+    "key": "1485894:jpmorgan active bond etf",
+    "d": "2026-12-15",
+    "name": "JPMorgan Active Bond ETF",
+    "ticker": "JBND",
+    "cik": "1485894",
+    "issuer": "J.P. Morgan Exchange-Traded Fund Trust",
+    "exchange": "NYSE Arca",
+    "url": "https://www.sec.gov/Archives/edgar/data/1485894/000119312526496742/0001193125-26-496742-index.htm",
+    "ld": "2026-12-16"
+   },
+   {
+    "key": "1771146:airo bellwether etf",
+    "d": "2026-12-15",
+    "name": "Airo Bellwether ETF",
+    "ticker": "",
+    "cik": "1771146",
+    "issuer": "ETF Opportunities Trust",
+    "exchange": "Nasdaq",
+    "url": "https://www.sec.gov/Archives/edgar/data/1771146/000177114626002526/0001771146-26-002526-index.htm",
+    "ld": "2026-12-16"
+   },
    {
     "key": "1350487:wisdomtree ai infrastructure fund",
     "d": "2026-12-14",
