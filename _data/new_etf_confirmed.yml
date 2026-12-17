@@ -401,3 +401,17 @@
       exchange: Cboe BZX
       src: https://www.advisorhub.com/corgi-undercuts-vanguard-blackrock-with-0-01-stock-etf/
       note: 일반 기사 근거(13종 동시 출시)
+"2026-12-16":
+  checked: true
+  etfs:
+    - ticker: XCLO
+      name: PGIM Investment Grade CLO ETF
+      issuer: PGIM
+      exchange: NYSE Arca
+      src: https://www.pgim.com/ae/en/institutional/about/newsroom/press-releases/pgim-expands-active-etf-lineup-across-real-estate-and-clos
+      note: 12-10 보도자료의 거래 시작 예정일 기준
+    - ticker: BERK
+      name: VistaShares Berkshire Select ETF
+      issuer: VistaShares (Tidal Trust III)
+      exchange: NYSE Arca
+      src: https://www.vistashares.com/etf/berk/
