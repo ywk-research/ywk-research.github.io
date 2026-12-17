@@ -33,9 +33,65 @@
    "2026-12-10",
    "2026-12-11",
    "2026-12-14",
-   "2026-12-15"
+   "2026-12-15",
+   "2026-12-16"
   ],
   "items": [
+   {
+    "key": "2043390:portfolio building block tactical multipurpose etf",
+    "d": "2026-12-16",
+    "name": "Portfolio Building Block Tactical Multipurpose ETF",
+    "ticker": "PBTM",
+    "cik": "2043390",
+    "issuer": "Tidal Trust IV",
+    "exchange": "Nasdaq",
+    "url": "https://www.sec.gov/Archives/edgar/data/2043390/000199937126027718/0001999371-26-027718-index.htm",
+    "ld": "2026-12-17"
+   },
+   {
+    "key": "1722388:nestyield active treasury income etf",
+    "d": "2026-12-16",
+    "name": "NestYield Active Treasury Income ETF",
+    "ticker": "EGGZ",
+    "cik": "1722388",
+    "issuer": "Tidal Trust III",
+    "exchange": "Nasdaq",
+    "url": "https://www.sec.gov/Archives/edgar/data/1722388/000199937126027730/0001999371-26-027730-index.htm",
+    "ld": "2026-12-17"
+   },
+   {
+    "key": "1618627:pathfinder quality dividend etf",
+    "d": "2026-12-16",
+    "name": "Pathfinder Quality Dividend ETF",
+    "ticker": "",
+    "cik": "1618627",
+    "issuer": "RBB Fund Trust",
+    "exchange": "NYSE Arca",
+    "url": "https://www.sec.gov/Archives/edgar/data/1618627/000089418926032693/0000894189-26-032693-index.htm",
+    "ld": "2026-12-17"
+   },
+   {
+    "key": "1618627:pathfinder international quality dividend etf",
+    "d": "2026-12-16",
+    "name": "Pathfinder International Quality Dividend ETF",
+    "ticker": "",
+    "cik": "1618627",
+    "issuer": "RBB Fund Trust",
+    "exchange": "NYSE Arca",
+    "url": "https://www.sec.gov/Archives/edgar/data/1618627/000089418926032693/0000894189-26-032693-index.htm",
+    "ld": "2026-12-17"
+   },
+   {
+    "key": "1540305:distillate long/short equity etf",
+    "d": "2026-12-16",
+    "name": "Distillate Long/Short Equity ETF",
+    "ticker": "DSLS",
+    "cik": "1540305",
+    "issuer": "ETF Series Solutions",
+    "exchange": "NYSE Arca",
+    "url": "https://www.sec.gov/Archives/edgar/data/1540305/000089418926032687/0000894189-26-032687-index.htm",
+    "ld": "2026-12-17"
+   },
    {
     "key": "1485894:jpmorgan active bond etf",
     "d": "2026-12-15",
