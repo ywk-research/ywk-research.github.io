@@ -1,10 +1,9 @@
 {
  "us": {
   "source": "SEC EDGAR Form 8-A12B",
-  "updated": "2026-12-17",
-  "prev_day": "2026-12-16",
+  "updated": "2026-12-18",
+  "prev_day": "2026-12-17",
   "days": [
-   "2026-11-02",
    "2026-11-03",
    "2026-11-04",
    "2026-11-05",
@@ -2104,116 +2103,6 @@
     "exchange": "Nasdaq",
     "url": "https://www.sec.gov/Archives/edgar/data/2073616/000199937126024343/0001999371-26-024343-index.htm",
     "ld": "2026-11-04"
-   },
-   {
-    "key": "2081107:defiance brazil sovereign debt etf",
-    "d": "2026-11-02",
-    "name": "Defiance Brazil Sovereign Debt ETF",
-    "ticker": "",
-    "cik": "2081107",
-    "issuer": "Tidal Trust V",
-    "exchange": "Cboe BZX",
-    "url": "https://www.sec.gov/Archives/edgar/data/2081107/000199937126024090/0001999371-26-024090-index.htm",
-    "ld": "2026-11-03"
-   },
-   {
-    "key": "1508033:brandywine large cap etf",
-    "d": "2026-11-02",
-    "name": "Brandywine Large Cap ETF",
-    "ticker": "",
-    "cik": "1508033",
-    "issuer": "Staysail Series Trust",
-    "exchange": "NYSE Arca",
-    "url": "https://www.sec.gov/Archives/edgar/data/1508033/000199937126024168/0001999371-26-024168-index.htm",
-    "ld": "2026-11-03"
-   },
-   {
-    "key": "1484018:tuttle capital ai bottleneck etf",
-    "d": "2026-11-02",
-    "name": "Tuttle Capital AI Bottleneck ETF",
-    "ticker": "",
-    "cik": "1484018",
-    "issuer": "Spinnaker ETF Series",
-    "exchange": "Cboe BZX",
-    "url": "https://www.sec.gov/Archives/edgar/data/1484018/000199937126024166/0001999371-26-024166-index.htm",
-    "ld": "2026-11-03"
-   },
-   {
-    "key": "2051630:lazard us high yield etf",
-    "d": "2026-11-02",
-    "name": "Lazard US High Yield ETF",
-    "ticker": "",
-    "cik": "2051630",
-    "issuer": "Lazard Active ETF Trust",
-    "exchange": "NYSE Arca",
-    "url": "https://www.sec.gov/Archives/edgar/data/2051630/000093041326003194/0000930413-26-003194-index.htm",
-    "ld": "2026-11-03"
-   },
-   {
-    "key": "2051630:lazard non-dollar active income etf",
-    "d": "2026-11-02",
-    "name": "Lazard Non-Dollar Active Income ETF",
-    "ticker": "",
-    "cik": "2051630",
-    "issuer": "Lazard Active ETF Trust",
-    "exchange": "NYSE Arca",
-    "url": "https://www.sec.gov/Archives/edgar/data/2051630/000093041326003194/0000930413-26-003194-index.htm",
-    "ld": "2026-11-03"
-   },
-   {
-    "key": "2051630:lazard hybrid financial income etf",
-    "d": "2026-11-02",
-    "name": "Lazard Hybrid Financial Income ETF",
-    "ticker": "",
-    "cik": "2051630",
-    "issuer": "Lazard Active ETF Trust",
-    "exchange": "NYSE Arca",
-    "url": "https://www.sec.gov/Archives/edgar/data/2051630/000093041326003194/0000930413-26-003194-index.htm",
-    "ld": "2026-11-03"
-   },
-   {
-    "key": "1478482:john hancock multi asset credit etf",
-    "d": "2026-11-02",
-    "name": "John Hancock Multi Asset Credit ETF",
-    "ticker": "",
-    "cik": "1478482",
-    "issuer": "John Hancock Exchange-Traded Fund Trust",
-    "exchange": "NYSE Arca",
-    "url": "https://www.sec.gov/Archives/edgar/data/1478482/000119312526443421/0001193125-26-443421-index.htm",
-    "ld": "2026-11-03"
-   },
-   {
-    "key": "1023391:fmi global equity etf",
-    "d": "2026-11-02",
-    "name": "FMI Global Equity ETF",
-    "ticker": "",
-    "cik": "1023391",
-    "issuer": "FMI Funds Inc",
-    "exchange": "NYSE Arca",
-    "url": "https://www.sec.gov/Archives/edgar/data/1023391/000089706926001885/0000897069-26-001885-index.htm",
-    "ld": "2026-11-03"
-   },
-   {
-    "key": "1710607:american century emerging markets insights etf",
-    "d": "2026-11-02",
-    "name": "American Century Emerging Markets Insights ETF",
-    "ticker": "",
-    "cik": "1710607",
-    "issuer": "American Century ETF Trust",
-    "exchange": "Nasdaq",
-    "url": "https://www.sec.gov/Archives/edgar/data/1710607/000171060726000335/0001710607-26-000335-index.htm",
-    "ld": "2026-11-03"
-   },
-   {
-    "key": "1496608:ab equity premium income etf",
-    "d": "2026-11-02",
-    "name": "AB Equity Premium Income ETF",
-    "ticker": "INK",
-    "cik": "1496608",
-    "issuer": "AB Active ETFs, Inc.",
-    "exchange": "Nasdaq",
-    "url": "https://www.sec.gov/Archives/edgar/data/1496608/000091957426007339/0000919574-26-007339-index.htm",
-    "ld": "2026-11-03"
    }
   ]
  },
