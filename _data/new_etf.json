@@ -33,9 +33,98 @@
    "2026-12-11",
    "2026-12-14",
    "2026-12-15",
-   "2026-12-16"
+   "2026-12-16",
+   "2026-12-17"
   ],
   "items": [
+   {
+    "key": "2043390:time s&p 500 active etf",
+    "d": "2026-12-17",
+    "name": "TIME S&P 500 Active ETF",
+    "ticker": "",
+    "cik": "2043390",
+    "issuer": "Tidal Trust IV",
+    "exchange": "Nasdaq",
+    "url": "https://www.sec.gov/Archives/edgar/data/2043390/000199937126027816/0001999371-26-027816-index.htm",
+    "ld": "2026-12-18"
+   },
+   {
+    "key": "2043390:time nasdaq active etf",
+    "d": "2026-12-17",
+    "name": "TIME Nasdaq Active ETF",
+    "ticker": "",
+    "cik": "2043390",
+    "issuer": "Tidal Trust IV",
+    "exchange": "Nasdaq",
+    "url": "https://www.sec.gov/Archives/edgar/data/2043390/000199937126027816/0001999371-26-027816-index.htm",
+    "ld": "2026-12-18"
+   },
+   {
+    "key": "2043390:time korea active etf",
+    "d": "2026-12-17",
+    "name": "TIME Korea Active ETF",
+    "ticker": "",
+    "cik": "2043390",
+    "issuer": "Tidal Trust IV",
+    "exchange": "Nasdaq",
+    "url": "https://www.sec.gov/Archives/edgar/data/2043390/000199937126027816/0001999371-26-027816-index.htm",
+    "ld": "2026-12-18"
+   },
+   {
+    "key": "2043390:time global ai active etf",
+    "d": "2026-12-17",
+    "name": "TIME Global AI Active ETF",
+    "ticker": "",
+    "cik": "2043390",
+    "issuer": "Tidal Trust IV",
+    "exchange": "Nasdaq",
+    "url": "https://www.sec.gov/Archives/edgar/data/2043390/000199937126027816/0001999371-26-027816-index.htm",
+    "ld": "2026-12-18"
+   },
+   {
+    "key": "2043390:time china ai active etf",
+    "d": "2026-12-17",
+    "name": "TIME China AI Active ETF",
+    "ticker": "",
+    "cik": "2043390",
+    "issuer": "Tidal Trust IV",
+    "exchange": "Nasdaq",
+    "url": "https://www.sec.gov/Archives/edgar/data/2043390/000199937126027816/0001999371-26-027816-index.htm",
+    "ld": "2026-12-18"
+   },
+   {
+    "key": "1924868:return stacked gold & managed futures etf",
+    "d": "2026-12-17",
+    "name": "Return Stacked Gold & Managed Futures ETF",
+    "ticker": "",
+    "cik": "1924868",
+    "issuer": "Tidal Trust II",
+    "exchange": "Cboe BZX",
+    "url": "https://www.sec.gov/Archives/edgar/data/1924868/000199937126027819/0001999371-26-027819-index.htm",
+    "ld": "2026-12-18"
+   },
+   {
+    "key": "1989916:sp funds s&p u.s. small cap etf",
+    "d": "2026-12-17",
+    "name": "SP Funds S&P U.S. Small Cap ETF",
+    "ticker": "",
+    "cik": "1989916",
+    "issuer": "SP Funds Trust",
+    "exchange": "NYSE Arca",
+    "url": "https://www.sec.gov/Archives/edgar/data/1989916/000199937126027793/0001999371-26-027793-index.htm",
+    "ld": "2026-12-18"
+   },
+   {
+    "key": "1989916:sp funds equity income etf",
+    "d": "2026-12-17",
+    "name": "SP Funds Equity Income ETF",
+    "ticker": "",
+    "cik": "1989916",
+    "issuer": "SP Funds Trust",
+    "exchange": "NYSE Arca",
+    "url": "https://www.sec.gov/Archives/edgar/data/1989916/000199937126027793/0001999371-26-027793-index.htm",
+    "ld": "2026-12-18"
+   },
    {
     "key": "2043390:portfolio building block tactical multipurpose etf",
     "d": "2026-12-16",
@@ -2108,7 +2197,7 @@
  },
  "kr": {
   "source": "한국거래소(KRX) Open API",
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "listed": 1199,
   "items": [
    {
