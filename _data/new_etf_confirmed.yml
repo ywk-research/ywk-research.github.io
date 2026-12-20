@@ -415,3 +415,26 @@
       issuer: VistaShares (Tidal Trust III)
       exchange: NYSE Arca
       src: https://www.vistashares.com/etf/berk/
+"2026-12-17":
+  checked: true
+  etfs:
+    - ticker: JEMP
+      name: JOHCM Emerging Markets ETF
+      issuer: J O Hambro Capital Management (Advisors' Inner Circle Fund)
+      exchange: NYSE
+      src: https://finviz.com/news/434834/j-o-hambro-capital-management-enters-us-etf-market-with-two-actively-managed-funds-through-seis-advisors-inner-circle-fund
+    - ticker: JOHI
+      name: JOHCM International Opportunities ETF
+      issuer: J O Hambro Capital Management (Advisors' Inner Circle Fund)
+      exchange: NYSE
+      src: https://finviz.com/news/434834/j-o-hambro-capital-management-enters-us-etf-market-with-two-actively-managed-funds-through-seis-advisors-inner-circle-fund
+    - ticker: JUSE
+      name: JPMorgan U.S. Analyst ETF
+      issuer: J.P. Morgan Asset Management
+      exchange: Nasdaq
+      src: https://finviz.com/news/434825/jp-morgan-asset-management-launches-jpmorgan-us-analyst-etf-juse-on-nasdaq
+    - ticker: WAGI
+      name: WisdomTree AI Infrastructure Fund
+      issuer: WisdomTree
+      exchange: Cboe BZX
+      src: https://www.crypto-reporter.com/newsfeed/wisdomtree-launches-ai-infrastructure-fund-wagi-134524/
