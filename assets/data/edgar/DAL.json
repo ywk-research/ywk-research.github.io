@@ -131,6 +131,72 @@
  ],
  "insider": [
   {
+   "d": "2026-12-18",
+   "filed": "2026-12-18",
+   "name": "BERKSHIRE HATHAWAY INC",
+   "title": "10% Owner",
+   "code": "P",
+   "ad": "A",
+   "sh": 174381.0,
+   "px": 80.2218,
+   "after": 67371563.0
+  },
+  {
+   "d": "2026-12-18",
+   "filed": "2026-12-18",
+   "name": "BERKSHIRE HATHAWAY INC",
+   "title": "10% Owner",
+   "code": "P",
+   "ad": "A",
+   "sh": 1961061.0,
+   "px": 81.6324,
+   "after": 69332624.0
+  },
+  {
+   "d": "2026-12-18",
+   "filed": "2026-12-18",
+   "name": "BERKSHIRE HATHAWAY INC",
+   "title": "10% Owner",
+   "code": "P",
+   "ad": "A",
+   "sh": 274376.0,
+   "px": 81.9691,
+   "after": 69607000.0
+  },
+  {
+   "d": "2026-12-17",
+   "filed": "2026-12-18",
+   "name": "BERKSHIRE HATHAWAY INC",
+   "title": "10% Owner",
+   "code": "P",
+   "ad": "A",
+   "sh": 288396.0,
+   "px": 79.3968,
+   "after": 66819924.0
+  },
+  {
+   "d": "2026-12-17",
+   "filed": "2026-12-18",
+   "name": "BERKSHIRE HATHAWAY INC",
+   "title": "10% Owner",
+   "code": "P",
+   "ad": "A",
+   "sh": 377258.0,
+   "px": 79.9921,
+   "after": 67197182.0
+  },
+  {
+   "d": "2026-12-16",
+   "filed": "2026-12-18",
+   "name": "BERKSHIRE HATHAWAY INC",
+   "title": "10% Owner",
+   "code": "P",
+   "ad": "A",
+   "sh": 740290.0,
+   "px": 79.3953,
+   "after": 66531528.0
+  },
+  {
    "d": "2026-11-12",
    "filed": "2026-11-13",
    "name": "Sear Steven M",
@@ -393,72 +459,6 @@
    "sh": 2380.0,
    "px": null,
    "after": 35625.0
-  },
-  {
-   "d": "2026-06-18",
-   "filed": "2026-06-22",
-   "name": "Creed Greg",
-   "title": "Director",
-   "code": "A",
-   "ad": "A",
-   "sh": 2380.0,
-   "px": null,
-   "after": 6620.0
-  },
-  {
-   "d": "2026-06-18",
-   "filed": "2026-06-22",
-   "name": "Black Maria",
-   "title": "Director",
-   "code": "A",
-   "ad": "A",
-   "sh": 2380.0,
-   "px": null,
-   "after": 10675.0
-  },
-  {
-   "d": "2026-06-18",
-   "filed": "2026-06-22",
-   "name": "Rial Sergio",
-   "title": "Director",
-   "code": "F",
-   "ad": "D",
-   "sh": 1272.0,
-   "px": 84.18,
-   "after": 34797.0
-  },
-  {
-   "d": "2026-06-18",
-   "filed": "2026-06-22",
-   "name": "Rial Sergio",
-   "title": "Director",
-   "code": "A",
-   "ad": "A",
-   "sh": 2380.0,
-   "px": null,
-   "after": 37177.0
-  },
-  {
-   "d": "2026-06-18",
-   "filed": "2026-06-22",
-   "name": "DEWALT DAVID G",
-   "title": "Director",
-   "code": "A",
-   "ad": "A",
-   "sh": 2380.0,
-   "px": null,
-   "after": 85870.0
-  },
-  {
-   "d": "2026-05-27",
-   "filed": "2026-05-28",
-   "name": "Ausband Allison C",
-   "title": "EVP & Chief People Officer",
-   "code": "S",
-   "ad": "D",
-   "sh": 5000.0,
-   "px": 80.9,
-   "after": 128854.0
   }
  ],
  "inst": {
@@ -521,5 +521,5 @@
    }
   ]
  },
- "updated_at": "2026-12-15 06:21 KST"
+ "updated_at": "2026-12-21 06:00 KST"
 }

@@ -1,12 +1,9 @@
 {
  "us": {
   "source": "SEC EDGAR Form 8-A12B",
-  "updated": "2026-12-18",
-  "prev_day": "2026-12-17",
+  "updated": "2026-12-21",
+  "prev_day": "2026-12-18",
   "days": [
-   "2026-11-03",
-   "2026-11-04",
-   "2026-11-05",
    "2026-11-06",
    "2026-11-09",
    "2026-11-10",
@@ -34,9 +31,76 @@
    "2026-12-14",
    "2026-12-15",
    "2026-12-16",
-   "2026-12-17"
+   "2026-12-17",
+   "2026-12-18"
   ],
   "items": [
+   {
+    "key": "2038383:thornburg strategic municipal income etf",
+    "d": "2026-12-18",
+    "name": "Thornburg Strategic Municipal Income ETF",
+    "ticker": "",
+    "cik": "2038383",
+    "issuer": "Thornburg ETF Trust",
+    "exchange": "NYSE Arca",
+    "url": "https://www.sec.gov/Archives/edgar/data/2038383/000199937126027917/0001999371-26-027917-index.htm",
+    "ld": "2026-12-21"
+   },
+   {
+    "key": "2038383:thornburg short municipal income etf",
+    "d": "2026-12-18",
+    "name": "Thornburg Short Municipal Income ETF",
+    "ticker": "",
+    "cik": "2038383",
+    "issuer": "Thornburg ETF Trust",
+    "exchange": "NYSE Arca",
+    "url": "https://www.sec.gov/Archives/edgar/data/2038383/000199937126027917/0001999371-26-027917-index.htm",
+    "ld": "2026-12-21"
+   },
+   {
+    "key": "2038383:thornburg municipal income etf",
+    "d": "2026-12-18",
+    "name": "Thornburg Municipal Income ETF",
+    "ticker": "",
+    "cik": "2038383",
+    "issuer": "Thornburg ETF Trust",
+    "exchange": "NYSE Arca",
+    "url": "https://www.sec.gov/Archives/edgar/data/2038383/000199937126027917/0001999371-26-027917-index.htm",
+    "ld": "2026-12-21"
+   },
+   {
+    "key": "809064:nomura tax-free california etf",
+    "d": "2026-12-18",
+    "name": "Nomura Tax-Free California ETF",
+    "ticker": "TFCA",
+    "cik": "809064",
+    "issuer": "Nomura ETF Trust II",
+    "exchange": "NYSE Arca",
+    "url": "https://www.sec.gov/Archives/edgar/data/809064/000207184426002050/0002071844-26-002050-index.htm",
+    "ld": "2026-12-21"
+   },
+   {
+    "key": "809064:nomura limited-term diversified income etf",
+    "d": "2026-12-18",
+    "name": "Nomura Limited-Term Diversified Income ETF",
+    "ticker": "LFIX",
+    "cik": "809064",
+    "issuer": "Nomura ETF Trust II",
+    "exchange": "NYSE Arca",
+    "url": "https://www.sec.gov/Archives/edgar/data/809064/000207184426002050/0002071844-26-002050-index.htm",
+    "ld": "2026-12-21"
+   },
+   {
+    "key": "809064:nomura diversified income etf",
+    "d": "2026-12-18",
+    "name": "Nomura Diversified Income ETF",
+    "ticker": "DFIX",
+    "cik": "809064",
+    "issuer": "Nomura ETF Trust II",
+    "exchange": "NYSE Arca",
+    "url": "https://www.sec.gov/Archives/edgar/data/809064/000207184426002050/0002071844-26-002050-index.htm",
+    "ld": "2026-12-21"
+   },
    {
     "key": "2043390:time s&p 500 active etf",
     "d": "2026-12-17",
@@ -2071,127 +2135,6 @@
     "exchange": "Cboe BZX",
     "url": "https://www.sec.gov/Archives/edgar/data/1976322/000182912626012097/0001829126-26-012097-index.htm",
     "ld": "2026-11-09"
-   },
-   {
-    "key": "1418144:invesco u.s. small cap enhanced etf",
-    "d": "2026-11-05",
-    "name": "Invesco U.S. Small Cap Enhanced ETF",
-    "ticker": "",
-    "cik": "1418144",
-    "issuer": "Invesco Actively Managed Exchange-traded Fund Trust",
-    "exchange": "NYSE Arca",
-    "url": "https://www.sec.gov/Archives/edgar/data/1418144/000119312526448776/0001193125-26-448776-index.htm",
-    "ld": "2026-11-06"
-   },
-   {
-    "key": "1418144:invesco u.s. large cap enhanced etf",
-    "d": "2026-11-05",
-    "name": "Invesco U.S. Large Cap Enhanced ETF",
-    "ticker": "",
-    "cik": "1418144",
-    "issuer": "Invesco Actively Managed Exchange-traded Fund Trust",
-    "exchange": "NYSE Arca",
-    "url": "https://www.sec.gov/Archives/edgar/data/1418144/000119312526448776/0001193125-26-448776-index.htm",
-    "ld": "2026-11-06"
-   },
-   {
-    "key": "1418144:invesco international developed enhanced etf",
-    "d": "2026-11-05",
-    "name": "Invesco International Developed Enhanced ETF",
-    "ticker": "",
-    "cik": "1418144",
-    "issuer": "Invesco Actively Managed Exchange-traded Fund Trust",
-    "exchange": "NYSE Arca",
-    "url": "https://www.sec.gov/Archives/edgar/data/1418144/000119312526448776/0001193125-26-448776-index.htm",
-    "ld": "2026-11-06"
-   },
-   {
-    "key": "1418144:invesco emerging markets enhanced etf",
-    "d": "2026-11-05",
-    "name": "Invesco Emerging Markets Enhanced ETF",
-    "ticker": "",
-    "cik": "1418144",
-    "issuer": "Invesco Actively Managed Exchange-traded Fund Trust",
-    "exchange": "NYSE Arca",
-    "url": "https://www.sec.gov/Archives/edgar/data/1418144/000119312526448776/0001193125-26-448776-index.htm",
-    "ld": "2026-11-06"
-   },
-   {
-    "key": "1432353:global x china semiconductor etf",
-    "d": "2026-11-05",
-    "name": "Global X China Semiconductor ETF",
-    "ticker": "",
-    "cik": "1432353",
-    "issuer": "Global X Funds",
-    "exchange": "Nasdaq",
-    "url": "https://www.sec.gov/Archives/edgar/data/1432353/000143235326000843/0001432353-26-000843-index.htm",
-    "ld": "2026-11-06"
-   },
-   {
-    "key": "2025968:bny mellon power ecosystem etf",
-    "d": "2026-11-05",
-    "name": "BNY Mellon Power Ecosystem ETF",
-    "ticker": "",
-    "cik": "2025968",
-    "issuer": "BNY Mellon ETF Trust II",
-    "exchange": "Cboe BZX",
-    "url": "https://www.sec.gov/Archives/edgar/data/2025968/000003014626000505/0000030146-26-000505-index.htm",
-    "ld": "2026-11-06"
-   },
-   {
-    "key": "768847:vaneck pivotal trends etf",
-    "d": "2026-11-04",
-    "name": "VanEck Pivotal Trends ETF",
-    "ticker": "PIVT",
-    "cik": "768847",
-    "issuer": "VanEck Funds",
-    "exchange": "Nasdaq",
-    "url": "https://www.sec.gov/Archives/edgar/data/768847/000076884726000191/0000768847-26-000191-index.htm",
-    "ld": "2026-11-05"
-   },
-   {
-    "key": "1618627:equity partners etf",
-    "d": "2026-11-04",
-    "name": "Equity Partners ETF",
-    "ticker": "LTEQ",
-    "cik": "1618627",
-    "issuer": "RBB Fund Trust",
-    "exchange": "",
-    "url": "https://www.sec.gov/Archives/edgar/data/1618627/000089418926030184/0000894189-26-030184-index.htm",
-    "ld": "2026-11-05"
-   },
-   {
-    "key": "809064:nomura japan equity etf",
-    "d": "2026-11-04",
-    "name": "Nomura Japan Equity ETF",
-    "ticker": "",
-    "cik": "809064",
-    "issuer": "Nomura ETF Trust II",
-    "exchange": "NYSE Arca",
-    "url": "https://www.sec.gov/Archives/edgar/data/809064/000207184426001739/0002071844-26-001739-index.htm",
-    "ld": "2026-11-05"
-   },
-   {
-    "key": "1485894:jpmorgan all country research enhanced equity etf",
-    "d": "2026-11-04",
-    "name": "JPMorgan All Country Research Enhanced Equity ETF",
-    "ticker": "JALL",
-    "cik": "1485894",
-    "issuer": "J.P. Morgan Exchange-Traded Fund Trust",
-    "exchange": "NYSE Arca",
-    "url": "https://www.sec.gov/Archives/edgar/data/1485894/000119312526446329/0001193125-26-446329-index.htm",
-    "ld": "2026-11-05"
-   },
-   {
-    "key": "2073616:canary staked inj etf",
-    "d": "2026-11-03",
-    "name": "Canary Staked INJ ETF",
-    "ticker": "",
-    "cik": "2073616",
-    "issuer": "Canary Staked INJ ETF",
-    "exchange": "Nasdaq",
-    "url": "https://www.sec.gov/Archives/edgar/data/2073616/000199937126024343/0001999371-26-024343-index.htm",
-    "ld": "2026-11-04"
    }
   ]
  },
@@ -2441,28 +2384,6 @@
     "aum": 115,
     "aum_txt": "115억",
     "value": 22.7
-   },
-   {
-    "d": "2026-11-03",
-    "name": "ACE 글로벌메모리반도체TOP3채권혼합액티브",
-    "code": "0259R0",
-    "index": "FnGuide 글로벌메모리반도체TOP3채권혼합지수",
-    "close": 9750.0,
-    "close_txt": "9,750",
-    "aum": 195,
-    "aum_txt": "195억",
-    "value": 26.6
-   },
-   {
-    "d": "2026-11-03",
-    "name": "마이티 삼성그룹테크TOP3&하드웨어",
-    "code": "0255G0",
-    "index": "KAP 삼성그룹테크TOP3&하드웨어지수",
-    "close": 8860.0,
-    "close_txt": "8,860",
-    "aum": 71,
-    "aum_txt": "71억",
-    "value": 22.1
    }
   ]
  }
