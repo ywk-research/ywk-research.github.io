@@ -438,3 +438,11 @@
       issuer: WisdomTree
       exchange: Cboe BZX
       src: https://www.crypto-reporter.com/newsfeed/wisdomtree-launches-ai-infrastructure-fund-wagi-134524/
+"2026-12-18":
+  checked: true
+  etfs:
+    - ticker: BELW
+      name: Airo Bellwether ETF
+      issuer: ETF Opportunities Trust
+      exchange: Nasdaq
+      src: http://www.nasdaqtrader.com/TraderNews.aspx?id=ETP2026-211
