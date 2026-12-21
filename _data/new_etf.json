@@ -1,10 +1,9 @@
 {
  "us": {
   "source": "SEC EDGAR Form 8-A12B",
-  "updated": "2026-12-21",
-  "prev_day": "2026-12-18",
+  "updated": "2026-12-22",
+  "prev_day": "2026-12-21",
   "days": [
-   "2026-11-06",
    "2026-11-09",
    "2026-11-10",
    "2026-11-12",
@@ -50,7 +49,7 @@
     "key": "2038383:thornburg short municipal income etf",
     "d": "2026-12-18",
     "name": "Thornburg Short Municipal Income ETF",
-    "ticker": "",
+    "ticker": "TMSD",
     "cik": "2038383",
     "issuer": "Thornburg ETF Trust",
     "exchange": "NYSE Arca",
@@ -116,7 +115,7 @@
     "key": "2043390:time nasdaq active etf",
     "d": "2026-12-17",
     "name": "TIME Nasdaq Active ETF",
-    "ticker": "",
+    "ticker": "TMQQ",
     "cik": "2043390",
     "issuer": "Tidal Trust IV",
     "exchange": "Nasdaq",
@@ -1183,7 +1182,7 @@
     "key": "778206:shelton tactical growth & income etf",
     "d": "2026-12-01",
     "name": "Shelton Tactical Growth & Income ETF",
-    "ticker": "",
+    "ticker": "SEPQ",
     "cik": "778206",
     "issuer": "Shelton Funds",
     "exchange": "NYSE Arca",
@@ -2091,50 +2090,6 @@
     "exchange": "NYSE Arca",
     "url": "https://www.sec.gov/Archives/edgar/data/1761055/000119312526453591/0001193125-26-453591-index.htm",
     "ld": "2026-11-10"
-   },
-   {
-    "key": "1040674:ya marketvector bitcoin and ether strategic momentum index etf",
-    "d": "2026-11-06",
-    "name": "YA MarketVector Bitcoin and Ether Strategic Momentum Index ETF",
-    "ticker": "YABE",
-    "cik": "1040674",
-    "issuer": "Yorkville America Investment Trust",
-    "exchange": "NYSE Arca",
-    "url": "https://www.sec.gov/Archives/edgar/data/1040674/000104067426000215/0001040674-26-000215-index.htm",
-    "ld": "2026-11-09"
-   },
-   {
-    "key": "836906:vanguard emerging markets bond active etf",
-    "d": "2026-11-06",
-    "name": "Vanguard Emerging Markets Bond Active ETF",
-    "ticker": "VEMB",
-    "cik": "836906",
-    "issuer": "Vanguard Malvern Funds",
-    "exchange": "Cboe BZX",
-    "url": "https://www.sec.gov/Archives/edgar/data/836906/000083690626000555/0000836906-26-000555-index.htm",
-    "ld": "2026-11-09"
-   },
-   {
-    "key": "1976322:themes optical etf",
-    "d": "2026-11-06",
-    "name": "Themes Optical ETF",
-    "ticker": "",
-    "cik": "1976322",
-    "issuer": "Themes ETF Trust",
-    "exchange": "Cboe BZX",
-    "url": "https://www.sec.gov/Archives/edgar/data/1976322/000182912626012098/0001829126-26-012098-index.htm",
-    "ld": "2026-11-09"
-   },
-   {
-    "key": "1976322:themes memory etf",
-    "d": "2026-11-06",
-    "name": "Themes Memory ETF",
-    "ticker": "",
-    "cik": "1976322",
-    "issuer": "Themes ETF Trust",
-    "exchange": "Cboe BZX",
-    "url": "https://www.sec.gov/Archives/edgar/data/1976322/000182912626012097/0001829126-26-012097-index.htm",
-    "ld": "2026-11-09"
    }
   ]
  },
