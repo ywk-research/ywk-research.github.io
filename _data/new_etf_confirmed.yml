@@ -464,3 +464,21 @@
       issuer: First Trust
       exchange: Cboe BZX
       src: https://www.cboe.com/us/equities/listings/listed_products/symbols/DQDE/
+"2026-12-22":
+  checked: true
+  etfs:
+    - ticker: TMUN
+      name: Thornburg Municipal Income ETF
+      issuer: Thornburg Investment Management
+      exchange: NYSE Arca
+      src: https://www.prnewswire.com/news-releases/thornburg-expands-active-etf-lineup-with-two-new-municipal-bond-etfs-302973279.html
+    - ticker: TMSD
+      name: Thornburg Short Municipal Income ETF
+      issuer: Thornburg Investment Management
+      exchange: NYSE Arca
+      src: https://www.prnewswire.com/news-releases/thornburg-expands-active-etf-lineup-with-two-new-municipal-bond-etfs-302973279.html
+    - ticker: EGGZ
+      name: NestYield Active Treasury Income ETF
+      issuer: NestYield (Tidal Trust III)
+      exchange: Nasdaq
+      src: http://www.nasdaqtrader.com/TraderNews.aspx?id=ETP2026-214
