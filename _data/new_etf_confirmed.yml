@@ -446,3 +446,21 @@
       issuer: ETF Opportunities Trust
       exchange: Nasdaq
       src: http://www.nasdaqtrader.com/TraderNews.aspx?id=ETP2026-211
+"2026-12-21":
+  checked: true
+  etfs:
+    - ticker: ANGV
+      name: SEI Ang Research Enhanced U.S. Large Cap Value ETF
+      issuer: SEI
+      exchange: Nasdaq
+      src: http://www.nasdaqtrader.com/TraderNews.aspx?id=ETP2026-213
+    - ticker: ANGG
+      name: SEI Ang Research Enhanced U.S. Large Cap Growth ETF
+      issuer: SEI
+      exchange: Nasdaq
+      src: http://www.nasdaqtrader.com/TraderNews.aspx?id=ETP2026-213
+    - ticker: DQDE
+      name: FT Vest Nasdaq-100 Dual Directional Buffer ETF - December
+      issuer: First Trust
+      exchange: Cboe BZX
+      src: https://www.cboe.com/us/equities/listings/listed_products/symbols/DQDE/
