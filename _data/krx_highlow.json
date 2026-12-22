@@ -1,6 +1,6 @@
 {
  "source": "한국거래소(KRX) Open API",
- "d": "2026-12-18",
+ "d": "2026-12-21",
  "window": 250,
  "stored": 310,
  "eligible": {
@@ -8,13 +8,6 @@
   "kosdaq": 1630
  },
  "series": [
-  {
-   "d": "2026-09-22",
-   "kospi_hi": 3,
-   "kospi_lo": 19,
-   "kosdaq_hi": 4,
-   "kosdaq_lo": 34
-  },
   {
    "d": "2026-09-23",
    "kospi_hi": 3,
@@ -102,30 +95,30 @@
   {
    "d": "2026-10-15",
    "kospi_hi": 2,
-   "kospi_lo": 88,
+   "kospi_lo": 86,
    "kosdaq_hi": 3,
-   "kosdaq_lo": 163
+   "kosdaq_lo": 156
   },
   {
    "d": "2026-10-16",
    "kospi_hi": 2,
-   "kospi_lo": 9,
+   "kospi_lo": 8,
    "kosdaq_hi": 7,
-   "kosdaq_lo": 20
+   "kosdaq_lo": 19
   },
   {
    "d": "2026-10-19",
    "kospi_hi": 4,
    "kospi_lo": 7,
    "kosdaq_hi": 9,
-   "kosdaq_lo": 17
+   "kosdaq_lo": 13
   },
   {
    "d": "2026-10-20",
    "kospi_hi": 1,
    "kospi_lo": 35,
    "kosdaq_hi": 5,
-   "kosdaq_lo": 50
+   "kosdaq_lo": 47
   },
   {
    "d": "2026-10-21",
@@ -137,14 +130,14 @@
   {
    "d": "2026-10-22",
    "kospi_hi": 1,
-   "kospi_lo": 67,
+   "kospi_lo": 66,
    "kosdaq_hi": 1,
    "kosdaq_lo": 84
   },
   {
    "d": "2026-10-23",
    "kospi_hi": 1,
-   "kospi_lo": 101,
+   "kospi_lo": 100,
    "kosdaq_hi": 1,
    "kosdaq_lo": 130
   },
@@ -153,7 +146,7 @@
    "kospi_hi": 0,
    "kospi_lo": 165,
    "kosdaq_hi": 2,
-   "kosdaq_lo": 190
+   "kosdaq_lo": 189
   },
   {
    "d": "2026-10-27",
@@ -167,19 +160,19 @@
    "kospi_hi": 3,
    "kospi_lo": 31,
    "kosdaq_hi": 12,
-   "kosdaq_lo": 59
+   "kosdaq_lo": 58
   },
   {
    "d": "2026-10-29",
    "kospi_hi": 3,
    "kospi_lo": 84,
    "kosdaq_hi": 6,
-   "kosdaq_lo": 146
+   "kosdaq_lo": 145
   },
   {
    "d": "2026-10-30",
    "kospi_hi": 2,
-   "kospi_lo": 107,
+   "kospi_lo": 106,
    "kosdaq_hi": 4,
    "kosdaq_lo": 237
   },
@@ -214,7 +207,7 @@
   {
    "d": "2026-11-06",
    "kospi_hi": 3,
-   "kospi_lo": 158,
+   "kospi_lo": 157,
    "kosdaq_hi": 2,
    "kosdaq_lo": 390
   },
@@ -223,7 +216,7 @@
    "kospi_hi": 4,
    "kospi_lo": 122,
    "kosdaq_hi": 3,
-   "kosdaq_lo": 255
+   "kosdaq_lo": 254
   },
   {
    "d": "2026-11-10",
@@ -237,7 +230,7 @@
    "kospi_hi": 5,
    "kospi_lo": 15,
    "kosdaq_hi": 6,
-   "kosdaq_lo": 40
+   "kosdaq_lo": 38
   },
   {
    "d": "2026-11-12",
@@ -251,7 +244,7 @@
    "kospi_hi": 6,
    "kospi_lo": 40,
    "kosdaq_hi": 7,
-   "kosdaq_lo": 74
+   "kosdaq_lo": 72
   },
   {
    "d": "2026-11-16",
@@ -293,7 +286,7 @@
    "kospi_hi": 0,
    "kospi_lo": 307,
    "kosdaq_hi": 0,
-   "kosdaq_lo": 466
+   "kosdaq_lo": 465
   },
   {
    "d": "2026-11-24",
@@ -427,6 +420,13 @@
    "kospi_lo": 15,
    "kosdaq_hi": 12,
    "kosdaq_lo": 29
+  },
+  {
+   "d": "2026-12-21",
+   "kospi_hi": 6,
+   "kospi_lo": 5,
+   "kosdaq_hi": 13,
+   "kosdaq_lo": 12
   }
  ],
  "high": [
@@ -441,19 +441,19 @@
    "code": "053800"
   },
   {
-   "name": "SK디스커버리",
+   "name": "IPARK현대산업개발",
    "mkt": "kospi",
-   "code": "006120"
+   "code": "294870"
   },
   {
-   "name": "슈프리마",
+   "name": "아이씨티케이",
    "mkt": "kosdaq",
-   "code": "236200"
+   "code": "456010"
   },
   {
-   "name": "에스텍",
+   "name": "지씨지놈",
    "mkt": "kosdaq",
-   "code": "069510"
+   "code": "340450"
   },
   {
    "name": "윈스테크넷",
@@ -461,14 +461,14 @@
    "code": "136540"
   },
   {
-   "name": "유니퀘스트",
-   "mkt": "kospi",
-   "code": "077500"
+   "name": "GC메디아이",
+   "mkt": "kosdaq",
+   "code": "032620"
   },
   {
-   "name": "바이오비쥬",
+   "name": "지어소프트",
    "mkt": "kosdaq",
-   "code": "489460"
+   "code": "051160"
   },
   {
    "name": "진양홀딩스",
@@ -481,59 +481,59 @@
    "code": "141000"
   }
  ],
- "high_total": 18,
+ "high_total": 19,
  "low": [
-  {
-   "name": "두산밥캣",
-   "mkt": "kospi",
-   "code": "241560"
-  },
-  {
-   "name": "F&F",
-   "mkt": "kospi",
-   "code": "383220"
-  },
-  {
-   "name": "롯데리츠",
-   "mkt": "kospi",
-   "code": "330590"
-  },
-  {
-   "name": "파라다이스",
-   "mkt": "kospi",
-   "code": "034230"
-  },
-  {
-   "name": "ESR켄달스퀘어리츠",
-   "mkt": "kospi",
-   "code": "365550"
-  },
-  {
-   "name": "흥아해운",
-   "mkt": "kospi",
-   "code": "003280"
-  },
-  {
-   "name": "KCC글라스",
-   "mkt": "kospi",
-   "code": "344820"
-  },
-  {
-   "name": "KG모빌리티플랫폼",
-   "mkt": "kospi",
-   "code": "381970"
-  },
-  {
-   "name": "씨앤씨인터내셔널",
-   "mkt": "kosdaq",
-   "code": "352480"
-  },
   {
    "name": "백산",
    "mkt": "kospi",
    "code": "035150"
+  },
+  {
+   "name": "우양피앤엘",
+   "mkt": "kospi",
+   "code": "002420"
+  },
+  {
+   "name": "원",
+   "mkt": "kosdaq",
+   "code": "205500"
+  },
+  {
+   "name": "대동기어",
+   "mkt": "kosdaq",
+   "code": "008830"
+  },
+  {
+   "name": "HC홈센타",
+   "mkt": "kosdaq",
+   "code": "060560"
+  },
+  {
+   "name": "푸드나무",
+   "mkt": "kosdaq",
+   "code": "290720"
+  },
+  {
+   "name": "우성머티리얼스",
+   "mkt": "kospi",
+   "code": "011300"
+  },
+  {
+   "name": "씨아이테크",
+   "mkt": "kospi",
+   "code": "004920"
+  },
+  {
+   "name": "앱토크롬",
+   "mkt": "kosdaq",
+   "code": "109960"
+  },
+  {
+   "name": "씨티알모빌리티",
+   "mkt": "kospi",
+   "code": "308170"
   }
  ],
- "low_total": 44,
- "updated_at": "2026-12-21 09:00 KST"
+ "low_total": 17,
+ "updated_at": "2026-12-22 08:56 KST"
 }
