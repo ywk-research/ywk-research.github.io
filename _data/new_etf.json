@@ -31,9 +31,76 @@
    "2026-12-15",
    "2026-12-16",
    "2026-12-17",
-   "2026-12-18"
+   "2026-12-18",
+   "2026-12-21"
   ],
   "items": [
+   {
+    "key": "1137360:vaneck u.s. equity buffer etf - january",
+    "d": "2026-12-21",
+    "name": "VanEck U.S. Equity Buffer ETF - January",
+    "ticker": "JANV",
+    "cik": "1137360",
+    "issuer": "VanEck ETF Trust",
+    "exchange": "NYSE Arca",
+    "url": "https://www.sec.gov/Archives/edgar/data/1137360/000113736026001163/0001137360-26-001163-index.htm",
+    "ld": "2026-12-22"
+   },
+   {
+    "key": "1924868:quantify quiver political capital etf",
+    "d": "2026-12-21",
+    "name": "Quantify Quiver Political Capital ETF",
+    "ticker": "POLS",
+    "cik": "1924868",
+    "issuer": "Tidal Trust II",
+    "exchange": "NYSE Arca",
+    "url": "https://www.sec.gov/Archives/edgar/data/1924868/000199937126028066/0001999371-26-028066-index.htm",
+    "ld": "2026-12-22"
+   },
+   {
+    "key": "1064641:state street us equity premium yield etf",
+    "d": "2026-12-21",
+    "name": "State Street US Equity Premium Yield ETF",
+    "ticker": "",
+    "cik": "1064641",
+    "issuer": "Select Sector Spdr Trust",
+    "exchange": "NYSE Arca",
+    "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312526504995/0001193125-26-504995-index.htm",
+    "ld": "2026-12-22"
+   },
+   {
+    "key": "1064641:state street s&p 500 laddered 10% buffer etf",
+    "d": "2026-12-21",
+    "name": "State Street S&P 500 Laddered 10% Buffer ETF",
+    "ticker": "",
+    "cik": "1064641",
+    "issuer": "Select Sector Spdr Trust",
+    "exchange": "NYSE Arca",
+    "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312526504995/0001193125-26-504995-index.htm",
+    "ld": "2026-12-22"
+   },
+   {
+    "key": "1064641:state street nasdaq equity premium yield etf",
+    "d": "2026-12-21",
+    "name": "State Street Nasdaq Equity Premium Yield ETF",
+    "ticker": "",
+    "cik": "1064641",
+    "issuer": "Select Sector Spdr Trust",
+    "exchange": "Nasdaq",
+    "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312526504995/0001193125-26-504995-index.htm",
+    "ld": "2026-12-22"
+   },
+   {
+    "key": "1064641:state street nasdaq 100 laddered 10% buffer etf",
+    "d": "2026-12-21",
+    "name": "State Street Nasdaq 100 Laddered 10% Buffer ETF",
+    "ticker": "",
+    "cik": "1064641",
+    "issuer": "Select Sector Spdr Trust",
+    "exchange": "Nasdaq",
+    "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312526504995/0001193125-26-504995-index.htm",
+    "ld": "2026-12-22"
+   },
    {
     "key": "2038383:thornburg strategic municipal income etf",
     "d": "2026-12-18",
