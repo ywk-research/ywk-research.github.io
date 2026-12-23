@@ -2162,9 +2162,97 @@
  },
  "kr": {
   "source": "한국거래소(KRX) Open API",
-  "updated": "2026-12-21",
-  "listed": 1199,
+  "updated": "2026-12-22",
+  "listed": 1206,
   "items": [
+   {
+    "d": "2026-12-22",
+    "name": "KODEX 코스닥150커버드콜액티브",
+    "code": "0284X0",
+    "index": "코스닥 150 위클리 고정 30% 커버드콜 지수",
+    "close": 10055.0,
+    "close_txt": "10,055",
+    "aum": 2012,
+    "aum_txt": "2,012억",
+    "value": 461.1
+   },
+   {
+    "d": "2026-12-22",
+    "name": "PLUS 미국나스닥100",
+    "code": "0281D0",
+    "index": "NASDAQ 100",
+    "close": 20035.0,
+    "close_txt": "20,035",
+    "aum": 1007,
+    "aum_txt": "1,007억",
+    "value": 8.2
+   },
+   {
+    "d": "2026-12-22",
+    "name": "IBK 12월만기자동연장은행채(AAA)액티브",
+    "code": "0285K0",
+    "index": "KIS 12월 만기자동연장은행채(AAA) 총수익지수",
+    "close": 100050.0,
+    "close_txt": "100,050",
+    "aum": 900,
+    "aum_txt": "900억",
+    "value": 2.0
+   },
+   {
+    "d": "2026-12-22",
+    "name": "TIGER 글로벌메모리반도체TOP10",
+    "code": "0289C0",
+    "index": "Indxx Global Memory Semiconductor TOP 10 지수 (Price Return)",
+    "close": 10010.0,
+    "close_txt": "10,010",
+    "aum": 313,
+    "aum_txt": "313억",
+    "value": 23.0
+   },
+   {
+    "d": "2026-12-22",
+    "name": "SKY 미국코어반도체액티브",
+    "code": "0278L0",
+    "index": "Solactive US Semiconductors Index",
+    "close": 9705.0,
+    "close_txt": "9,705",
+    "aum": 104,
+    "aum_txt": "104억",
+    "value": 5.4
+   },
+   {
+    "d": "2026-12-22",
+    "name": "HK 28-12 회사채(AA-이상)액티브",
+    "code": "0288A0",
+    "index": "NICE 28-12 크레딧 수익지수(AA-이상)",
+    "close": 99985.0,
+    "close_txt": "99,985",
+    "aum": 100,
+    "aum_txt": "100억",
+    "value": 0.0
+   },
+   {
+    "d": "2026-12-22",
+    "name": "RISE 코리아AI데이터센터TOP10",
+    "code": "0286E0",
+    "index": "KEDI 코리아AI데이터센터TOP10 지수(PR)",
+    "close": 10515.0,
+    "close_txt": "10,515",
+    "aum": 84,
+    "aum_txt": "84억",
+    "value": 8.2
+   },
+   {
+    "d": "2026-12-22",
+    "name": "KoAct 미국S&P500액티브",
+    "code": "0278H0",
+    "index": "S&P 500",
+    "close": 9995.0,
+    "close_txt": "9,995",
+    "aum": 81,
+    "aum_txt": "81억",
+    "value": 1.4
+   },
    {
     "d": "2026-12-15",
     "name": "KODEX 29-12 회사채(AA-이상)액티브",
