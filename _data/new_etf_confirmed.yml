@@ -482,3 +482,41 @@
       issuer: NestYield (Tidal Trust III)
       exchange: Nasdaq
       src: http://www.nasdaqtrader.com/TraderNews.aspx?id=ETP2026-214
+"2026-12-23":
+  checked: true
+  etfs:
+    - ticker: SPYP
+      name: State Street US Equity Premium Yield ETF
+      issuer: State Street
+      exchange: NYSE Arca
+      src: https://finance.yahoo.com/markets/options/articles/state-street-investment-management-expands-180000661.html
+    - ticker: SPYB
+      name: State Street S&P 500 Laddered 10% Buffer ETF
+      issuer: State Street
+      exchange: NYSE Arca
+      src: https://finance.yahoo.com/markets/options/articles/state-street-investment-management-expands-180000661.html
+    - ticker: QNDP
+      name: State Street Nasdaq Equity Premium Yield ETF
+      issuer: State Street
+      exchange: Nasdaq
+      src: https://www.nasdaqtrader.com/TraderNews.aspx?id=ETP2026-215
+    - ticker: QNDB
+      name: State Street Nasdaq 100 Laddered 10% Buffer ETF
+      issuer: State Street
+      exchange: Nasdaq
+      src: https://www.nasdaqtrader.com/TraderNews.aspx?id=ETP2026-215
+    - ticker: POLS
+      name: Quantify Quiver Political Capital ETF
+      issuer: Quantify Funds (Tidal Trust II)
+      exchange: NYSE Arca
+      src: https://www.businesswire.com/news/home/20261223743157/en/
+    - ticker: TMKR
+      name: TIME Korea Active ETF
+      issuer: Timefolio (Tidal)
+      exchange: NYSE Arca
+      src: https://www.koreancenter.or.kr/news/articleView.html?idxno=1458471
+    - ticker: TMQQ
+      name: TIME Nasdaq Active ETF
+      issuer: Timefolio (Tidal)
+      exchange: NYSE Arca
+      src: https://www.koreancenter.or.kr/news/articleView.html?idxno=1458471
