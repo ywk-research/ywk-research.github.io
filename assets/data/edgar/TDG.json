@@ -24,6 +24,13 @@
  },
  "filings": [
   [
+   "2026-12-23",
+   "8-K",
+   "8-K",
+   "8.01,9.01",
+   "https://www.sec.gov/Archives/edgar/data/1260221/000126022126000083/tdg-20261223.htm"
+  ],
+  [
    "2026-12-08",
    "8-K",
    "8-K",
@@ -120,13 +127,6 @@
    "8-K",
    "8.01",
    "https://www.sec.gov/Archives/edgar/data/1260221/000126022126000044/tdg-20260710.htm"
-  ],
-  [
-   "2026-05-15",
-   "SD",
-   "SD",
-   "",
-   "https://www.sec.gov/Archives/edgar/data/1260221/000126022126000042/formsd-tdg12312025.htm"
   ]
  ],
  "insider": [
@@ -521,5 +521,5 @@
    }
   ]
  },
- "updated_at": "2026-12-23 06:38 KST"
+ "updated_at": "2026-12-24 05:49 KST"
 }

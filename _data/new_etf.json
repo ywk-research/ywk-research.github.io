@@ -1,8 +1,8 @@
 {
  "us": {
   "source": "SEC EDGAR Form 8-A12B",
-  "updated": "2026-12-23",
-  "prev_day": "2026-12-22",
+  "updated": "2026-12-24",
+  "prev_day": "2026-12-23",
   "days": [
    "2026-11-09",
    "2026-11-10",
@@ -216,7 +216,7 @@
     "key": "2043390:time korea active etf",
     "d": "2026-12-17",
     "name": "TIME Korea Active ETF",
-    "ticker": "",
+    "ticker": "TMKR",
     "cik": "2043390",
     "issuer": "Tidal Trust IV",
     "exchange": "Nasdaq",
@@ -260,7 +260,7 @@
     "key": "1989916:sp funds s&p u.s. small cap etf",
     "d": "2026-12-17",
     "name": "SP Funds S&P U.S. Small Cap ETF",
-    "ticker": "",
+    "ticker": "SPUR",
     "cik": "1989916",
     "issuer": "SP Funds Trust",
     "exchange": "NYSE Arca",
@@ -271,7 +271,7 @@
     "key": "1989916:sp funds equity income etf",
     "d": "2026-12-17",
     "name": "SP Funds Equity Income ETF",
-    "ticker": "",
+    "ticker": "SPDI",
     "cik": "1989916",
     "issuer": "SP Funds Trust",
     "exchange": "NYSE Arca",
