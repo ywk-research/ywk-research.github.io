@@ -32,9 +32,32 @@
    "2026-12-16",
    "2026-12-17",
    "2026-12-18",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-22"
   ],
   "items": [
+   {
+    "key": "2136875:manning & napier callodine bdc income etf",
+    "d": "2026-12-22",
+    "name": "Manning & Napier Callodine BDC Income ETF",
+    "ticker": "",
+    "cik": "2136875",
+    "issuer": "Manning & Napier Funds Trust",
+    "exchange": "NYSE Arca",
+    "url": "https://www.sec.gov/Archives/edgar/data/2136875/000199937126028316/0001999371-26-028316-index.htm",
+    "ld": "2026-12-23"
+   },
+   {
+    "key": "1579982:ark biotech innovation etf",
+    "d": "2026-12-22",
+    "name": "ARK Biotech Innovation ETF",
+    "ticker": "",
+    "cik": "1579982",
+    "issuer": "ARK ETF Trust",
+    "exchange": "Cboe BZX",
+    "url": "https://www.sec.gov/Archives/edgar/data/1579982/000121390026131974/0001213900-26-131974-index.htm",
+    "ld": "2026-12-23"
+   },
    {
     "key": "1137360:vaneck u.s. equity buffer etf - january",
     "d": "2026-12-21",
