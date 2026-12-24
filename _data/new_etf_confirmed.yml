@@ -520,3 +520,6 @@
       issuer: Timefolio (Tidal)
       exchange: NYSE Arca
       src: https://www.koreancenter.or.kr/news/articleView.html?idxno=1458471
+"2026-12-24":
+  checked: true
+  etfs: []
