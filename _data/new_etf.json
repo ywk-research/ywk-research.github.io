@@ -1,10 +1,9 @@
 {
  "us": {
   "source": "SEC EDGAR Form 8-A12B",
-  "updated": "2026-12-24",
-  "prev_day": "2026-12-23",
+  "updated": "2026-12-25",
+  "prev_day": "2026-12-24",
   "days": [
-   "2026-11-09",
    "2026-11-10",
    "2026-11-12",
    "2026-11-13",
@@ -2170,61 +2169,6 @@
     "exchange": "Nasdaq",
     "url": "https://www.sec.gov/Archives/edgar/data/1501825/000119312526455085/0001193125-26-455085-index.htm",
     "ld": "2026-11-11"
-   },
-   {
-    "key": "1924868:yieldmax ant option income strategy etf",
-    "d": "2026-11-09",
-    "name": "YieldMax ANT Option Income Strategy ETF",
-    "ticker": "",
-    "cik": "1924868",
-    "issuer": "Tidal Trust II",
-    "exchange": "NYSE Arca",
-    "url": "https://www.sec.gov/Archives/edgar/data/1924868/000199937126024885/0001999371-26-024885-index.htm",
-    "ld": "2026-11-10"
-   },
-   {
-    "key": "1924868:defiance 2x ant short daily etf",
-    "d": "2026-11-09",
-    "name": "Defiance 2X ANT Short Daily ETF",
-    "ticker": "ANTQ",
-    "cik": "1924868",
-    "issuer": "Tidal Trust II",
-    "exchange": "Nasdaq",
-    "url": "https://www.sec.gov/Archives/edgar/data/1924868/000199937126024891/0001999371-26-024891-index.htm",
-    "ld": "2026-11-10"
-   },
-   {
-    "key": "1924868:defiance 2x ant long daily etf",
-    "d": "2026-11-09",
-    "name": "Defiance 2X ANT Long Daily ETF",
-    "ticker": "ANTC",
-    "cik": "1924868",
-    "issuer": "Tidal Trust II",
-    "exchange": "Nasdaq",
-    "url": "https://www.sec.gov/Archives/edgar/data/1924868/000199937126024891/0001999371-26-024891-index.htm",
-    "ld": "2026-11-10"
-   },
-   {
-    "key": "1936157:vulcan value partners etf",
-    "d": "2026-11-09",
-    "name": "Vulcan Value Partners ETF",
-    "ticker": "",
-    "cik": "1936157",
-    "issuer": "Elevation Series Trust",
-    "exchange": "NYSE Arca",
-    "url": "https://www.sec.gov/Archives/edgar/data/1936157/000199937126024932/0001999371-26-024932-index.htm",
-    "ld": "2026-11-10"
-   },
-   {
-    "key": "1761055:ishares macro alphabeta active etf",
-    "d": "2026-11-09",
-    "name": "iShares Macro AlphaBeta Active ETF",
-    "ticker": "",
-    "cik": "1761055",
-    "issuer": "BlackRock ETF Trust",
-    "exchange": "NYSE Arca",
-    "url": "https://www.sec.gov/Archives/edgar/data/1761055/000119312526453591/0001193125-26-453591-index.htm",
-    "ld": "2026-11-10"
    }
   ]
  },
