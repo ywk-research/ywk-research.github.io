@@ -33,9 +33,54 @@
    "2026-12-17",
    "2026-12-18",
    "2026-12-21",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-23"
   ],
   "items": [
+   {
+    "key": "1314414:toews agility shares hedged gold etf",
+    "d": "2026-12-23",
+    "name": "Toews Agility Shares Hedged Gold ETF",
+    "ticker": "",
+    "cik": "1314414",
+    "issuer": "Northern Lights Fund Trust",
+    "exchange": "NYSE Arca",
+    "url": "https://www.sec.gov/Archives/edgar/data/1314414/000158064226008613/0001580642-26-008613-index.htm",
+    "ld": "2026-12-24"
+   },
+   {
+    "key": "1331971:fundamental all cap core fund",
+    "d": "2026-12-23",
+    "name": "Fundamental All Cap Core Fund",
+    "ticker": "JFCAX",
+    "cik": "1331971",
+    "issuer": "John Hancock Funds II",
+    "exchange": "NYSE Arca",
+    "url": "https://www.sec.gov/Archives/edgar/data/1331971/000119312526508418/0001193125-26-508418-index.htm",
+    "ld": "2026-12-24"
+   },
+   {
+    "key": "1540305:the brinsmere fund – balanced etf",
+    "d": "2026-12-23",
+    "name": "The Brinsmere Fund – Balanced ETF",
+    "ticker": "TBFB",
+    "cik": "1540305",
+    "issuer": "ETF Series Solutions",
+    "exchange": "NYSE Arca",
+    "url": "https://www.sec.gov/Archives/edgar/data/1540305/000089418926033056/0000894189-26-033056-index.htm",
+    "ld": "2026-12-24"
+   },
+   {
+    "key": "1592900:avos global etf",
+    "d": "2026-12-23",
+    "name": "Avos Global ETF",
+    "ticker": "AVOG",
+    "cik": "1592900",
+    "issuer": "EA Series Trust",
+    "exchange": "Nasdaq",
+    "url": "https://www.sec.gov/Archives/edgar/data/1592900/000159290026005431/0001592900-26-005431-index.htm",
+    "ld": "2026-12-24"
+   },
    {
     "key": "2136875:manning & napier callodine bdc income etf",
     "d": "2026-12-22",
