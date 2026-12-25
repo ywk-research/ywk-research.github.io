@@ -1,10 +1,9 @@
 {
  "us": {
   "source": "SEC EDGAR Form 8-A12B",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "prev_day": "2026-12-24",
   "days": [
-   "2026-11-10",
    "2026-11-12",
    "2026-11-13",
    "2026-11-16",
@@ -2158,17 +2157,6 @@
     "exchange": "Nasdaq",
     "url": "https://www.sec.gov/Archives/edgar/data/1761055/000119312526458274/0001193125-26-458274-index.htm",
     "ld": "2026-11-13"
-   },
-   {
-    "key": "1501825:hartford hybrid and credit opportunities etf",
-    "d": "2026-11-10",
-    "name": "Hartford Hybrid and Credit Opportunities ETF",
-    "ticker": "",
-    "cik": "1501825",
-    "issuer": "Hartford Funds Exchange-Traded Trust",
-    "exchange": "Nasdaq",
-    "url": "https://www.sec.gov/Archives/edgar/data/1501825/000119312526455085/0001193125-26-455085-index.htm",
-    "ld": "2026-11-11"
    }
   ]
  },
