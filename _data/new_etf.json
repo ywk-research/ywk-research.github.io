@@ -1,10 +1,9 @@
 {
  "us": {
   "source": "SEC EDGAR Form 8-A12B",
-  "updated": "2026-12-26",
+  "updated": "2026-12-28",
   "prev_day": "2026-12-24",
   "days": [
-   "2026-11-12",
    "2026-11-13",
    "2026-11-16",
    "2026-11-17",
@@ -2058,105 +2057,6 @@
     "exchange": "NYSE Arca",
     "url": "https://www.sec.gov/Archives/edgar/data/1593547/000139834426020040/0001398344-26-020040-index.htm",
     "ld": "2026-11-16"
-   },
-   {
-    "key": "1552947:cwp premium growth etf",
-    "d": "2026-11-12",
-    "name": "CWP Premium Growth ETF",
-    "ticker": "",
-    "cik": "1552947",
-    "issuer": "Two Roads Shared Trust",
-    "exchange": "Nasdaq",
-    "url": "https://www.sec.gov/Archives/edgar/data/1552947/000158064226007674/0001580642-26-007674-index.htm",
-    "ld": "2026-11-13"
-   },
-   {
-    "key": "1552947:cwp premium dividend etf",
-    "d": "2026-11-12",
-    "name": "CWP Premium Dividend ETF",
-    "ticker": "",
-    "cik": "1552947",
-    "issuer": "Two Roads Shared Trust",
-    "exchange": "Nasdaq",
-    "url": "https://www.sec.gov/Archives/edgar/data/1552947/000158064226007674/0001580642-26-007674-index.htm",
-    "ld": "2026-11-13"
-   },
-   {
-    "key": "2043390:emerging markets optical & photonics etf",
-    "d": "2026-11-12",
-    "name": "Emerging Markets Optical & Photonics ETF",
-    "ticker": "EPHO",
-    "cik": "2043390",
-    "issuer": "Tidal Trust IV",
-    "exchange": "Nasdaq",
-    "url": "https://www.sec.gov/Archives/edgar/data/2043390/000199937126025172/0001999371-26-025172-index.htm",
-    "ld": "2026-11-13"
-   },
-   {
-    "key": "1689873:graniteshares autocallable meta etf",
-    "d": "2026-11-12",
-    "name": "GraniteShares Autocallable META ETF",
-    "ticker": "",
-    "cik": "1689873",
-    "issuer": "GraniteShares ETF Trust",
-    "exchange": "Nasdaq",
-    "url": "https://www.sec.gov/Archives/edgar/data/1689873/000149315226051143/0001493152-26-051143-index.htm",
-    "ld": "2026-11-13"
-   },
-   {
-    "key": "1689873:graniteshares autocallable dram etf",
-    "d": "2026-11-12",
-    "name": "GraniteShares Autocallable DRAM ETF",
-    "ticker": "",
-    "cik": "1689873",
-    "issuer": "GraniteShares ETF Trust",
-    "exchange": "Nasdaq",
-    "url": "https://www.sec.gov/Archives/edgar/data/1689873/000149315226051139/0001493152-26-051139-index.htm",
-    "ld": "2026-11-13"
-   },
-   {
-    "key": "1689873:graniteshares autocallable amd etf",
-    "d": "2026-11-12",
-    "name": "GraniteShares Autocallable AMD ETF",
-    "ticker": "",
-    "cik": "1689873",
-    "issuer": "GraniteShares ETF Trust",
-    "exchange": "Nasdaq",
-    "url": "https://www.sec.gov/Archives/edgar/data/1689873/000149315226051143/0001493152-26-051143-index.htm",
-    "ld": "2026-11-13"
-   },
-   {
-    "key": "1771146:t-rex 2x long anthropic daily target etf",
-    "d": "2026-11-12",
-    "name": "T-REX 2X Long Anthropic Daily Target ETF",
-    "ticker": "",
-    "cik": "1771146",
-    "issuer": "ETF Opportunities Trust",
-    "exchange": "Cboe BZX",
-    "url": "https://www.sec.gov/Archives/edgar/data/1771146/000177114626002285/0001771146-26-002285-index.htm",
-    "ld": "2026-11-13"
-   },
-   {
-    "key": "1592900:new lantern risk managed equity etf",
-    "d": "2026-11-12",
-    "name": "New Lantern Risk Managed Equity ETF",
-    "ticker": "NLRM",
-    "cik": "1592900",
-    "issuer": "EA Series Trust",
-    "exchange": "Cboe BZX",
-    "url": "https://www.sec.gov/Archives/edgar/data/1592900/000159290026005008/0001592900-26-005008-index.htm",
-    "ld": "2026-11-13"
-   },
-   {
-    "key": "1761055:ishares enhanced large cap value active etf",
-    "d": "2026-11-12",
-    "name": "iShares Enhanced Large Cap Value Active ETF",
-    "ticker": "",
-    "cik": "1761055",
-    "issuer": "BlackRock ETF Trust",
-    "exchange": "Nasdaq",
-    "url": "https://www.sec.gov/Archives/edgar/data/1761055/000119312526458274/0001193125-26-458274-index.htm",
-    "ld": "2026-11-13"
    }
   ]
  },
