@@ -1,10 +1,9 @@
 {
  "us": {
   "source": "SEC EDGAR Form 8-A12B",
-  "updated": "2026-12-28",
-  "prev_day": "2026-12-24",
+  "updated": "2026-12-29",
+  "prev_day": "2026-12-28",
   "days": [
-   "2026-11-13",
    "2026-11-16",
    "2026-11-17",
    "2026-11-18",
@@ -1936,127 +1935,6 @@
     "exchange": "NYSE Arca",
     "url": "https://www.sec.gov/Archives/edgar/data/935015/000199937126025475/0001999371-26-025475-index.htm",
     "ld": "2026-11-17"
-   },
-   {
-    "key": "1884021:2x anthropic etf",
-    "d": "2026-11-13",
-    "name": "2x Anthropic ETF",
-    "ticker": "",
-    "cik": "1884021",
-    "issuer": "Volatility Shares Trust",
-    "exchange": "Cboe BZX",
-    "url": "https://www.sec.gov/Archives/edgar/data/1884021/000121390026119456/0001213900-26-119456-index.htm",
-    "ld": "2026-11-16"
-   },
-   {
-    "key": "2081107:defiance daily target 2x long nano etf",
-    "d": "2026-11-13",
-    "name": "Defiance Daily Target 2X Long NANO ETF",
-    "ticker": "NANL",
-    "cik": "2081107",
-    "issuer": "Tidal Trust V",
-    "exchange": "Cboe BZX",
-    "url": "https://www.sec.gov/Archives/edgar/data/2081107/000199937126025234/0001999371-26-025234-index.htm",
-    "ld": "2026-11-16"
-   },
-   {
-    "key": "1064642:state street spdr nasdaq mypaycheck etf",
-    "d": "2026-11-13",
-    "name": "State Street SPDR Nasdaq MyPaycheck ETF",
-    "ticker": "",
-    "cik": "1064642",
-    "issuer": "Spdr Series Trust",
-    "exchange": "Nasdaq",
-    "url": "https://www.sec.gov/Archives/edgar/data/1064642/000119312526458849/0001193125-26-458849-index.htm",
-    "ld": "2026-11-16"
-   },
-   {
-    "key": "1635073:nuveen technology & infrastructure credit etf",
-    "d": "2026-11-13",
-    "name": "Nuveen Technology & Infrastructure Credit ETF",
-    "ticker": "",
-    "cik": "1635073",
-    "issuer": "Nushares ETF Trust",
-    "exchange": "Nasdaq",
-    "url": "https://www.sec.gov/Archives/edgar/data/1635073/000119312526460345/0001193125-26-460345-index.htm",
-    "ld": "2026-11-16"
-   },
-   {
-    "key": "2149674:gator capital long/short etf",
-    "d": "2026-11-13",
-    "name": "Gator Capital Long/Short ETF",
-    "ticker": "",
-    "cik": "2149674",
-    "issuer": "Gator Capital Investment Trust",
-    "exchange": "NYSE Arca",
-    "url": "https://www.sec.gov/Archives/edgar/data/2149674/000158064226007710/0001580642-26-007710-index.htm",
-    "ld": "2026-11-16"
-   },
-   {
-    "key": "1547950:kick space data center & infrastructure index etf",
-    "d": "2026-11-13",
-    "name": "KICK Space Data Center & Infrastructure Index ETF",
-    "ticker": "SDC",
-    "cik": "1547950",
-    "issuer": "Exchange Listed Funds Trust",
-    "exchange": "Nasdaq",
-    "url": "https://www.sec.gov/Archives/edgar/data/1547950/000121390026119627/0001213900-26-119627-index.htm",
-    "ld": "2026-11-16"
-   },
-   {
-    "key": "1547950:kick cpu index etf",
-    "d": "2026-11-13",
-    "name": "KICK CPU Index ETF",
-    "ticker": "XPU",
-    "cik": "1547950",
-    "issuer": "Exchange Listed Funds Trust",
-    "exchange": "Nasdaq",
-    "url": "https://www.sec.gov/Archives/edgar/data/1547950/000121390026119627/0001213900-26-119627-index.htm",
-    "ld": "2026-11-16"
-   },
-   {
-    "key": "1424958:direxion trillions etf",
-    "d": "2026-11-13",
-    "name": "Direxion Trillions ETF",
-    "ticker": "TRLL",
-    "cik": "1424958",
-    "issuer": "Direxion Shares ETF Trust",
-    "exchange": "NYSE Arca",
-    "url": "https://www.sec.gov/Archives/edgar/data/1424958/000119312526460699/0001193125-26-460699-index.htm",
-    "ld": "2026-11-16"
-   },
-   {
-    "key": "1633061:amplify s&p 500 buffered autocallable yield opportunity etf",
-    "d": "2026-11-13",
-    "name": "Amplify S&P 500 Buffered Autocallable Yield Opportunity ETF",
-    "ticker": "YO",
-    "cik": "1633061",
-    "issuer": "Amplify ETF Trust",
-    "exchange": "NYSE Arca",
-    "url": "https://www.sec.gov/Archives/edgar/data/1633061/000121390026119716/0001213900-26-119716-index.htm",
-    "ld": "2026-11-16"
-   },
-   {
-    "key": "1096012:american beacon sim high income etf",
-    "d": "2026-11-13",
-    "name": "American Beacon SiM High Income ETF",
-    "ticker": "SIMI",
-    "cik": "1096012",
-    "issuer": "American Beacon Select Funds",
-    "exchange": "NYSE Arca",
-    "url": "https://www.sec.gov/Archives/edgar/data/1096012/000109601226000026/0001096012-26-000026-index.htm",
-    "ld": "2026-11-16"
-   },
-   {
-    "key": "1593547:gqg global equity etf",
-    "d": "2026-11-13",
-    "name": "GQG Global Equity ETF",
-    "ticker": "GQGG",
-    "cik": "1593547",
-    "issuer": "Advisors' Inner Circle Fund III",
-    "exchange": "NYSE Arca",
-    "url": "https://www.sec.gov/Archives/edgar/data/1593547/000139834426020040/0001398344-26-020040-index.htm",
-    "ld": "2026-11-16"
    }
   ]
  },
