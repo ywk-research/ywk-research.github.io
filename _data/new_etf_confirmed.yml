@@ -526,3 +526,12 @@
 "2026-12-28":
   checked: true
   etfs: []
+"2026-12-29":
+  checked: true
+  etfs:
+    - ticker: CBIF
+      name: Manning & Napier Callodine BDC Income ETF
+      issuer: Manning & Napier
+      exchange: NYSE Arca
+      src: https://am.manning-napier.com/products/exchange-traded-funds/manning-napier-callodine-bdc-income-etf
+      note: 사모펀드 전환
