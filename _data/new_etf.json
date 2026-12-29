@@ -1,8 +1,8 @@
 {
  "us": {
   "source": "SEC EDGAR Form 8-A12B",
-  "updated": "2026-12-29",
-  "prev_day": "2026-12-28",
+  "updated": "2026-12-30",
+  "prev_day": "2026-12-29",
   "days": [
    "2026-11-16",
    "2026-11-17",
@@ -214,7 +214,7 @@
     "key": "2038383:thornburg municipal income etf",
     "d": "2026-12-18",
     "name": "Thornburg Municipal Income ETF",
-    "ticker": "",
+    "ticker": "TMUN",
     "cik": "2038383",
     "issuer": "Thornburg ETF Trust",
     "exchange": "NYSE Arca",
