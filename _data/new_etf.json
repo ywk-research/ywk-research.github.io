@@ -30,9 +30,32 @@
    "2026-12-18",
    "2026-12-21",
    "2026-12-22",
-   "2026-12-23"
+   "2026-12-23",
+   "2026-12-28"
   ],
   "items": [
+   {
+    "key": "1742912:creekmur tactical etf",
+    "d": "2026-12-28",
+    "name": "Creekmur Tactical ETF",
+    "ticker": "CREK",
+    "cik": "1742912",
+    "issuer": "Tidal Trust I",
+    "exchange": "Nasdaq",
+    "url": "https://www.sec.gov/Archives/edgar/data/1742912/000199937126028567/0001999371-26-028567-index.htm",
+    "ld": "2026-12-29"
+   },
+   {
+    "key": "1810747:simplify empirical targeted small cap momentum etf",
+    "d": "2026-12-28",
+    "name": "Simplify Empirical Targeted Small Cap Momentum ETF",
+    "ticker": "",
+    "cik": "1810747",
+    "issuer": "Simplify Exchange Traded Funds",
+    "exchange": "NYSE Arca",
+    "url": "https://www.sec.gov/Archives/edgar/data/1810747/000182912626013840/0001829126-26-013840-index.htm",
+    "ld": "2026-12-29"
+   },
    {
     "key": "1314414:toews agility shares hedged gold etf",
     "d": "2026-12-23",
@@ -92,7 +115,7 @@
     "key": "1579982:ark biotech innovation etf",
     "d": "2026-12-22",
     "name": "ARK Biotech Innovation ETF",
-    "ticker": "",
+    "ticker": "ARKH",
     "cik": "1579982",
     "issuer": "ARK ETF Trust",
     "exchange": "Cboe BZX",
