@@ -535,3 +535,11 @@
       exchange: NYSE Arca
       src: https://am.manning-napier.com/products/exchange-traded-funds/manning-napier-callodine-bdc-income-etf
       note: 사모펀드 전환
+"2026-12-30":
+  checked: true
+  etfs:
+    - ticker: TBFB
+      name: The Brinsmere Fund - Balanced ETF
+      issuer: The Brinsmere Funds (ETF Series Solutions)
+      exchange: NYSE Arca
+      src: https://brinsmere.filepoint.live/tbfb
