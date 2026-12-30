@@ -1,8 +1,8 @@
 {
  "us": {
   "source": "SEC EDGAR Form 8-A12B",
-  "updated": "2026-12-30",
-  "prev_day": "2026-12-29",
+  "updated": "2026-12-31",
+  "prev_day": "2026-12-30",
   "days": [
    "2026-11-16",
    "2026-11-17",
@@ -192,7 +192,7 @@
     "key": "2038383:thornburg strategic municipal income etf",
     "d": "2026-12-18",
     "name": "Thornburg Strategic Municipal Income ETF",
-    "ticker": "",
+    "ticker": "TSMI",
     "cik": "2038383",
     "issuer": "Thornburg ETF Trust",
     "exchange": "NYSE Arca",
