@@ -1,10 +1,9 @@
 {
  "us": {
   "source": "SEC EDGAR Form 8-A12B",
-  "updated": "2026-12-31",
-  "prev_day": "2026-12-30",
+  "updated": "2027-01-01",
+  "prev_day": "2026-12-31",
   "days": [
-   "2026-11-16",
    "2026-11-17",
    "2026-11-18",
    "2026-11-19",
@@ -32,6 +31,7 @@
    "2026-12-22",
    "2026-12-23",
    "2026-12-28",
+   "2026-12-29",
    "2026-12-30"
   ],
   "items": [
@@ -1871,127 +1871,6 @@
     "exchange": "NYSE Arca",
     "url": "https://www.sec.gov/Archives/edgar/data/1496608/000091957426008176/0000919574-26-008176-index.htm",
     "ld": "2026-11-18"
-   },
-   {
-    "key": "1924868:incomeq semiconductor premium income etf",
-    "d": "2026-11-16",
-    "name": "IncomeQ Semiconductor Premium Income ETF",
-    "ticker": "ISEM",
-    "cik": "1924868",
-    "issuer": "Tidal Trust II",
-    "exchange": "Nasdaq",
-    "url": "https://www.sec.gov/Archives/edgar/data/1924868/000199937126025418/0001999371-26-025418-index.htm",
-    "ld": "2026-11-17"
-   },
-   {
-    "key": "1924868:incomeq nasdaq-100 premium income etf",
-    "d": "2026-11-16",
-    "name": "IncomeQ Nasdaq-100 Premium Income ETF",
-    "ticker": "IQQI",
-    "cik": "1924868",
-    "issuer": "Tidal Trust II",
-    "exchange": "Nasdaq",
-    "url": "https://www.sec.gov/Archives/edgar/data/1924868/000199937126025418/0001999371-26-025418-index.htm",
-    "ld": "2026-11-17"
-   },
-   {
-    "key": "1924868:fitz-gerald must have dividend portfolio etf",
-    "d": "2026-11-16",
-    "name": "Fitz-Gerald Must Have Dividend Portfolio ETF",
-    "ticker": "",
-    "cik": "1924868",
-    "issuer": "Tidal Trust II",
-    "exchange": "NYSE Arca",
-    "url": "https://www.sec.gov/Archives/edgar/data/1924868/000199937126025426/0001999371-26-025426-index.htm",
-    "ld": "2026-11-17"
-   },
-   {
-    "key": "1689873:graniteshares 2x short anthropic daily etf",
-    "d": "2026-11-16",
-    "name": "GraniteShares 2x Short Anthropic Daily ETF",
-    "ticker": "",
-    "cik": "1689873",
-    "issuer": "GraniteShares ETF Trust",
-    "exchange": "Nasdaq",
-    "url": "https://www.sec.gov/Archives/edgar/data/1689873/000149315226051945/0001493152-26-051945-index.htm",
-    "ld": "2026-11-17"
-   },
-   {
-    "key": "1689873:graniteshares 2x long anthropic daily etf",
-    "d": "2026-11-16",
-    "name": "GraniteShares 2x Long Anthropic Daily ETF",
-    "ticker": "",
-    "cik": "1689873",
-    "issuer": "GraniteShares ETF Trust",
-    "exchange": "Nasdaq",
-    "url": "https://www.sec.gov/Archives/edgar/data/1689873/000149315226051945/0001493152-26-051945-index.htm",
-    "ld": "2026-11-17"
-   },
-   {
-    "key": "1592900:u.s. equity haven etf",
-    "d": "2026-11-16",
-    "name": "U.S. Equity Haven ETF",
-    "ticker": "HAVE",
-    "cik": "1592900",
-    "issuer": "EA Series Trust",
-    "exchange": "Cboe BZX",
-    "url": "https://www.sec.gov/Archives/edgar/data/1592900/000159290026005021/0001592900-26-005021-index.htm",
-    "ld": "2026-11-17"
-   },
-   {
-    "key": "1928561:bitwise ai cyber defense etf",
-    "d": "2026-11-16",
-    "name": "Bitwise AI Cyber Defense ETF",
-    "ticker": "",
-    "cik": "1928561",
-    "issuer": "Bitwise Funds Trust",
-    "exchange": "NYSE Arca",
-    "url": "https://www.sec.gov/Archives/edgar/data/1928561/000121390026119934/0001213900-26-119934-index.htm",
-    "ld": "2026-11-17"
-   },
-   {
-    "key": "935015:artisan sustainable emerging markets fund: etf class shares",
-    "d": "2026-11-16",
-    "name": "Artisan Sustainable Emerging Markets Fund: ETF Class Shares",
-    "ticker": "APDEX",
-    "cik": "935015",
-    "issuer": "Artisan Partners Funds Inc",
-    "exchange": "NYSE Arca",
-    "url": "https://www.sec.gov/Archives/edgar/data/935015/000199937126025475/0001999371-26-025475-index.htm",
-    "ld": "2026-11-17"
-   },
-   {
-    "key": "935015:artisan select equity fund: etf class shares",
-    "d": "2026-11-16",
-    "name": "Artisan Select Equity Fund: ETF Class Shares",
-    "ticker": "APDNX",
-    "cik": "935015",
-    "issuer": "Artisan Partners Funds Inc",
-    "exchange": "NYSE Arca",
-    "url": "https://www.sec.gov/Archives/edgar/data/935015/000199937126025475/0001999371-26-025475-index.htm",
-    "ld": "2026-11-17"
-   },
-   {
-    "key": "935015:artisan global equity fund: etf class shares",
-    "d": "2026-11-16",
-    "name": "Artisan Global Equity Fund: ETF Class Shares",
-    "ticker": "APDHX",
-    "cik": "935015",
-    "issuer": "Artisan Partners Funds Inc",
-    "exchange": "NYSE Arca",
-    "url": "https://www.sec.gov/Archives/edgar/data/935015/000199937126025475/0001999371-26-025475-index.htm",
-    "ld": "2026-11-17"
-   },
-   {
-    "key": "935015:artisan focus fund: etf class shares",
-    "d": "2026-11-16",
-    "name": "Artisan Focus Fund: ETF Class Shares",
-    "ticker": "APHTX",
-    "cik": "935015",
-    "issuer": "Artisan Partners Funds Inc",
-    "exchange": "NYSE Arca",
-    "url": "https://www.sec.gov/Archives/edgar/data/935015/000199937126025475/0001999371-26-025475-index.htm",
-    "ld": "2026-11-17"
    }
   ]
  },
