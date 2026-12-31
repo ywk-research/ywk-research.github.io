@@ -31,9 +31,43 @@
    "2026-12-21",
    "2026-12-22",
    "2026-12-23",
-   "2026-12-28"
+   "2026-12-28",
+   "2026-12-30"
   ],
   "items": [
+   {
+    "key": "1742912:lv active latin american equity etf",
+    "d": "2026-12-30",
+    "name": "LV Active Latin American Equity ETF",
+    "ticker": "LVLA",
+    "cik": "1742912",
+    "issuer": "Tidal Trust I",
+    "exchange": "Nasdaq",
+    "url": "https://www.sec.gov/Archives/edgar/data/1742912/000199937126028801/0001999371-26-028801-index.htm",
+    "ld": "2026-12-31"
+   },
+   {
+    "key": "1860434:harbor managed futures etf",
+    "d": "2026-12-30",
+    "name": "Harbor Managed Futures ETF",
+    "ticker": "HCTA",
+    "cik": "1860434",
+    "issuer": "Harbor ETF Trust",
+    "exchange": "NYSE Arca",
+    "url": "https://www.sec.gov/Archives/edgar/data/1860434/000119312526514336/0001193125-26-514336-index.htm",
+    "ld": "2026-12-31"
+   },
+   {
+    "key": "1771146:smi large cap core etf",
+    "d": "2026-12-30",
+    "name": "SMI Large Cap Core ETF",
+    "ticker": "",
+    "cik": "1771146",
+    "issuer": "ETF Opportunities Trust",
+    "exchange": "Nasdaq",
+    "url": "https://www.sec.gov/Archives/edgar/data/1771146/000177114626002642/0001771146-26-002642-index.htm",
+    "ld": "2026-12-31"
+   },
    {
     "key": "1742912:creekmur tactical etf",
     "d": "2026-12-28",
