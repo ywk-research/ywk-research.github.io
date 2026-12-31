@@ -543,3 +543,11 @@
       issuer: The Brinsmere Funds (ETF Series Solutions)
       exchange: NYSE Arca
       src: https://brinsmere.filepoint.live/tbfb
+"2026-12-31":
+  checked: true
+  etfs:
+    - ticker: ARKH
+      name: ARK Biotech Innovation ETF
+      issuer: ARK Invest
+      exchange: Cboe BZX
+      src: https://www.cboe.com/us/equities/listings/listed_products/symbols/ARKH/
