@@ -1,10 +1,9 @@
 {
  "us": {
   "source": "SEC EDGAR Form 8-A12B",
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "prev_day": "2026-12-31",
   "days": [
-   "2026-11-17",
    "2026-11-18",
    "2026-11-19",
    "2026-11-20",
@@ -1916,28 +1915,6 @@
     "exchange": "NYSE Arca",
     "url": "https://www.sec.gov/Archives/edgar/data/2135658/000005193126001141/0000051931-26-001141-index.htm",
     "ld": "2026-11-19"
-   },
-   {
-    "key": "1592900:alpha architect us equity 6 etf",
-    "d": "2026-11-17",
-    "name": "Alpha Architect US Equity 6 ETF",
-    "ticker": "AAUE",
-    "cik": "1592900",
-    "issuer": "EA Series Trust",
-    "exchange": "Nasdaq",
-    "url": "https://www.sec.gov/Archives/edgar/data/1592900/000159290026005037/0001592900-26-005037-index.htm",
-    "ld": "2026-11-18"
-   },
-   {
-    "key": "1496608:ab equity income etf",
-    "d": "2026-11-17",
-    "name": "AB Equity Income ETF",
-    "ticker": "DIVA",
-    "cik": "1496608",
-    "issuer": "AB Active ETFs, Inc.",
-    "exchange": "NYSE Arca",
-    "url": "https://www.sec.gov/Archives/edgar/data/1496608/000091957426008176/0000919574-26-008176-index.htm",
-    "ld": "2026-11-18"
    }
   ]
  },
