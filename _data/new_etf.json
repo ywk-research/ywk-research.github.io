@@ -32,9 +32,76 @@
    "2026-12-23",
    "2026-12-28",
    "2026-12-29",
-   "2026-12-30"
+   "2026-12-30",
+   "2026-12-31"
   ],
   "items": [
+   {
+    "key": "2153850:tengrove u.s. public-private technology etf",
+    "d": "2026-12-31",
+    "name": "TenGrove U.S. Public-Private Technology ETF",
+    "ticker": "",
+    "cik": "2153850",
+    "issuer": "TenGrove ETF Trust",
+    "exchange": "Nasdaq",
+    "url": "https://www.sec.gov/Archives/edgar/data/2153850/000121390026134555/0001213900-26-134555-index.htm",
+    "ld": "2027-01-04"
+   },
+   {
+    "key": "2153850:tengrove public-private fintech, payments & digital commerce etf",
+    "d": "2026-12-31",
+    "name": "TenGrove Public-Private Fintech, Payments & Digital Commerce ETF",
+    "ticker": "",
+    "cik": "2153850",
+    "issuer": "TenGrove ETF Trust",
+    "exchange": "Nasdaq",
+    "url": "https://www.sec.gov/Archives/edgar/data/2153850/000121390026134560/0001213900-26-134560-index.htm",
+    "ld": "2027-01-04"
+   },
+   {
+    "key": "2153850:tengrove premium equity income etf",
+    "d": "2026-12-31",
+    "name": "TenGrove Premium Equity Income ETF",
+    "ticker": "",
+    "cik": "2153850",
+    "issuer": "TenGrove ETF Trust",
+    "exchange": "NYSE Arca",
+    "url": "https://www.sec.gov/Archives/edgar/data/2153850/000121390026134559/0001213900-26-134559-index.htm",
+    "ld": "2027-01-04"
+   },
+   {
+    "key": "2153850:tengrove laddered buffered equity etf",
+    "d": "2026-12-31",
+    "name": "TenGrove Laddered Buffered Equity ETF",
+    "ticker": "",
+    "cik": "2153850",
+    "issuer": "TenGrove ETF Trust",
+    "exchange": "NYSE Arca",
+    "url": "https://www.sec.gov/Archives/edgar/data/2153850/000121390026134557/0001213900-26-134557-index.htm",
+    "ld": "2027-01-04"
+   },
+   {
+    "key": "2153850:tengrove international public-private technology etf",
+    "d": "2026-12-31",
+    "name": "TenGrove International Public-Private Technology ETF",
+    "ticker": "",
+    "cik": "2153850",
+    "issuer": "TenGrove ETF Trust",
+    "exchange": "Nasdaq",
+    "url": "https://www.sec.gov/Archives/edgar/data/2153850/000121390026134558/0001213900-26-134558-index.htm",
+    "ld": "2027-01-04"
+   },
+   {
+    "key": "88525:guggenheim short duration income etf",
+    "d": "2026-12-31",
+    "name": "Guggenheim Short Duration Income ETF",
+    "ticker": "GISD",
+    "cik": "88525",
+    "issuer": "Guggenheim Funds Trust",
+    "exchange": "NYSE Arca",
+    "url": "https://www.sec.gov/Archives/edgar/data/88525/000207184426002117/0002071844-26-002117-index.htm",
+    "ld": "2027-01-04"
+   },
    {
     "key": "1742912:lv active latin american equity etf",
     "d": "2026-12-30",
